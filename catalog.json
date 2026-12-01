@@ -82,7 +82,13 @@
    "notes": "",
    "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dominionwars-icon.png",
    "category": "ألعاب",
-   "screenshots": [],
+   "screenshots": [
+    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot1.jpg",
+    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot2.jpg",
+    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot3.jpg",
+    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot4.jpg",
+    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot5.jpg"
+   ],
    "developer": "سيف حازم"
   }
  ]
