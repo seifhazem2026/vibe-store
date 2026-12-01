@@ -4,7 +4,7 @@
    "id": "naseem",
    "name": "نسيم الوحي",
    "tagline": "مصحف، تفسير، سيرة، أذكار",
-   "desc": "مصحف وتفسير وسيرة نبوية صوتية كاملة وأذكار. الأذان يسكت بقلب الموبايل.",
+   "desc": "مصحف شريف بالتفسير، السيرة النبوية صوتية كاملة، أذكار الصباح والمساء، مواقيت الصلاة والأذان، اتجاه القبلة، التسميع بالميكروفون وقصص الأنبياء. الأذان يسكت بقلب الموبايل.",
    "package": "com.hekaya.quranapp",
    "version": "4.0",
    "versionCode": 32,
@@ -12,35 +12,61 @@
    "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/naseem-v4.0/naseem-4.0.apk",
    "sha256": "202af3a20438ddfc4af1d7abeadb8f692552c75d9b5eb7edc2039c8477433c7f",
    "notes": "السيرة النبوية صوتي كامل\nالأذان يسكت بقلب الموبايل",
-   "icon": "icons/naseem.png"
+   "icon": "icons/naseem.png",
+   "category": "ديني",
+   "screenshots": [
+    "shots/naseem1.jpg",
+    "shots/naseem2.jpg",
+    "shots/naseem3.jpg",
+    "shots/naseem4.jpg",
+    "shots/naseem5.jpg"
+   ],
+   "developer": "سيف حازم"
   },
   {
    "id": "kalima",
    "name": "كلِمة",
    "tagline": "تعلّم الإنجليزي بـ5000 كلمة",
-   "desc": "تعلّم الإنجليزي بخمسة آلاف كلمة بطريقة بسيطة.",
-   "package": "com.hekaya.daftar",
-   "version": "1.2",
-   "versionCode": 12,
+   "desc": "تعلّم الإنجليزي بـ5000 كلمة: مسار تعلّم من A1، مراجعة قبل النوم، تصحيح النطق، قاموس، وقراءة حقيقية بشرح الكلمات.",
+   "package": "com.seif.loghaty",
+   "version": "0.41",
+   "versionCode": 41,
    "size": "37 ميجا",
    "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.41/kalima-0.41.apk",
    "sha256": "3ac47965d998845264add33956d0c6d0a394791d9bdcdaea4a4ad89b922a2198",
    "notes": "",
-   "icon": "icons/kalima.png"
+   "icon": "icons/kalima.png",
+   "category": "تعليم",
+   "screenshots": [
+    "shots/kalima1.jpg",
+    "shots/kalima2.jpg",
+    "shots/kalima3.jpg",
+    "shots/kalima4.jpg"
+   ],
+   "developer": "سيف حازم"
   },
   {
    "id": "daftar",
    "name": "دفتر الباحث",
    "tagline": "ملاحظاتك ومراجعك في مكان واحد",
-   "desc": "سجّل ملاحظاتك ومراجعك في مكان واحد، بدون إنترنت.",
-   "package": "com.seif.loghaty",
-   "version": "0.41",
-   "versionCode": 41,
-   "size": "39 ميجا",
-   "apk_url": "",
-   "sha256": "",
+   "desc": "رفيقك في رسالة الماجستير والبحث: مهام، مراجع بتوثيق APA، محاضرات بتسجيل صوتي، كتابة ومراجعة ملاحظات المشرف. بدون إنترنت.",
+   "package": "com.hekaya.daftar",
+   "version": "1.2",
+   "versionCode": 12,
+   "size": "0.3 ميجا",
+   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/daftar-v1.2/daftar-1.2.apk",
+   "sha256": "fb376c5bfcac42e2bce14223bcfa4187a3fc1dc2c0fe913cb047dd2572c58106",
    "notes": "",
-   "icon": "icons/daftar.png"
+   "icon": "icons/daftar.png",
+   "category": "إنتاجية",
+   "screenshots": [
+    "shots/daftar1.jpg",
+    "shots/daftar2.jpg",
+    "shots/daftar3.jpg",
+    "shots/daftar4.jpg",
+    "shots/daftar5.jpg"
+   ],
+   "developer": "سيف حازم"
   }
  ]
 }
