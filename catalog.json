@@ -67,6 +67,23 @@
     "shots/daftar5.jpg"
    ],
    "developer": "سيف حازم"
+  },
+  {
+   "id": "dominionwars",
+   "name": "Dominion Wars",
+   "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
+   "desc": "لعبة استراتيجية على طريقة كلاش أوف كلانز: ابنِ مزرعتك ودرّب جيشك وخض حروب أونلاين مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
+   "package": "com.seifhazem.dominionwars",
+   "version": "0.5",
+   "versionCode": 5,
+   "size": "11 ميجا",
+   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dominionwars-0.5.apk",
+   "sha256": "62c568569f4888a3726ca54b824390908817fbd526ff2d6dac1860129b3ff025",
+   "notes": "",
+   "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dominionwars-icon.png",
+   "category": "ألعاب",
+   "screenshots": [],
+   "developer": "سيف حازم"
   }
  ]
 }
