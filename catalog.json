@@ -1,0 +1,46 @@
+{
+ "apps": [
+  {
+   "id": "naseem",
+   "name": "نسيم الوحي",
+   "tagline": "مصحف، تفسير، سيرة، أذكار",
+   "desc": "مصحف وتفسير وسيرة نبوية صوتية كاملة وأذكار. الأذان يسكت بقلب الموبايل.",
+   "package": "com.hekaya.quranapp",
+   "version": "4.0",
+   "versionCode": 32,
+   "size": "12 ميجا",
+   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/naseem-v4.0/naseem-4.0.apk",
+   "sha256": "202af3a20438ddfc4af1d7abeadb8f692552c75d9b5eb7edc2039c8477433c7f",
+   "notes": "السيرة النبوية صوتي كامل\nالأذان يسكت بقلب الموبايل",
+   "icon": "icons/naseem.png"
+  },
+  {
+   "id": "kalima",
+   "name": "كلِمة",
+   "tagline": "تعلّم الإنجليزي بـ5000 كلمة",
+   "desc": "تعلّم الإنجليزي بخمسة آلاف كلمة بطريقة بسيطة.",
+   "package": "com.hekaya.daftar",
+   "version": "1.2",
+   "versionCode": 12,
+   "size": "0.3 ميجا",
+   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/daftar-v1.2/daftar-1.2.apk",
+   "sha256": "fb376c5bfcac42e2bce14223bcfa4187a3fc1dc2c0fe913cb047dd2572c58106",
+   "notes": "",
+   "icon": "icons/kalima.png"
+  },
+  {
+   "id": "daftar",
+   "name": "دفتر الباحث",
+   "tagline": "ملاحظاتك ومراجعك في مكان واحد",
+   "desc": "سجّل ملاحظاتك ومراجعك في مكان واحد، بدون إنترنت.",
+   "package": "com.seif.loghaty",
+   "version": "0.41",
+   "versionCode": 41,
+   "size": "39 ميجا",
+   "apk_url": "",
+   "sha256": "",
+   "notes": "",
+   "icon": "icons/daftar.png"
+  }
+ ]
+}
