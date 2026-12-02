@@ -29,15 +29,9 @@
       "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/naseem-v4.0/naseem-4.0.apk",
       "sha256": "202af3a20438ddfc4af1d7abeadb8f692552c75d9b5eb7edc2039c8477433c7f",
       "notes": "السيرة النبوية صوتي كامل\nالأذان يسكت بقلب الموبايل",
-      "icon": "icons/naseem.png",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/naseem-v4.0/naseem-icon.png",
       "category": "ديني",
-      "screenshots": [
-        "shots/naseem1.jpg",
-        "shots/naseem2.jpg",
-        "shots/naseem3.jpg",
-        "shots/naseem4.jpg",
-        "shots/naseem5.jpg"
-      ],
+      "screenshots": [],
       "developer": "سيف حازم"
     },
     {
@@ -73,15 +67,9 @@
       "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/daftar-v1.2/daftar-1.2.apk",
       "sha256": "fb376c5bfcac42e2bce14223bcfa4187a3fc1dc2c0fe913cb047dd2572c58106",
       "notes": "",
-      "icon": "icons/daftar.png",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/daftar-v1.2/daftar-icon.png",
       "category": "إنتاجية",
-      "screenshots": [
-        "shots/daftar1.jpg",
-        "shots/daftar2.jpg",
-        "shots/daftar3.jpg",
-        "shots/daftar4.jpg",
-        "shots/daftar5.jpg"
-      ],
+      "screenshots": [],
       "developer": "سيف حازم"
     },
     {
