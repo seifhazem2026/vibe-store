@@ -97,14 +97,14 @@
       "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-2.5.apk",
       "sha256": "18a7f22d751ff0a220abfdf77ea06ea55357b8df9f0f7bd21d050030d362f442",
       "notes": "الجديد في النسخة 2.5:\n• اللعبة دلوقتي مقفولة على الوضع الأفقي على مستوى الأندرويد نفسه (الاتجاهين)، ولو مسكت الموبايل طولي بتظهر شاشة \"لف موبايلك\" شيك بدل ما اللعبة تبان على جنب.\n• تحديث كامل لكل الأيقونات في اللعبة: الواجهة، الأزرار، القوائم، الموارد، كروت المباني والجنود والأبطال، وشاشات الهجوم والجيش، بشكل حديث واحد ووضوح عالي.\n• إصلاح صورة مدفع الحصار اللي كانت بخلفية سودا.\n• كل مميزات 2.4 زي ما هي.\n• مجانية بالكامل بدون إعلانات.",
-      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dominionwars-icon.png",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.4/dw24-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.4/dw24-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.4/dw24-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.4/dw24-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.4/dw24-shot5.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dw25-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dw25-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dw25-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dw25-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dw25-shot5.jpg"
       ],
       "developer": "سيف حازم"
     }
