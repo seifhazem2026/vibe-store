@@ -46,19 +46,18 @@
       "tagline": "تعلّم الإنجليزي بـ5000 كلمة",
       "desc": "تعلّم الإنجليزي بـ5000 كلمة: مسار تعلّم من A1، مراجعة قبل النوم، تصحيح النطق، قاموس، وقراءة حقيقية بشرح الكلمات.",
       "package": "com.seif.loghaty",
-      "version": "0.42",
-      "versionCode": 42,
+      "version": "0.43",
+      "versionCode": 43,
       "size": "39 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.42/kalima-0.42.apk",
-      "sha256": "cf4fe8684297acc25ef35a34b3d5c7addb3631d991839b98652c236f4452ad55",
-      "notes": "إصلاح زر كرّر وراي",
-      "icon": "icons/kalima.png",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.43/kalima-0.43.apk",
+      "sha256": "02bd7ab4174c167bb874eeb8639664805c07cf035024903e1406c163384a5269",
+      "notes": "شيلنا زرّي السابق والتالي من فيديو الكلمات\nصلّحنا أيقونة الإيقاف المؤقت\nبعد ما تكرر الكلمة صح، الفيديو بيكمل للكلمة اللي بعدها لوحده",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.43/kalima-icon.png",
       "category": "تعليم",
       "screenshots": [
-        "shots/kalima1.jpg",
-        "shots/kalima2.jpg",
-        "shots/kalima3.jpg",
-        "shots/kalima4.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.43/kalima-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.43/kalima-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.43/kalima-shot3.jpg"
       ],
       "developer": "سيف حازم"
     },
