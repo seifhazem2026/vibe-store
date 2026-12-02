@@ -1,95 +1,112 @@
 {
- "apps": [
-  {
-   "id": "naseem",
-   "name": "نسيم الوحي",
-   "tagline": "مصحف، تفسير، سيرة، أذكار",
-   "desc": "مصحف شريف بالتفسير، السيرة النبوية صوتية كاملة، أذكار الصباح والمساء، مواقيت الصلاة والأذان، اتجاه القبلة، التسميع بالميكروفون وقصص الأنبياء. الأذان يسكت بقلب الموبايل.",
-   "package": "com.hekaya.quranapp",
-   "version": "4.0",
-   "versionCode": 32,
-   "size": "12 ميجا",
-   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/naseem-v4.0/naseem-4.0.apk",
-   "sha256": "202af3a20438ddfc4af1d7abeadb8f692552c75d9b5eb7edc2039c8477433c7f",
-   "notes": "السيرة النبوية صوتي كامل\nالأذان يسكت بقلب الموبايل",
-   "icon": "icons/naseem.png",
-   "category": "ديني",
-   "screenshots": [
-    "shots/naseem1.jpg",
-    "shots/naseem2.jpg",
-    "shots/naseem3.jpg",
-    "shots/naseem4.jpg",
-    "shots/naseem5.jpg"
-   ],
-   "developer": "سيف حازم"
-  },
-  {
-   "id": "kalima",
-   "name": "كلِمة",
-   "tagline": "تعلّم الإنجليزي بـ5000 كلمة",
-   "desc": "تعلّم الإنجليزي بـ5000 كلمة: مسار تعلّم من A1، مراجعة قبل النوم، تصحيح النطق، قاموس، وقراءة حقيقية بشرح الكلمات.",
-   "package": "com.seif.loghaty",
-   "version": "0.42",
-   "versionCode": 42,
-   "size": "39 ميجا",
-   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.42/kalima-0.42.apk",
-   "sha256": "cf4fe8684297acc25ef35a34b3d5c7addb3631d991839b98652c236f4452ad55",
-   "notes": "إصلاح زر كرّر وراي",
-   "icon": "icons/kalima.png",
-   "category": "تعليم",
-   "screenshots": [
-    "shots/kalima1.jpg",
-    "shots/kalima2.jpg",
-    "shots/kalima3.jpg",
-    "shots/kalima4.jpg"
-   ],
-   "developer": "سيف حازم"
-  },
-  {
-   "id": "daftar",
-   "name": "دفتر الباحث",
-   "tagline": "ملاحظاتك ومراجعك في مكان واحد",
-   "desc": "رفيقك في رسالة الماجستير والبحث: مهام، مراجع بتوثيق APA، محاضرات بتسجيل صوتي، كتابة ومراجعة ملاحظات المشرف. بدون إنترنت.",
-   "package": "com.hekaya.daftar",
-   "version": "1.2",
-   "versionCode": 12,
-   "size": "0.3 ميجا",
-   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/daftar-v1.2/daftar-1.2.apk",
-   "sha256": "fb376c5bfcac42e2bce14223bcfa4187a3fc1dc2c0fe913cb047dd2572c58106",
-   "notes": "",
-   "icon": "icons/daftar.png",
-   "category": "إنتاجية",
-   "screenshots": [
-    "shots/daftar1.jpg",
-    "shots/daftar2.jpg",
-    "shots/daftar3.jpg",
-    "shots/daftar4.jpg",
-    "shots/daftar5.jpg"
-   ],
-   "developer": "سيف حازم"
-  },
-  {
-   "id": "dominionwars",
-   "name": "Dominion Wars",
-   "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
-   "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
-   "package": "com.seifhazem.dominionwars",
-   "version": "2.0",
-   "versionCode": 11,
-   "size": "14 ميجا",
-   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.0/dominionwars-2.0.apk",
-   "sha256": "e173c78ff2a7acaa869f2033a8e3a7a6717890fdb5d3483d9499502483454d6f",
-   "notes": "6 جنود جدد\n3 آلات حصار\n4 حيوانات أليفة\nتعاويذ جديدة، بالإضافة لتعاويذ البرق والشفاء والغضب والتجميد ومبنى مصنع التعاويذ\nمسار ذكي للأسوار\nمؤثرات النار والبناء\nقارة الليل: سفينة، معارك ليلية، وجنود الليل\nحملة قصة من 30 مهمة\nدوريات وبطولة أسبوعية\nديكورات\nكود مشاركة القاعدة\nطقس وفصول السنة\nدعم 120 هرتز\nقرية الليل: 5 مبانٍ قابلة للترقية وشظايا القمر\nشكل المباني المتضررة وتأثيرات قدرات الأبطال\nمهام يومية وباس الموسم من 20 مرحلة\n6 أبطال بمستويات وأشكال، منهم الكاهن (Priest)، البطل المحارب (Champion)، والدوق (Duke)، بيتفتحوا حسب مستوى مركز المدينة\nشاشة هجوم جديدة: ضباب، مؤقت، أشرطة الغنائم، لوحة النجوم، وزر الانسحاب\nاستكشاف 30 ثانية قبل الهجوم، مناطق ممنوع النزول فيها، والنزول بالضغط المستمر\nمؤثرات تدمير المباني: حطام، قطع ذهب، دخان، موجة صدمة، واهتزاز الشاشة\nشاشة الناجين وتحسينات في التوازن وموارد بداية جديدة",
-   "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dominionwars-icon.png",
-   "category": "ألعاب",
-   "screenshots": [
-    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot1.jpg",
-    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot2.jpg",
-    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot3.jpg",
-    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot4.jpg",
-    "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot5.jpg"
-   ],
-   "developer": "سيف حازم"
-  }
- ]
+  "apps": [
+    {
+      "id": "vibestore",
+      "name": "Vibe Store",
+      "tagline": "متجر تطبيقات سيف حازم",
+      "desc": "المتجر الرسمي لتطبيقات سيف حازم. حمّل التطبيقات وحدّثها من مكان واحد، مع استكمال التحميل بعد انقطاع النت ورسائل خطأ واضحة بالعربي.",
+      "package": "store.vibe",
+      "version": "1.3.5",
+      "versionCode": 10,
+      "size": "2 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/store/VibeStore-1.3.5.apk",
+      "sha256": "0a6f7932247b7df0610225d85e01149ad16817d6adea77777883018738fe93a5",
+      "notes": "تحديث المتجر من داخله: هيظهرلك شريط لما تنزل نسخة جديدة وتقدر تحدّث بضغطة واحدة. استكمال التحميل بعد انقطاع النت. رسائل خطأ أوضح بالعربي. إلغاء تقريب الصفحة بإصبعين.",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/store/VibeStore-icon.png",
+      "category": "أدوات",
+      "screenshots": [],
+      "developer": "سيف حازم"
+    },
+    {
+      "id": "naseem",
+      "name": "نسيم الوحي",
+      "tagline": "مصحف، تفسير، سيرة، أذكار",
+      "desc": "مصحف شريف بالتفسير، السيرة النبوية صوتية كاملة، أذكار الصباح والمساء، مواقيت الصلاة والأذان، اتجاه القبلة، التسميع بالميكروفون وقصص الأنبياء. الأذان يسكت بقلب الموبايل.",
+      "package": "com.hekaya.quranapp",
+      "version": "4.0",
+      "versionCode": 32,
+      "size": "12 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/naseem-v4.0/naseem-4.0.apk",
+      "sha256": "202af3a20438ddfc4af1d7abeadb8f692552c75d9b5eb7edc2039c8477433c7f",
+      "notes": "السيرة النبوية صوتي كامل\nالأذان يسكت بقلب الموبايل",
+      "icon": "icons/naseem.png",
+      "category": "ديني",
+      "screenshots": [
+        "shots/naseem1.jpg",
+        "shots/naseem2.jpg",
+        "shots/naseem3.jpg",
+        "shots/naseem4.jpg",
+        "shots/naseem5.jpg"
+      ],
+      "developer": "سيف حازم"
+    },
+    {
+      "id": "kalima",
+      "name": "كلِمة",
+      "tagline": "تعلّم الإنجليزي بـ5000 كلمة",
+      "desc": "تعلّم الإنجليزي بـ5000 كلمة: مسار تعلّم من A1، مراجعة قبل النوم، تصحيح النطق، قاموس، وقراءة حقيقية بشرح الكلمات.",
+      "package": "com.seif.loghaty",
+      "version": "0.42",
+      "versionCode": 42,
+      "size": "39 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.42/kalima-0.42.apk",
+      "sha256": "cf4fe8684297acc25ef35a34b3d5c7addb3631d991839b98652c236f4452ad55",
+      "notes": "إصلاح زر كرّر وراي",
+      "icon": "icons/kalima.png",
+      "category": "تعليم",
+      "screenshots": [
+        "shots/kalima1.jpg",
+        "shots/kalima2.jpg",
+        "shots/kalima3.jpg",
+        "shots/kalima4.jpg"
+      ],
+      "developer": "سيف حازم"
+    },
+    {
+      "id": "daftar",
+      "name": "دفتر الباحث",
+      "tagline": "ملاحظاتك ومراجعك في مكان واحد",
+      "desc": "رفيقك في رسالة الماجستير والبحث: مهام، مراجع بتوثيق APA، محاضرات بتسجيل صوتي، كتابة ومراجعة ملاحظات المشرف. بدون إنترنت.",
+      "package": "com.hekaya.daftar",
+      "version": "1.2",
+      "versionCode": 12,
+      "size": "0.3 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/daftar-v1.2/daftar-1.2.apk",
+      "sha256": "fb376c5bfcac42e2bce14223bcfa4187a3fc1dc2c0fe913cb047dd2572c58106",
+      "notes": "",
+      "icon": "icons/daftar.png",
+      "category": "إنتاجية",
+      "screenshots": [
+        "shots/daftar1.jpg",
+        "shots/daftar2.jpg",
+        "shots/daftar3.jpg",
+        "shots/daftar4.jpg",
+        "shots/daftar5.jpg"
+      ],
+      "developer": "سيف حازم"
+    },
+    {
+      "id": "dominionwars",
+      "name": "Dominion Wars",
+      "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
+      "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
+      "package": "com.seifhazem.dominionwars",
+      "version": "2.0",
+      "versionCode": 11,
+      "size": "14 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.0/dominionwars-2.0.apk",
+      "sha256": "e173c78ff2a7acaa869f2033a8e3a7a6717890fdb5d3483d9499502483454d6f",
+      "notes": "6 جنود جدد\n3 آلات حصار\n4 حيوانات أليفة\nتعاويذ جديدة، بالإضافة لتعاويذ البرق والشفاء والغضب والتجميد ومبنى مصنع التعاويذ\nمسار ذكي للأسوار\nمؤثرات النار والبناء\nقارة الليل: سفينة، معارك ليلية، وجنود الليل\nحملة قصة من 30 مهمة\nدوريات وبطولة أسبوعية\nديكورات\nكود مشاركة القاعدة\nطقس وفصول السنة\nدعم 120 هرتز\nقرية الليل: 5 مبانٍ قابلة للترقية وشظايا القمر\nشكل المباني المتضررة وتأثيرات قدرات الأبطال\nمهام يومية وباس الموسم من 20 مرحلة\n6 أبطال بمستويات وأشكال، منهم الكاهن (Priest)، البطل المحارب (Champion)، والدوق (Duke)، بيتفتحوا حسب مستوى مركز المدينة\nشاشة هجوم جديدة: ضباب، مؤقت، أشرطة الغنائم، لوحة النجوم، وزر الانسحاب\nاستكشاف 30 ثانية قبل الهجوم، مناطق ممنوع النزول فيها، والنزول بالضغط المستمر\nمؤثرات تدمير المباني: حطام، قطع ذهب، دخان، موجة صدمة، واهتزاز الشاشة\nشاشة الناجين وتحسينات في التوازن وموارد بداية جديدة",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dominionwars-icon.png",
+      "category": "ألعاب",
+      "screenshots": [
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v0.5/dw-shot5.jpg"
+      ],
+      "developer": "سيف حازم"
+    }
+  ]
 }
