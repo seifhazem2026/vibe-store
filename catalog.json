@@ -15,6 +15,22 @@
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/store/VibeStore-icon.png",
       "category": "أدوات",
       "screenshots": [],
+  "apps": [
+    {
+      "id": "vibestore",
+      "name": "Vibe Store",
+      "tagline": "متجر تطبيقات سيف حازم",
+      "desc": "المتجر الرسمي لتطبيقات سيف حازم. حمّل التطبيقات وحدّثها من مكان واحد، مع استكمال التحميل بعد انقطاع النت ورسائل خطأ واضحة بالعربي.",
+      "package": "store.vibe",
+      "version": "1.3.9",
+      "versionCode": 14,
+      "size": "2 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/store/VibeStore-1.3.9.apk",
+      "sha256": "c870b5b07dcfe082071df7030de6009c6efd480a79f9faebfe4379fbd80d557a",
+      "notes": "التحميل بقى بيكمل في الخلفية حتى لو خرجت من المتجر، مع إشعار بيوضح التقدم والوقت المتبقي بالدقايق والثواني. ووقت التحميل بيظهر جنب نسبة التقدم جوه المتجر كمان.",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/store/VibeStore-icon.png",
+      "category": "أدوات",
+      "screenshots": [],
       "developer": "سيف حازم"
     },
     {
@@ -91,22 +107,22 @@
       "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "2.6",
-      "versionCode": 17,
+      "version": "2.7",
+      "versionCode": 18,
       "size": "15.3 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.6/dominionwars-2.6.apk",
-      "sha256": "05b69aca2f50319ff8d140bdf3ce7bf1920f794a7668f8ccf23c5b3815b905f0",
-      "notes": "الجديد في النسخة 2.6:\n• واجهة منظمة بالكامل: الموارد فوق يمين، البروفايل فوق شمال، والهجوم والبناء في الأركان من غير أي تداخل.\n• الواجهة بحجم ثابت ومتجاوبة مع أي موبايل، والتكبير بالأصبعين بيأثر على العالم بس.\n• إطارات وأزرار وخانات أيقونات أفخم.\n• رسومات أحدث للقوات والأبطال والمباني، وشنطة جديدة.\n• موسيقى حرب جديدة: ثيم للقرية وثيم للمعركة.\n• إصلاحات وتحسينات.",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/dominionwars-2.7.apk",
+      "sha256": "1cbc34004a0f7b0d0dd4f1c700e0ee3aa94ef12f59a1d7a375346fbe32a1aa46",
+      "notes": "واجهة جديدة بالكامل بشكل عصري: إطارات وأزرار وكروت وقوائم وأيقونات جديدة وشريط علوي بأسلوب الألعاب الحديثة. مهم: التحديث ده موقّع بمفتاح جديد، فلازم تمسح النسخة القديمة من اللعبة الأول وبعدين تثبّت الجديدة. حسابك المتزامن مع السيرفر بيرجع تلقائيًا لما تسجل دخول.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.6/dw26-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.6/dw26-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.6/dw26-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.6/dw26-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.6/dw26-shot5.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/dw27-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/3-dw27-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/4-dw27-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/6-dw27-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/7-dw27-shot5.jpg"
       ],
       "developer": "سيف حازم"
     }
   ]
-}
+    }
