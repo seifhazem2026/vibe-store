@@ -78,20 +78,20 @@
       "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "4.0",
-      "versionCode": 31,
-      "size": "14.1 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.0/dominionwars-4.0.apk",
-      "sha256": "b294837db2983514c94194e4b19ca0155836becb3a99da6194cbced0cd0dd342",
-      "notes": "تحديث 4.0: واجهة علوية خيالية علمية (لوحة اللاعب وبطاقات المدينة والبناؤون)، شريط موارد زجاجي لامع بأرقام كبيرة بحواف سوداء في القريتين، قائمة المزيد بـ 8 مجموعات، أزرار بناء وهجوم وجيش بأيقوناتك، معاينة حقيقية لكل ثيم، أسوار متصلة، وأجواء ليلية للقرية الليلية. ثبّته فوق القديمة.",
+      "version": "4.1",
+      "versionCode": 32,
+      "size": "14.2 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dominionwars-4.1.apk",
+      "sha256": "f497260d650987ec5067e99f2615814a67cec2dc11227f12925fa67c6df9f2f0",
+      "notes": "شريط الموارد بنفس مرجعك: أيقونات الجوهرة والنفط والقطرة الوردية وعملة النجمة مقصوصة من صورتك، زجاج شفاف وحدود ملونة ورقم بحدود سوداء، وبنفس الشكل في القرية الليلية. شارة المالك بعيدة عن الجوهرة. بطاقة المدينة والبناؤون جنب بعض، والهدف ثابت تحتهم بدون تداخل. لوحة اللاعب: زوايا وشريط خبرة بنسبة مئوية.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.0/dw40-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.0/dw40-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.0/dw40-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.0/dw40-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.0/dw40-shot5.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot5.jpg"
       ],
       "developer": "سيف حازم"
     }
