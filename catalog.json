@@ -78,20 +78,20 @@
       "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "3.0",
-      "versionCode": 21,
+      "version": "3.1",
+      "versionCode": 22,
       "size": "13.3 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.0/dominionwars-3.0.apk",
-      "sha256": "04d2b27456456b124e96bc6e8aeeb4a3cdbdfabe5edf0979cd530ca8789b28a6",
-      "notes": "تحديث 3.0: القرية الليلية بقت فيها أسوار. ارسم الأسوار بالسحب على الأرض، وطوّرها لحد مستوى يتفتح مع قاعة الليل. نفس المفتاح، ثبّته فوق القديمة وتقدمك محفوظ.",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.1/dominionwars-3.1.apk",
+      "sha256": "fa3033ffa9f8d9733a0d9fc7f317afe29ae0aa8f5fe17fc25fe4840e74334c59",
+      "notes": "تحديث 3.1: معارك ليلية حقيقية! هاجم قرى ليلية بالجيش الليلي والأسوار بتصد القوات. معسكر جيش ليلي، وملك ليلي واحد بقدرتين (طيران وأرضي) بتختار منهم قبل المعركة وبيتطور بالمستويات. نفس المفتاح، ثبّته فوق القديمة وتقدمك محفوظ.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.0/dw30-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.0/dw30-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.0/dw30-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.0/dw30-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.0/dw30-shot5.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.1/dw31-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.1/dw31-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.1/dw31-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.1/dw31-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.1/dw31-shot5.jpg"
       ],
       "developer": "سيف حازم"
     }
