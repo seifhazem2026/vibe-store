@@ -78,20 +78,20 @@
       "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "3.6",
-      "versionCode": 27,
+      "version": "3.7",
+      "versionCode": 28,
       "size": "14.1 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.6/dominionwars-3.6.apk",
-      "sha256": "7c64435d6d644e050d2824d7d6ff0c18ba759eca4fa8b2e109beae878001bf26",
-      "notes": "تحديث 3.6: السفينة المحطّمة بقت نفس الرصيف والقارب بتوع صورتك لكن مدمّرة ومحروقة ومكسورة وبتطلع دخان. الأسوار: بتتحط قطعة قطعة، كل قطعة صغيرة (تقريبا ثلث الحجم) جنب بعض، في القرية العادية والليلية، وكلهم بيبدأوا فاضيين. نفس المفتاح، ثبّته فوق القديمة وتقدمك محفوظ.",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.7/dominionwars-3.7.apk",
+      "sha256": "b5a09f9e6031789ed0597af6dccfe3718781976e336b7c021f55bded7c7949a8",
+      "notes": "تحديث 3.7: السفينة المحطّمة بقت أكتر دمار: هيكل مشقوق، ونافورة الرافعة مكسورة، وألواح مهشّمة، وأجزاء منهارة وحطام كتير وسواد. ومركز المدينة والمدفع والأسوار بقوا بلون وتوهج مختلف مع كل مستوى مركز مدينة من 1 لـ 19 (وفوق مركز المدينة نقط بعدد مستواه). نفس المفتاح، ثبّته فوق القديمة وتقدمك محفوظ.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.6/dw36-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.6/dw36-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.6/dw36-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.6/dw36-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.6/dw36-shot5.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.7/dw37-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.7/dw37-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.7/dw37-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.7/dw37-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.7/dw37-shot5.jpg"
       ],
       "developer": "سيف حازم"
     }
