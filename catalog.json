@@ -78,20 +78,20 @@
       "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "3.2",
-      "versionCode": 23,
-      "size": "13.3 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.2/dominionwars-3.2.apk",
-      "sha256": "b4fce0f0d01a049e6387d701b5914700cb072490011bb42b28de746690243ba8",
-      "notes": "تحديث 3.2: الأعداء بقوا يهاجموا قريتك الليلية زي القرية العادية! دافع بالأسوار والأبراج والجيش الليلي. فيه درع حماية بعد الهجوم في القريتين (الليلية والعادية)، وتقدر تهاجم قرى ليلية للاعبين حقيقيين. نفس المفتاح، ثبّته فوق القديمة وتقدمك محفوظ.",
+      "version": "3.3",
+      "versionCode": 24,
+      "size": "13.8 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.3/dominionwars-3.3.apk",
+      "sha256": "a5d6c715a4406d1ed9509c022b0de53c4d461e1b4b9888ab5747b76112e4d937",
+      "notes": "تحديث 3.3: الأرض بقت ثابتة ومش بتخضر وإنت بتحرك الخريطة. الأسوار مش موجودة في البداية، إنت اللي ترسمها من البناء. وفيه شاشة «تغيير المنظر» من المزيد: تختار منظر القرية الأم ومنظر أرض الحرب من 7 مناظر. نفس المفتاح، ثبّته فوق القديمة وتقدمك محفوظ.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.2/dw32-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.2/dw32-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.2/dw32-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.2/dw32-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.2/dw32-shot5.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.3/dw33-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.3/dw33-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.3/dw33-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.3/dw33-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.3/dw33-shot5.jpg"
       ],
       "developer": "سيف حازم"
     }
