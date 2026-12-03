@@ -78,20 +78,20 @@
       "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "4.7",
-      "versionCode": 38,
+      "version": "4.8",
+      "versionCode": 39,
       "size": "36.0 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.7/dominionwars-4.7.apk",
-      "sha256": "32e67cb856398313e7f6535732e80e19ae973bea32fadc7d22ff3a8f60f45bd8",
-      "notes": "٤.٧: السفينة بقت برّة أرض القرية في بحيرة لوحدها بعيد عن المباني، وتنضيف كل نصوص اللعبة والمتجر من أي أسماء ألعاب تانية.",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.8/dominionwars-4.8.apk",
+      "sha256": "31d8b22a8caa770802d2969b2a780f21b696898c7cdce32fbf86fcb8b356c0d8",
+      "notes": "٤.٨: للسفينة جزيرة صغيرة بسور لوحدها برّة القرية، الثيمات بقت مرسومة على الأرض كلها من طرف لطرف بدل الصور الملزوقة، وأيقونات الشريط العلوي أصغر، ومفيش أي أسماء ألعاب تانية في اللعبة أو المتجر.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.7/dw47-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.7/dw47-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.7/dw47-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.7/dw47-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.7/dw47-shot5.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.8/dw48-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.8/dw48-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.8/dw48-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.8/dw48-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.8/dw48-shot5.jpg"
       ],
       "developer": "سيف حازم"
     }
