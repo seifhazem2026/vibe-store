@@ -78,20 +78,20 @@
       "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "2.7",
-      "versionCode": 18,
-      "size": "15.3 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/dominionwars-2.7.apk",
-      "sha256": "1cbc34004a0f7b0d0dd4f1c700e0ee3aa94ef12f59a1d7a375346fbe32a1aa46",
-      "notes": "واجهة جديدة بالكامل بشكل عصري: إطارات وأزرار وكروت وقوائم وأيقونات جديدة وشريط علوي بأسلوب الألعاب الحديثة. مهم: التحديث ده موقّع بمفتاح جديد، فلازم تمسح النسخة القديمة من اللعبة الأول وبعدين تثبّت الجديدة. حسابك المتزامن مع السيرفر بيرجع تلقائيًا لما تسجل دخول.",
+      "version": "2.8",
+      "versionCode": 19,
+      "size": "10.3 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.8/dominionwars-2.8.apk",
+      "sha256": "82b15f8378521aa8c984f61c3764bb12aeb52de2b64e89dcaefa69f41b61070a",
+      "notes": "تحديث شامل: كاميرا بتتابع البطل، وضع تدريب، لازر وتلج، قوارب حربية، رتب وشهرة، مخبأ يحمي موارد، معمل تطوير، تحسين الأداء وإصلاح التهنيج، وتطوير القرية الأساسية والقرية الليلية. التحديث بنفس المفتاح، ثبّته فوق النسخة القديمة وحسابك زي ما هو.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/dw27-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/3-dw27-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/4-dw27-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/6-dw27-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.7/7-dw27-shot5.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.8/dw28-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.8/dw28-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.8/dw28-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.8/dw28-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.8/dw28-shot5.jpg"
       ],
       "developer": "سيف حازم"
     }
