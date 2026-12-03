@@ -78,20 +78,20 @@
       "tagline": "لعبة بناء مزرعة وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ مزرعتك وطوّر دفاعاتك ودرّب جيشك وخض معارك مع أصحابك. بالعربي والإنجليزي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "4.1",
-      "versionCode": 32,
+      "version": "4.2",
+      "versionCode": 33,
       "size": "14.2 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dominionwars-4.1.apk",
-      "sha256": "f497260d650987ec5067e99f2615814a67cec2dc11227f12925fa67c6df9f2f0",
-      "notes": "شريط الموارد بنفس مرجعك: أيقونات الجوهرة والنفط والقطرة الوردية وعملة النجمة مقصوصة من صورتك، زجاج شفاف وحدود ملونة ورقم بحدود سوداء، وبنفس الشكل في القرية الليلية. شارة المالك بعيدة عن الجوهرة. بطاقة المدينة والبناؤون جنب بعض، والهدف ثابت تحتهم بدون تداخل. لوحة اللاعب: زوايا وشريط خبرة بنسبة مئوية.",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.2/dominionwars-4.2.apk",
+      "sha256": "9579128d275448dd9f64f3b469233577c20bbf82afd6824eb16d072493adf0d5",
+      "notes": "لوحة اللاعب وبطاقات المدينة والبناؤون وشريط الهدف بنفس مظهر مرجعك. الهدف ثابت لا يتحرك. تم حذف السوق والمستشفى من قائمة البناء. طريقة وضع الأسوار الجديدة: مربع أخضر يتبع إصبعك، وسيب إيدك لتثبيت سور واحد، والمس السور لمسحه، مع زر رسم متواصل اختياري.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.1/dw41-shot5.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.2/dw42-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.2/dw42-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.2/dw42-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.2/dw42-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v4.2/dw42-shot5.jpg"
       ],
       "developer": "سيف حازم"
     }
