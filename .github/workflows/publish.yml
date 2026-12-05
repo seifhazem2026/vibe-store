@@ -1,0 +1,41 @@
+name: publish-store
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch -q origin apk-staging
+          git show origin/apk-staging:VibeStore-1.4.0.apk > VibeStore-1.4.0.apk
+          SHA=$(sha256sum VibeStore-1.4.0.apk | cut -d' ' -f1)
+          git show origin/apk-staging:sha.txt | grep -q "$SHA"
+          AS=$(ls $ANDROID_HOME/build-tools/*/apksigner | tail -1)
+          $AS verify --print-certs VibeStore-1.4.0.apk | grep -q 11de82947a7770b17122e2c6992a1f44d8ae3b08e444b06092550d58d27adc07
+          cp VibeStore-1.4.0.apk VibeStore.apk
+          gh release upload store VibeStore-1.4.0.apk VibeStore.apk --clobber
+          cat > upd.py <<'PY'
+          import json,sys
+          d=json.load(open('catalog.json',encoding='utf-8'))
+          for a in d['apps']:
+              if a['id']=='vibestore':
+                  a['version']='1.4.0'; a['versionCode']=15
+                  a['apk_url']='https://github.com/seifhazem2026/vibe-store/releases/download/store/VibeStore-1.4.0.apk'
+                  a['sha256']=sys.argv[1]
+                  a['notes']='لو التثبيت فشل، المتجر دلوقتي بيقولك السبب بالظبط (مع الكود) وبيرجّعلك زر ثبّت يدوياً.'
+          json.dump(d,open('catalog.json','w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          PY
+          python3 upd.py "$SHA"
+          git config user.name bot && git config user.email bot@example.com
+          git add catalog.json && git commit -qm "Vibe Store 1.4.0 catalog"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+          gh release upload store catalog.json --clobber
+          curl -s "https://purge.jsdelivr.net/gh/seifhazem2026/vibe-store@main/catalog.json" | head -c 300

@@ -1,0 +1,19 @@
+name: sync-catalog
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: sync
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          python3 -c "import json;json.load(open('catalog.json',encoding='utf-8'))"
+          gh release upload store catalog.json --clobber
+          curl -s "https://purge.jsdelivr.net/gh/seifhazem2026/vibe-store@main/catalog.json" | head -c 100

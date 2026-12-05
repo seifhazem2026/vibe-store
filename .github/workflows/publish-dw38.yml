@@ -1,0 +1,60 @@
+name: publish-dw38
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          git fetch -q origin apk-staging
+          git show origin/apk-staging:dominionwars-3.8.apk > dominionwars-3.8.apk
+          SHA=$(sha256sum dominionwars-3.8.apk | cut -d' ' -f1)
+          git show origin/apk-staging:sha.txt | grep -q "$SHA"
+          AS=$(ls $ANDROID_HOME/build-tools/*/apksigner | sort -V | tail -1)
+          curl -sfL -o old.apk https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.7/dominionwars-3.7.apk
+          $AS verify --print-certs dominionwars-3.8.apk | grep SHA-256 > n.c
+          $AS verify --print-certs old.apk | grep SHA-256 > o.c
+          diff n.c o.c
+          gh release view dominionwars-v3.8 >/dev/null 2>&1 || gh release create dominionwars-v3.8 --title "Dominion Wars 3.8" --notes "Dominion Wars 3.8"
+          gh release upload dominionwars-v3.8 dominionwars-3.8.apk --clobber
+          for i in 1 2 3 4 5; do git show origin/apk-staging:dw38-shot$i.jpg > dw38-shot$i.jpg; done
+          gh release upload dominionwars-v3.8 dw38-shot1.jpg dw38-shot2.jpg dw38-shot3.jpg dw38-shot4.jpg dw38-shot5.jpg --clobber
+          git pull -q --rebase origin main
+          cat > upd.py <<'PY'
+          import json,sys
+          d=json.load(open('catalog.json',encoding='utf-8'))
+          n=0
+          for a in d['apps']:
+              if a['id']=='dominionwars':
+                  a['version']='3.8'; a['versionCode']=29
+                  a['apk_url']='https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.8/dominionwars-3.8.apk'
+                  a['sha256']=sys.argv[1]
+                  a['notes']=open('notes.txt',encoding='utf-8').read().strip()
+                  a['screenshots']=['https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.8/dw38-shot%d.jpg'%i for i in range(1,6)]
+                  a['size']=sys.argv[2]
+                  n+=1
+          assert n==1
+          json.dump(d,open('catalog.json','w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          PY
+          cat > notes.txt <<'NOTES'
+          تحديث 3.8: بداية فاضية تماماً للقريتين (حتى مركز المدينة) وتم تصفير تقدمك القديم مرة واحدة بموافقتك (الحساب واللغة محفوظين). أسوار قطع صغيرة بتتوصل ببعض (مستقيم، ركن، T، تقاطع) حجر بخشب. شكل مختلف لكل المباني مع كل مستوى مركز مدينة 1-19، والقرية الليلية بتتغير مع مستوى قاعة الليل 1-10. السفينة المحطمة أكتر دمار. أزرار جديدة بالزجاج (بناء، هجوم، جيش) وشريط الموارد بشكل عصري. ثبّته فوق القديمة.
+          NOTES
+          python3 upd.py "$SHA" "$(python3 -c "import os;print(round(os.path.getsize('dominionwars-3.8.apk')/1048576,1))") ميجا"
+          python3 -c "import json;json.load(open('catalog.json',encoding='utf-8'))"
+          git config user.name bot && git config user.email bot@example.com
+          git add catalog.json && git commit -qm "Dominion Wars 3.8 catalog"
+          git push -q origin HEAD:main
+          gh release upload dominionwars-v3.8 catalog.json --clobber
+          gh release upload store catalog.json --clobber
+          sleep 5
+          curl -sfI https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v3.8/dominionwars-3.8.apk | head -1
+          curl -s https://raw.githubusercontent.com/seifhazem2026/vibe-store/main/catalog.json | grep -c "$SHA"
+          curl -s https://purge.jsdelivr.net/gh/seifhazem2026/vibe-store@main/catalog.json | head -c 200 || true

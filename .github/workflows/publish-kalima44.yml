@@ -1,0 +1,56 @@
+name: publish-kalima44
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          WANT=5f72a671525fbd28e42e3eb4cf44578c57da7913c1f03944da5ba5e8027923b1
+          curl -sfL -o kalima-0.44.apk 'https://tmpfiles.org/dl/1796233614.ab9f40e6507673f3/wwAFuc938nAp/kalima-v0.44.apk'
+          SHA=$(sha256sum kalima-0.44.apk | cut -d' ' -f1)
+          test "$SHA" = "$WANT"
+          AS=$(ls $ANDROID_HOME/build-tools/*/apksigner | sort -V | tail -1)
+          curl -sfL -o old.apk https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.43/kalima-0.43.apk
+          $AS verify --print-certs kalima-0.44.apk | grep SHA-256 > n.c
+          $AS verify --print-certs old.apk | grep SHA-256 > o.c
+          diff n.c o.c
+          gh release view kalima-v0.44 >/dev/null 2>&1 || gh release create kalima-v0.44 --title "Kalima 0.44" --notes "Kalima 0.44"
+          gh release upload kalima-v0.44 kalima-0.44.apk --clobber
+          git pull -q --rebase origin main
+          cat > upd.py <<'PY'
+          import json,sys
+          d=json.load(open('catalog.json',encoding='utf-8'))
+          n=0
+          for a in d['apps']:
+              if a['id']=='kalima':
+                  a['version']='0.44'; a['versionCode']=44
+                  a['apk_url']='https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.44/kalima-0.44.apk'
+                  a['sha256']=sys.argv[1]
+                  a['notes']=open('notes.txt',encoding='utf-8').read().strip()
+                  n+=1
+          assert n==1
+          json.dump(d,open('catalog.json','w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          PY
+          cat > notes.txt <<'NOTES'
+          شيلنا مؤقّت التقليب التلقائي من فيديو الكلمات
+          جملة المثال دلوقتي ظاهرة فوق كل كلمة
+          زرّين تخطي والسابق + السحب يمين وشمال، والتقدم بيتحسب بس لما تكرر الكلمة والجملة صح
+          NOTES
+          python3 upd.py "$SHA"
+          python3 -c "import json;json.load(open('catalog.json',encoding='utf-8'))"
+          git config user.name bot && git config user.email bot@example.com
+          git add catalog.json && git commit -qm "Kalima 0.44 catalog"
+          git push -q origin HEAD:main
+          gh release upload kalima-v0.44 catalog.json --clobber
+          sleep 5
+          curl -sfI https://github.com/seifhazem2026/vibe-store/releases/download/kalima-v0.44/kalima-0.44.apk | head -1
+          curl -s https://raw.githubusercontent.com/seifhazem2026/vibe-store/main/catalog.json | grep -c "$SHA"
