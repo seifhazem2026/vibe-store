@@ -45,7 +45,7 @@ jobs:
           json.dump(d,open('catalog.json','w',encoding='utf-8'),ensure_ascii=False,indent=2)
           PY
           cat > notes.txt <<'NOTES'
-تحديث 5.4: اللعبة بتبدأ من المستوى الأول بكوك البنّاء وبيتكلم بصوته، والثيمات بقت بأرضيات حقيقية للساكورا والصحراء والشتاء، والقرية الليلية بشخصية ظاهرة، وإصلاحات للحفظ والثيمات. ثبّته فوق القديمة.
+          تحديث 5.4: اللعبة بتبدأ من المستوى الأول بكوك البنّاء وبيتكلم بصوته، والثيمات بقت بأرضيات حقيقية للساكورا والصحراء والشتاء، والقرية الليلية بشخصية ظاهرة، وإصلاحات للحفظ والثيمات. ثبّته فوق القديمة.
           NOTES
           python3 upd.py "$SHA" "$(python3 -c "import os;print(round(os.path.getsize('dominionwars-5.4.apk')/1048576,1))") ميجا"
           python3 -c "import json;json.load(open('catalog.json',encoding='utf-8'))"
