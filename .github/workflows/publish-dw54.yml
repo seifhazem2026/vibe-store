@@ -1,0 +1,60 @@
+name: publish-dw54
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          git fetch -q origin apk-staging
+          git show origin/apk-staging:dominionwars-5.4.apk > dominionwars-5.4.apk
+          SHA=$(sha256sum dominionwars-5.4.apk | cut -d' ' -f1)
+          git show origin/apk-staging:sha.txt | grep -q "$SHA"
+          AS=$(ls $ANDROID_HOME/build-tools/*/apksigner | sort -V | tail -1)
+          curl -sfL -o old.apk https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v5.0/dominionwars-5.0.apk
+          $AS verify --print-certs dominionwars-5.4.apk | grep SHA-256 > n.c
+          $AS verify --print-certs old.apk | grep SHA-256 > o.c
+          diff n.c o.c
+          gh release view dominionwars-v5.4 >/dev/null 2>&1 || gh release create dominionwars-v5.4 --title "Dominion Wars 5.4" --notes "Dominion Wars 5.4"
+          gh release upload dominionwars-v5.4 dominionwars-5.4.apk --clobber
+          for i in 1 2 3 4 5; do git show origin/apk-staging:dw54-shot$i.jpg > dw54-shot$i.jpg; done
+          gh release upload dominionwars-v5.4 dw54-shot1.jpg dw54-shot2.jpg dw54-shot3.jpg dw54-shot4.jpg dw54-shot5.jpg --clobber
+          git pull -q --rebase origin main
+          cat > upd.py <<'PY'
+          import json,sys
+          d=json.load(open('catalog.json',encoding='utf-8'))
+          n=0
+          for a in d['apps']:
+              if a['id']=='dominionwars':
+                  a['version']='5.4'; a['versionCode']=45
+                  a['apk_url']='https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v5.4/dominionwars-5.4.apk'
+                  a['sha256']=sys.argv[1]
+                  a['notes']=open('notes.txt',encoding='utf-8').read().strip()
+                  a['screenshots']=['https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v5.4/dw54-shot%d.jpg'%i for i in range(1,6)]
+                  a['size']=sys.argv[2]
+                  n+=1
+          assert n==1
+          json.dump(d,open('catalog.json','w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          PY
+          cat > notes.txt <<'NOTES'
+تحديث 5.4: اللعبة بتبدأ من المستوى الأول بكوك البنّاء وبيتكلم بصوته، والثيمات بقت بأرضيات حقيقية للساكورا والصحراء والشتاء، والقرية الليلية بشخصية ظاهرة، وإصلاحات للحفظ والثيمات. ثبّته فوق القديمة.
+          NOTES
+          python3 upd.py "$SHA" "$(python3 -c "import os;print(round(os.path.getsize('dominionwars-5.4.apk')/1048576,1))") ميجا"
+          python3 -c "import json;json.load(open('catalog.json',encoding='utf-8'))"
+          git config user.name bot && git config user.email bot@example.com
+          git add catalog.json && git commit -qm "Dominion Wars 5.4 catalog"
+          git push -q origin HEAD:main
+          gh release upload dominionwars-v5.4 catalog.json --clobber
+          gh release upload store catalog.json --clobber
+          sleep 5
+          curl -sfI https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v5.4/dominionwars-5.4.apk | head -1
+          curl -s https://raw.githubusercontent.com/seifhazem2026/vibe-store/main/catalog.json | grep -c "$SHA"
+          curl -s https://purge.jsdelivr.net/gh/seifhazem2026/vibe-store@main/catalog.json | head -c 200 || true
