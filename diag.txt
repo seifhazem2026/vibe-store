@@ -1,95 +1,211 @@
 == files ==
 total 36
-drwxr-xr-x 5 runner runner 4096 Dec  9 01:32 .
-drwxr-xr-x 3 runner runner 4096 Dec  9 01:32 ..
-drwxr-xr-x 7 runner runner 4096 Dec  9 01:32 .git
-drwxr-xr-x 3 runner runner 4096 Dec  9 01:32 .github
--rw-r--r-- 1 runner runner   50 Dec  9 01:32 README.md
-drwxr-xr-x 2 runner runner 4096 Dec  9 01:32 build
--rw-r--r-- 1 runner runner 6696 Dec  9 01:32 catalog.json
--rw-r--r-- 1 runner runner   12 Dec  9 01:33 diag.txt
+drwxr-xr-x 5 runner runner 4096 Dec  9 01:37 .
+drwxr-xr-x 3 runner runner 4096 Dec  9 01:37 ..
+drwxr-xr-x 7 runner runner 4096 Dec  9 01:37 .git
+drwxr-xr-x 3 runner runner 4096 Dec  9 01:37 .github
+-rw-r--r-- 1 runner runner   50 Dec  9 01:37 README.md
+drwxr-xr-x 4 runner runner 4096 Dec  9 01:37 build
+-rw-r--r-- 1 runner runner 6696 Dec  9 01:37 catalog.json
+-rw-r--r-- 1 runner runner   12 Dec  9 01:52 diag.txt
 build:
+app
 aurenza.keystore
+build.gradle
 build.log
+gradle
+gradle.properties
+gradlew
+gradlew.bat
+manifest-checksum.txt
+settings.gradle
+store_icon.png
 twa-manifest.json
+
+build/app:
+build.gradle
+src
+
+build/app/src:
+main
+
+build/app/src/main:
+AndroidManifest.xml
+java
+res
+
+build/app/src/main/java:
+com
+
+build/app/src/main/java/com:
+aurenza
+
+build/app/src/main/java/com/aurenza:
+app
+
+build/app/src/main/java/com/aurenza/app:
+Application.java
+DelegationService.java
+LauncherActivity.java
+
+build/app/src/main/res:
+drawable-anydpi
+drawable-hdpi
+drawable-mdpi
+drawable-xhdpi
+drawable-xxhdpi
+drawable-xxxhdpi
+mipmap-anydpi-v26
+mipmap-hdpi
+mipmap-mdpi
+mipmap-xhdpi
+mipmap-xxhdpi
+mipmap-xxxhdpi
+raw
+values
+xml
+
+build/app/src/main/res/drawable-anydpi:
+shortcut_legacy_background.xml
+
+build/app/src/main/res/drawable-hdpi:
+ic_notification_icon.png
+splash.png
+
+build/app/src/main/res/drawable-mdpi:
+ic_notification_icon.png
+splash.png
+
+build/app/src/main/res/drawable-xhdpi:
+ic_notification_icon.png
+splash.png
+
+build/app/src/main/res/drawable-xxhdpi:
+ic_notification_icon.png
+splash.png
+
+build/app/src/main/res/drawable-xxxhdpi:
+ic_notification_icon.png
+splash.png
+
 == build log tail ==
-8.1 Google Data APIs
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-8.1.1 If you use any API to retrieve data from Google, you acknowledge that the data may be protected by intellectual property rights which are owned by Google or those parties that provide the data (or by other persons or companies on their behalf). Your use of any such API may be subject to additional Terms of Service. You may not modify, rent, lease, loan, sell, distribute or create derivative works based on this data (either in whole or in part) unless allowed by the relevant Terms of Service.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-8.1.2 If you use any API to retrieve a user's data from Google, you acknowledge and agree that you shall retrieve data only with the user's explicit consent and only when, and for the limited purposes for which, the user has given you permission to do so. If you use the Android Recognition Service API, documented at the following URL: https://developer.android.com/reference/android/speech/RecognitionService, as updated from time to time, you acknowledge that the use of the API is subject to the Data Processing Addendum for Products where Google is a Data Processor, which is located at the following URL: https://privacy.google.com/businesses/gdprprocessorterms/, as updated from time to time. By clicking to accept, you hereby agree to the terms of the Data Processing Addendum for Products where Google is a Data Processor.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-9. Terminating the License Agreement
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-9.1 The License Agreement will continue to apply until terminated by either you or Google as set out below.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-9.2 If you want to terminate the License Agreement, you may do so by ceasing your use of the SDK and any relevant developer credentials.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-9.3 Google may at any time, terminate the License Agreement with you if: (A) you have breached any provision of the License Agreement; or (B) Google is required to do so by law; or (C) the partner with whom Google offered certain parts of SDK (such as APIs) to you has terminated its relationship with Google or ceased to offer certain parts of the SDK to you; or (D) Google decides to no longer provide the SDK or certain parts of the SDK to users in the country in which you are resident or from which you use the service, or the provision of the SDK or certain SDK services to you by Google is, in Google's sole discretion, no longer commercially viable.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-9.4 When the License Agreement comes to an end, all of the legal rights, obligations and liabilities that you and Google have benefited from, been subject to (or which have accrued over time whilst the License Agreement has been in force) or which are expressed to continue indefinitely, shall be unaffected by this cessation, and the provisions of paragraph 14.7 shall continue to apply to such rights, obligations and liabilities indefinitely.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-10. DISCLAIMER OF WARRANTIES
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-10.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT YOUR USE OF THE SDK IS AT YOUR SOLE RISK AND THAT THE SDK IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND FROM GOOGLE.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-10.2 YOUR USE OF THE SDK AND ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SDK IS AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM SUCH USE.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-10.3 GOOGLE FURTHER EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-11. LIMITATION OF LIABILITY
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-11.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT GOOGLE, ITS SUBSIDIARIES AND AFFILIATES, AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES THAT MAY BE INCURRED BY YOU, INCLUDING ANY LOSS OF DATA, WHETHER OR NOT GOOGLE OR ITS REPRESENTATIVES HAVE BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-12. Indemnification
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-12.1 To the maximum extent permitted by law, you agree to defend, indemnify and hold harmless Google, its affiliates and their respective directors, officers, employees and agents from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys fees) arising out of or accruing from (a) your use of the SDK, (b) any application you develop on the SDK that infringes any copyright, trademark, trade secret, trade dress, patent or other intellectual property right of any person or defames any person or violates their rights of publicity or privacy, and (c) any non-compliance by you with the License Agreement.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-13. Changes to the License Agreement
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-13.1 Google may make changes to the License Agreement as it distributes new versions of the SDK. When these changes are made, Google will make a new version of the License Agreement available on the website where the SDK is made available.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-14. General Legal Terms
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-14.1 The License Agreement constitutes the whole legal agreement between you and Google and governs your use of the SDK (excluding any services which Google may provide to you under a separate written agreement), and completely replaces any prior agreements between you and Google in relation to the SDK.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-14.2 You agree that if Google does not exercise or enforce any legal right or remedy which is contained in the License Agreement (or which Google has the benefit of under any applicable law), this will not be taken to be a formal waiver of Google's rights and that those rights or remedies will still be available to Google.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-14.3 If any court of law, having the jurisdiction to decide on this matter, rules that any provision of the License Agreement is invalid, then that provision will be removed from the License Agreement without affecting the rest of the License Agreement. The remaining provisions of the License Agreement will continue to be valid and enforceable.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-14.4 You acknowledge and agree that each member of the group of companies of which Google is the parent shall be third party beneficiaries to the License Agreement and that such other companies shall be entitled to directly enforce, and rely upon, any provision of the License Agreement that confers a benefit on (or rights in favor of) them. Other than this, no other person or company shall be third party beneficiaries to the License Agreement.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-14.5 EXPORT RESTRICTIONS. THE SDK IS SUBJECT TO UNITED STATES EXPORT LAWS AND REGULATIONS. YOU MUST COMPLY WITH ALL DOMESTIC AND INTERNATIONAL EXPORT LAWS AND REGULATIONS THAT APPLY TO THE SDK. THESE LAWS INCLUDE RESTRICTIONS ON DESTINATIONS, END USERS AND END USE.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-14.6 The rights granted in the License Agreement may not be assigned or transferred by either you or Google without the prior written approval of the other party. Neither you nor Google shall be permitted to delegate their responsibilities or obligations under the License Agreement without the prior written approval of the other party.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-14.7 The License Agreement, and your relationship with Google under the License Agreement, shall be governed by the laws of the State of California without regard to its conflict of laws provisions. You and Google agree to submit to the exclusive jurisdiction of the courts located within the county of Santa Clara, California to resolve any legal matter arising from the License Agreement. Notwithstanding this, you agree that Google shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any jurisdiction.
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
-January 16, 2019
----------------------------------------
-Accept? (y/N): Skipping following packages as the license is not accepted:
-Android SDK Build-Tools 36.1
-The following packages can not be installed since their licenses or those of the packages they depend on were not accepted:
-  build-tools;36.1.0
-[=======================================] 100% Computing updates...             
-[7mtwa-manifest[0m [33mWARNING minSdkVersion 21 is lower than the minimum supported version (24); increasing to 24.[0m
-? 
-No checksum file was found to verify the state of the twa-manifest.json file.
-To make sure your project is up-to-date, would you like to regenerate your 
-project?
-If you are sure your project is updated and you have already run bubblewrap 
-update
-then you may enter "no" (Y/n) [30D[30Cexit=130
-total 40
-drwxr-xr-x 2 1001 1001  4096 Dec  9 01:32 .
-drwxr-xr-x 1 root root  4096 Dec  9 01:33 ..
--rw-r--r-- 1 1001 1001  2698 Dec  9 01:32 aurenza.keystore
--rw-r--r-- 1 1001 1001 20973 Dec  9 01:33 build.log
--rw-r--r-- 1 1001 1001  1192 Dec  9 01:32 twa-manifest.json
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30Cexit=124
+total 1124548
+drwxr-xr-x 4 1001 1001       4096 Dec  9 01:37 .
+drwxr-xr-x 1 root root       4096 Dec  9 01:37 ..
+drwxr-xr-x 3 root root       4096 Dec  9 01:37 app
+-rw-r--r-- 1 1001 1001       2698 Dec  9 01:37 aurenza.keystore
+-rw-r--r-- 1 root root       1130 Dec  9 01:37 build.gradle
+-rw-r--r-- 1 1001 1001 1151432301 Dec  9 01:52 build.log
+drwxr-xr-x 3 root root       4096 Dec  9 01:37 gradle
+-rw-r--r-- 1 root root        751 Dec  9 01:37 gradle.properties
+-rwxr-xr-x 1 root root       8706 Dec  9 01:37 gradlew
+-rw-r--r-- 1 root root       2918 Dec  9 01:37 gradlew.bat
+-rw-r--r-- 1 root root         40 Dec  9 01:37 manifest-checksum.txt
+-rw-r--r-- 1 root root         15 Dec  9 01:37 settings.gradle
+-rw-r--r-- 1 root root      39841 Dec  9 01:37 store_icon.png
+-rw-r--r-- 1 1001 1001       1306 Dec  9 01:37 twa-manifest.json
