@@ -77,7 +77,21 @@ jobs:
                 fi
               done
               mkdir -p /root/.android && touch /root/.android/repositories.cfg
-              { printf 'y\n\n%s\n%s\n' "$KSPASS" "$KSPASS"; yes ''; } | timeout 900 bubblewrap build --skipPwaValidation --signingKeyPath ./aurenza.keystore --signingKeyAlias aurenza
+              { printf 'y\n\n'; yes ''; } | timeout 900 bubblewrap build --skipPwaValidation --skipSigning
+              echo "build exit=$?"
+              ls -la /app
+              BT=$(ls -d "${ANDROID_HOME:-/opt/android-sdk}"/build-tools/* 2>/dev/null | sort -V | tail -1)
+              echo "build-tools=$BT"
+              UNSIGNED=$(find /app -name '*-unsigned.apk' -o -name 'app-release*.apk' | head -1)
+              echo "unsigned=$UNSIGNED"
+              if [ -n "$UNSIGNED" ] && [ -n "$BT" ]; then
+                "$BT/zipalign" -p -f 4 "$UNSIGNED" /app/aligned.apk && echo "zipalign ok"
+                "$BT/apksigner" sign --ks ./aurenza.keystore --ks-key-alias aurenza \
+                  --ks-pass "pass:$KSPASS" --key-pass "pass:$KSPASS" \
+                  --out /app/Aurenza-1.0.0.apk /app/aligned.apk && echo "apksigner ok"
+                "$BT/apksigner" verify --print-certs /app/Aurenza-1.0.0.apk | head -5
+              fi
+              ls -la /app
               echo "exit=$?"
               ls -la /app
               find /app -name "*.apk" -o -name "*.aab" 2>/dev/null | head
@@ -103,7 +117,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          apk=$(find . -name '*.apk' | head -1)
+          apk=$(ls build/Aurenza-1.0.0.apk 2>/dev/null || find . -name '*.apk' | head -1)
           echo "APK=$apk"
           if [ -z "$apk" ]; then echo "NO APK PRODUCED"; exit 1; fi
           cp "$apk" Aurenza-1.0.0.apk
