@@ -67,17 +67,21 @@ jobs:
           docker run --rm --entrypoint bash -e KSPASS \
             -v "$PWD/build:/app" -w /app \
             ghcr.io/googlechromelabs/bubblewrap:latest -lc '
-              echo "ANDROID_HOME=$ANDROID_HOME ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT JAVA_HOME=$JAVA_HOME"
-              ls /opt 2>/dev/null || true
-              SDKM=$(command -v sdkmanager || true)
-              if [ -z "$SDKM" ]; then SDKM=$(find / -name sdkmanager -type f 2>/dev/null | head -1); fi
-              echo "sdkmanager=$SDKM"
-              if [ -n "$SDKM" ]; then (yes | "$SDKM" --licenses > /dev/null 2>&1) || true; fi
-              bubblewrap build --skipPwaValidation \
+              echo "ANDROID_HOME=$ANDROID_HOME SDK_ROOT=$ANDROID_SDK_ROOT JAVA_HOME=$JAVA_HOME"
+              ls -d /opt/* /usr/lib/android-sdk 2>/dev/null || true
+              for d in "$ANDROID_HOME" "$ANDROID_SDK_ROOT" /opt/android-sdk /opt/android /usr/lib/android-sdk; do
+                if [ -n "$d" ] && [ -d "$d" ]; then
+                  mkdir -p "$d/licenses"
+                  printf "\n24333f8a63b6825ea9c5514f83c2829b004d1fee\n8933bad161af4178b1185d1a37fbf41ea5269c55\nd56f5187479451eabf01fb78af6dfcb131a6481e\n" > "$d/licenses/android-sdk-license"
+                  echo "wrote license to $d/licenses"
+                fi
+              done
+              mkdir -p /root/.android && touch /root/.android/repositories.cfg
+              yes | timeout 900 bubblewrap build --skipPwaValidation \
                 --signingKeyPath ./aurenza.keystore \
                 --signingKeyAlias aurenza \
                 --ksPass "$KSPASS" \
-                --ksKeyPass "$KSPASS" < /dev/null
+                --ksKeyPass "$KSPASS"
               echo "exit=$?"
               ls -la /app
               find /app -name "*.apk" -o -name "*.aab" 2>/dev/null | head
@@ -91,7 +95,7 @@ jobs:
             ls -la
             ls -R build | head -80
             echo "== build log tail =="
-            tail -80 build/build.log 2>/dev/null || echo "no log file"
+            tail -120 build/build.log 2>/dev/null || echo "no log file"
           } > diag.txt 2>&1
           git config user.email bot@local
           git config user.name bot
