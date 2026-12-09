@@ -77,7 +77,7 @@ jobs:
                 fi
               done
               mkdir -p /root/.android && touch /root/.android/repositories.cfg
-              { printf 'y\n'; yes ''; } | timeout 900 bubblewrap build --skipPwaValidation --skipSigning
+              { printf '1.0.1\n3\n'; yes ''; } | timeout 900 bubblewrap build --skipPwaValidation --skipSigning
               echo "build exit=$?"
               ls -la /app
               BT=$(ls -d /root/.bubblewrap/android_sdk/build-tools/* ${ANDROID_HOME:+$ANDROID_HOME/build-tools/*} 2>/dev/null | sort -V | tail -1)
@@ -88,8 +88,9 @@ jobs:
                 "$BT/zipalign" -p -f 4 "$UNSIGNED" /app/aligned.apk && echo "zipalign ok"
                 "$BT/apksigner" sign --ks ./aurenza.keystore --ks-key-alias aurenza \
                   --ks-pass "pass:$KSPASS" --key-pass "pass:$KSPASS" \
-                  --out /app/Aurenza-1.0.0.apk /app/aligned.apk && echo "apksigner ok"
-                "$BT/apksigner" verify --print-certs /app/Aurenza-1.0.0.apk | head -5
+                  --out /app/Aurenza-1.0.1.apk /app/aligned.apk && echo "apksigner ok"
+                "$BT/apksigner" verify --print-certs /app/Aurenza-1.0.1.apk | head -5
+                "$BT/aapt" dump badging /app/Aurenza-1.0.1.apk | head -3
               fi
               ls -la /app
               echo "exit=$?"
@@ -117,9 +118,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          apk=$(ls build/Aurenza-1.0.0.apk 2>/dev/null || find . -name '*.apk' | head -1)
+          apk=$(ls build/Aurenza-1.0.1.apk 2>/dev/null || find . -name '*.apk' | head -1)
           echo "APK=$apk"
           if [ -z "$apk" ]; then echo "NO APK PRODUCED"; exit 1; fi
-          cp "$apk" Aurenza-1.0.0.apk
+          cp "$apk" Aurenza-1.0.1.apk
           sha256sum Aurenza-1.0.0.apk
-          gh release create aurenza-v1.0 Aurenza-1.0.0.apk --title "Aurenza 1.0.0" --notes "أورينزا 1.0.0 - أول إصدار" || gh release upload aurenza-v1.0 Aurenza-1.0.0.apk --clobber
+          gh release create aurenza-v1.0 Aurenza-1.0.1.apk --title "Aurenza 1.0.1" --notes "أورينزا 1.0.1" || gh release upload aurenza-v1.0 Aurenza-1.0.1.apk --clobber
