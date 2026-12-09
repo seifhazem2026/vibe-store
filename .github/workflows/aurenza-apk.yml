@@ -105,8 +105,12 @@ jobs:
             echo "== files =="
             ls -la
             ls -R build | head -80
-            echo "== build log tail =="
-            tail -120 build/build.log 2>/dev/null || echo "no log file"
+            echo "== log head =="
+            head -60 build/build.log 2>/dev/null || echo "no log file"
+            echo "== log errors =="
+            grep -nE "FAILURE|error:|Exception|Caused by|What went wrong|Invalid" build/build.log 2>/dev/null | head -30 || true
+            echo "== log tail =="
+            tail -40 build/build.log 2>/dev/null || true
           } > diag.txt 2>&1
           git config user.email bot@local
           git config user.name bot
