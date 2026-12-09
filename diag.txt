@@ -1,0 +1,135 @@
+== files ==
+total 36
+drwxr-xr-x 5 runner runner 4096 Dec  9 05:15 .
+drwxr-xr-x 3 runner runner 4096 Dec  9 05:14 ..
+drwxr-xr-x 7 runner runner 4096 Dec  9 05:14 .git
+drwxr-xr-x 3 runner runner 4096 Dec  9 05:14 .github
+-rw-r--r-- 1 runner runner   50 Dec  9 05:14 README.md
+drwxr-xr-x 2 runner runner 4096 Dec  9 05:14 build
+-rw-r--r-- 1 runner runner 8005 Dec  9 05:14 catalog.json
+-rw-r--r-- 1 runner runner   12 Dec  9 05:15 diag.txt
+build:
+aurenza.keystore
+build.log
+twa-manifest.json
+== build log tail ==
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+
+Project build will continue without regenerating project even though no checksum file was found.
+
+Building the Android App...
+
+
+[7mcli[0m [31mERROR Command failed: ./gradlew assembleRelease --stacktrace
+/bin/sh: 1: ./gradlew: not found
+[0m
+
+
+build exit=1
+total 120
+drwxr-xr-x 2 1001 1001   4096 Dec  9 05:14 .
+drwxr-xr-x 1 root root   4096 Dec  9 05:15 ..
+-rw-r--r-- 1 1001 1001   2698 Dec  9 05:14 aurenza.keystore
+-rw-r--r-- 1 1001 1001 106430 Dec  9 05:15 build.log
+-rw-r--r-- 1 1001 1001   1192 Dec  9 05:14 twa-manifest.json
+build-tools=/root/.bubblewrap/android_sdk/build-tools/36.1.0
+unsigned=
+total 124
+drwxr-xr-x 2 1001 1001   4096 Dec  9 05:14 .
+drwxr-xr-x 1 root root   4096 Dec  9 05:15 ..
+-rw-r--r-- 1 1001 1001   2698 Dec  9 05:14 aurenza.keystore
+-rw-r--r-- 1 1001 1001 106776 Dec  9 05:15 build.log
+-rw-r--r-- 1 1001 1001   1192 Dec  9 05:14 twa-manifest.json
+exit=0
+total 124
+drwxr-xr-x 2 1001 1001   4096 Dec  9 05:14 .
+drwxr-xr-x 1 root root   4096 Dec  9 05:15 ..
+-rw-r--r-- 1 1001 1001   2698 Dec  9 05:14 aurenza.keystore
+-rw-r--r-- 1 1001 1001 107058 Dec  9 05:15 build.log
+-rw-r--r-- 1 1001 1001   1192 Dec  9 05:14 twa-manifest.json
