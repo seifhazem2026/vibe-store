@@ -74,6 +74,28 @@ jobs:
           echo "docker exit: $?"
           tail -30 build/build.log || true
 
+      - name: Diagnostics
+        if: always()
+        run: |
+          {
+            echo "== image config =="
+            docker image inspect ghcr.io/googlechromelabs/bubblewrap:latest --format 'Entrypoint={{.Config.Entrypoint}} Cmd={{.Config.Cmd}} WorkDir={{.Config.WorkingDir}} User={{.Config.User}}' || true
+            echo "== files =="
+            ls -la
+            ls -R build | head -80
+            echo "== build log =="
+            cat build/build.log 2>/dev/null || echo "no log file"
+            echo "== cli help =="
+            docker run --rm ghcr.io/googlechromelabs/bubblewrap:latest --help 2>&1 | head -40 || true
+            echo "== build help =="
+            docker run --rm ghcr.io/googlechromelabs/bubblewrap:latest build --help 2>&1 | head -40 || true
+          } > diag.txt 2>&1
+          git config user.email bot@local
+          git config user.name bot
+          git add -f diag.txt
+          git commit -m "diag $(date -u +%H%M%S)" || true
+          git push || true
+
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
