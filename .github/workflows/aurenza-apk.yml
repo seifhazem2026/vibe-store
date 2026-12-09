@@ -20,45 +20,45 @@ jobs:
         run: |
           mkdir -p build
           printf '%s' "$KS_B64" | base64 -d > build/aurenza.keystore
-          ls -la build
           cat > build/twa-manifest.json <<'JSON'
-{
-  "packageId": "com.aurenza.app",
-  "host": "aurenza-brf.pages.dev",
-  "name": "أورينزا",
-  "launcherName": "أورينزا",
-  "display": "standalone",
-  "themeColor": "#0f172a",
-  "themeColorDark": "#0f172a",
-  "navigationColor": "#ffffff",
-  "navigationColorDark": "#0f172a",
-  "backgroundColor": "#ffffff",
-  "enableNotifications": true,
-  "startUrl": "/",
-  "iconUrl": "https://aurenza-brf.pages.dev/brand/icon-512.png",
-  "maskableIconUrl": "https://aurenza-brf.pages.dev/brand/icon-512.png",
-  "splashScreenFadeOutDuration": 300,
-  "signingKey": { "path": "./aurenza.keystore", "alias": "aurenza" },
-  "appVersionName": "1.0.0",
-  "appVersionCode": 1,
-  "shortcuts": [],
-  "generatorApp": "bubblewrap-cli",
-  "webManifestUrl": "https://aurenza-brf.pages.dev/manifest.webmanifest",
-  "fallbackType": "customtabs",
-  "features": {},
-  "alphaDependencies": { "enabled": false },
-  "enableSiteSettingsShortcut": true,
-  "isChromeOSOnly": false,
-  "isMetaQuest": false,
-  "fullScopeUrl": "https://aurenza-brf.pages.dev/",
-  "minSdkVersion": 21,
-  "orientation": "portrait",
-  "fingerprints": [],
-  "additionalTrustedOrigins": [],
-  "retainedBundles": [],
-  "appVersion": "1.0.0"
-}
-JSON
+          {
+            "packageId": "com.aurenza.app",
+            "host": "aurenza-brf.pages.dev",
+            "name": "أورينزا",
+            "launcherName": "أورينزا",
+            "display": "standalone",
+            "themeColor": "#0f172a",
+            "themeColorDark": "#0f172a",
+            "navigationColor": "#ffffff",
+            "navigationColorDark": "#0f172a",
+            "backgroundColor": "#ffffff",
+            "enableNotifications": true,
+            "startUrl": "/",
+            "iconUrl": "https://aurenza-brf.pages.dev/brand/icon-512.png",
+            "maskableIconUrl": "https://aurenza-brf.pages.dev/brand/icon-512.png",
+            "splashScreenFadeOutDuration": 300,
+            "signingKey": { "path": "./aurenza.keystore", "alias": "aurenza" },
+            "appVersionName": "1.0.0",
+            "appVersionCode": 1,
+            "shortcuts": [],
+            "generatorApp": "bubblewrap-cli",
+            "webManifestUrl": "https://aurenza-brf.pages.dev/manifest.webmanifest",
+            "fallbackType": "customtabs",
+            "features": {},
+            "alphaDependencies": { "enabled": false },
+            "enableSiteSettingsShortcut": true,
+            "isChromeOSOnly": false,
+            "isMetaQuest": false,
+            "fullScopeUrl": "https://aurenza-brf.pages.dev/",
+            "minSdkVersion": 21,
+            "orientation": "portrait",
+            "fingerprints": [],
+            "additionalTrustedOrigins": [],
+            "retainedBundles": [],
+            "appVersion": "1.0.0"
+          }
+          JSON
+          ls -la build
 
       - name: Build signed APK
         env:
