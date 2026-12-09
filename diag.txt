@@ -1,13 +1,13 @@
 == files ==
 total 36
-drwxr-xr-x 5 runner runner 4096 Dec  9 01:37 .
-drwxr-xr-x 3 runner runner 4096 Dec  9 01:37 ..
-drwxr-xr-x 7 runner runner 4096 Dec  9 01:37 .git
-drwxr-xr-x 3 runner runner 4096 Dec  9 01:37 .github
--rw-r--r-- 1 runner runner   50 Dec  9 01:37 README.md
-drwxr-xr-x 4 runner runner 4096 Dec  9 01:37 build
--rw-r--r-- 1 runner runner 6696 Dec  9 01:37 catalog.json
--rw-r--r-- 1 runner runner   12 Dec  9 01:52 diag.txt
+drwxr-xr-x 5 runner runner 4096 Dec  9 01:53 .
+drwxr-xr-x 3 runner runner 4096 Dec  9 01:53 ..
+drwxr-xr-x 7 runner runner 4096 Dec  9 01:53 .git
+drwxr-xr-x 3 runner runner 4096 Dec  9 01:53 .github
+-rw-r--r-- 1 runner runner   50 Dec  9 01:53 README.md
+drwxr-xr-x 4 runner runner 4096 Dec  9 01:53 build
+-rw-r--r-- 1 runner runner 6696 Dec  9 01:53 catalog.json
+-rw-r--r-- 1 runner runner   12 Dec  9 02:04 diag.txt
 build:
 app
 aurenza.keystore
@@ -89,7 +89,6 @@ ic_notification_icon.png
 splash.png
 
 == build log tail ==
->> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
 >> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
@@ -193,19 +192,24 @@ splash.png
 
 >> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
 
->> Minimum length is 6 but input is 1.[2A[38D[30Cexit=124
-total 1124548
-drwxr-xr-x 4 1001 1001       4096 Dec  9 01:37 .
-drwxr-xr-x 1 root root       4096 Dec  9 01:37 ..
-drwxr-xr-x 3 root root       4096 Dec  9 01:37 app
--rw-r--r-- 1 1001 1001       2698 Dec  9 01:37 aurenza.keystore
--rw-r--r-- 1 root root       1130 Dec  9 01:37 build.gradle
--rw-r--r-- 1 1001 1001 1151432301 Dec  9 01:52 build.log
-drwxr-xr-x 3 root root       4096 Dec  9 01:37 gradle
--rw-r--r-- 1 root root        751 Dec  9 01:37 gradle.properties
--rwxr-xr-x 1 root root       8706 Dec  9 01:37 gradlew
--rw-r--r-- 1 root root       2918 Dec  9 01:37 gradlew.bat
--rw-r--r-- 1 root root         40 Dec  9 01:37 manifest-checksum.txt
--rw-r--r-- 1 root root         15 Dec  9 01:37 settings.gradle
--rw-r--r-- 1 root root      39841 Dec  9 01:37 store_icon.png
--rw-r--r-- 1 1001 1001       1306 Dec  9 01:37 twa-manifest.json
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C[2B[2K[1A[2K[1A[2K[G? Password for the Key Store: 
+
+>> Minimum length is 6 but input is 1.[2A[38D[30C
