@@ -64,26 +64,26 @@ jobs:
         env:
           KSPASS: ${{ secrets.AURENZA_KS_PASS }}
         run: |
+          set -o pipefail
           docker run --rm -v "$PWD/build:/app" -w /app \
             ghcr.io/googlechromelabs/bubblewrap:latest \
             build --skipPwaValidation \
               --signingKeyPath ./aurenza.keystore \
               --signingKeyAlias aurenza \
               --ksPass "$KSPASS" \
-              --ksKeyPass "$KSPASS" < /dev/null
-          ls -la build
-
-      - name: Fingerprint and hash
-        env:
-          KSPASS: ${{ secrets.AURENZA_KS_PASS }}
-        run: |
-          keytool -list -v -keystore build/aurenza.keystore -alias aurenza -storepass "$KSPASS" | grep -E "SHA256:|SHA1:"
-          sha256sum build/*.apk
+              --ksKeyPass "$KSPASS" < /dev/null 2>&1 | tee build/build.log
+          echo "--- tail of build log ---"
+          tail -40 build/build.log
+          echo "--- apk files ---"
+          find build -name '*.apk' -o -name '*.aab' | head
 
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          apk=$(ls build/*.apk | head -1)
+          apk=$(find build -name '*.apk' | head -1)
+          echo "APK=$apk"
+          if [ -z "$apk" ]; then echo "no apk produced"; exit 1; fi
           cp "$apk" Aurenza-1.0.0.apk
+          sha256sum Aurenza-1.0.0.apk
           gh release create aurenza-v1.0 Aurenza-1.0.0.apk --title "Aurenza 1.0.0" --notes "أورينزا 1.0.0 - أول إصدار" || gh release upload aurenza-v1.0 Aurenza-1.0.0.apk --clobber
