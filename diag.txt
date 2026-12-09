@@ -1,17 +1,295 @@
 == files ==
 total 36
-drwxr-xr-x 5 runner runner 4096 Dec  9 05:19 .
-drwxr-xr-x 3 runner runner 4096 Dec  9 05:19 ..
-drwxr-xr-x 7 runner runner 4096 Dec  9 05:19 .git
-drwxr-xr-x 3 runner runner 4096 Dec  9 05:19 .github
--rw-r--r-- 1 runner runner   50 Dec  9 05:19 README.md
-drwxr-xr-x 2 runner runner 4096 Dec  9 05:19 build
--rw-r--r-- 1 runner runner 8005 Dec  9 05:19 catalog.json
--rw-r--r-- 1 runner runner   12 Dec  9 05:19 diag.txt
+drwxr-xr-x 5 runner runner 4096 Dec  9 05:24 .
+drwxr-xr-x 3 runner runner 4096 Dec  9 05:24 ..
+drwxr-xr-x 7 runner runner 4096 Dec  9 05:24 .git
+drwxr-xr-x 3 runner runner 4096 Dec  9 05:24 .github
+-rw-r--r-- 1 runner runner   50 Dec  9 05:24 README.md
+drwxr-xr-x 6 runner runner 4096 Dec  9 05:25 build
+-rw-r--r-- 1 runner runner 8005 Dec  9 05:24 catalog.json
+-rw-r--r-- 1 runner runner   12 Dec  9 05:25 diag.txt
 build:
+Aurenza-1.0.1.apk
+Aurenza-1.0.1.apk.idsig
+aligned.apk
+app
 aurenza.keystore
+build
+build.gradle
+build.log
+gradle
+gradle.log
+gradle.properties
+gradlew
+gradlew.bat
+manifest-checksum.txt
+settings.gradle
+store_icon.png
 twa-manifest.json
-== log head ==
-no log file
-== log errors ==
-== log tail ==
+
+build/app:
+build
+build.gradle
+src
+
+build/app/build:
+generated
+intermediates
+outputs
+tmp
+
+build/app/build/generated:
+ap_generated_sources
+res
+
+build/app/build/generated/ap_generated_sources:
+release
+
+build/app/build/generated/ap_generated_sources/release:
+out
+
+build/app/build/generated/ap_generated_sources/release/out:
+
+build/app/build/generated/res:
+pngs
+resValues
+
+build/app/build/generated/res/pngs:
+release
+
+build/app/build/generated/res/pngs/release:
+
+build/app/build/generated/res/resValues:
+release
+
+build/app/build/generated/res/resValues/release:
+values
+
+build/app/build/generated/res/resValues/release/values:
+gradleResValues.xml
+
+ls: Broken pipe
+== build.log head ==
+Unable to find image 'ghcr.io/googlechromelabs/bubblewrap:latest' locally
+latest: Pulling from googlechromelabs/bubblewrap
+6d8d668284d7: Pulling fs layer
+8fcda2b4d799: Pulling fs layer
+5e498abbb8ab: Pulling fs layer
+09f39518c0e7: Pulling fs layer
+b5a511c9d447: Pulling fs layer
+e5203b2bfeff: Pulling fs layer
+697e16ee2112: Pulling fs layer
+0b22ec2d9b1a: Pulling fs layer
+2f2ab6e4eb46: Pulling fs layer
+76e6b8204a89: Pulling fs layer
+2933ecab0f11: Pulling fs layer
+db53381ee51f: Pulling fs layer
+c83419f44309: Pulling fs layer
+682289785145: Download complete
+09f39518c0e7: Download complete
+0b22ec2d9b1a: Download complete
+6d8d668284d7: Download complete
+c83419f44309: Download complete
+2f2ab6e4eb46: Download complete
+e5203b2bfeff: Download complete
+76e6b8204a89: Download complete
+db53381ee51f: Download complete
+8fcda2b4d799: Download complete
+b5a511c9d447: Download complete
+db53381ee51f: Pull complete
+e5203b2bfeff: Pull complete
+8fcda2b4d799: Pull complete
+2933ecab0f11: Download complete
+697e16ee2112: Download complete
+5e498abbb8ab: Download complete
+c83419f44309: Pull complete
+2933ecab0f11: Pull complete
+0b22ec2d9b1a: Pull complete
+2f2ab6e4eb46: Pull complete
+76e6b8204a89: Pull complete
+697e16ee2112: Pull complete
+5e498abbb8ab: Pull complete
+09f39518c0e7: Pull complete
+b5a511c9d447: Pull complete
+6d8d668284d7: Pull complete
+Digest: sha256:76e6e18648e80931045067f5f7b319ac307e20fd99aa97e12f2439142048b84d
+Status: Downloaded newer image for ghcr.io/googlechromelabs/bubblewrap:latest
+sdk=/root/.bubblewrap/android_sdk
+,-----.        ,--.  ,--.  ,--.
+|  |) /_,--.,--|  |-.|  |-.|  |,---.,--.   ,--,--.--.,--,--.,---.
+|  .-.  |  ||  | .-. | .-. |  | .-. |  |.'.|  |  .--' ,-.  | .-. |
+|  '--' '  ''  | `-' | `-' |  \   --|   .'.   |  |  \ '-'  | '-' '
+`------' `----' `---' `---'`--'`----'--'   '--`--'   `--`--|  |-'
+                                                           `--'    
+[7mtwa-manifest[0m [33mWARNING minSdkVersion 21 is lower than the minimum supported version (24); increasing to 24.[0m
+? versionName for the new App version: [39D[39C[2K[G? versionName for the new App version: y[40D[40C[2K[G? versionName for the new App version: y[40D[40C
+Upgraded app version to versionName: y and versionCode: 4
+Generating Android Project.
+
+Project updated successfully.
+Build it by running bubblewrap build
+total 100
+drwxr-xr-x 4 1001 1001  4096 Dec  9 05:25 .
+drwxr-xr-x 1 root root  4096 Dec  9 05:25 ..
+drwxr-xr-x 3 root root  4096 Dec  9 05:25 app
+-rw-r--r-- 1 1001 1001  2698 Dec  9 05:24 aurenza.keystore
+-rw-r--r-- 1 root root  1130 Dec  9 05:25 build.gradle
+-rw-r--r-- 1 1001 1001  2337 Dec  9 05:25 build.log
+drwxr-xr-x 3 root root  4096 Dec  9 05:25 gradle
+-rw-r--r-- 1 root root   751 Dec  9 05:25 gradle.properties
+-rwxr-xr-x 1 root root  8706 Dec  9 05:25 gradlew
+-rw-r--r-- 1 root root  2918 Dec  9 05:25 gradlew.bat
+-rw-r--r-- 1 root root    40 Dec  9 05:25 manifest-checksum.txt
+-rw-r--r-- 1 root root    15 Dec  9 05:25 settings.gradle
+-rw-r--r-- 1 root root 39841 Dec  9 05:25 store_icon.png
+-rw-r--r-- 1 1001 1001  1306 Dec  9 05:25 twa-manifest.json
+total 24
+drwxr-xr-x 3 root root 4096 Dec  9 05:25 .
+drwxr-xr-x 4 1001 1001 4096 Dec  9 05:25 ..
+-rw-r--r-- 1 root root 9756 Dec  9 05:25 build.gradle
+drwxr-xr-x 3 root root 4096 Dec  9 05:25 src
+24:    applicationId: 'com.aurenza.app',
+57:        applicationId "com.aurenza.app"
+== build.log tail ==
+> Task :app:mergeReleaseAssets
+> Task :app:mergeReleaseJavaResource
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:compressReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:collectReleaseDependencies
+> Task :app:sdkReleaseDependencyData
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:optimizeReleaseResources
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:minifyReleaseWithR8
+> Task :app:compileReleaseArtProfile
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+[Incubating] Problems report is available at: file:///app/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 49s
+36 actionable tasks: 36 executed
+/app/app/build/outputs/apk/release/app-release-unsigned.apk
+build-tools=/root/.bubblewrap/android_sdk/build-tools/35.0.0
+unsigned=/app/app/build/outputs/apk/release/app-release-unsigned.apk
+zipalign ok
+apksigner ok
+Signer #1 certificate DN: CN=Aurenza, OU=Aurenza, O=Aurenza, L=Cairo, C=EG
+Signer #1 certificate SHA-256 digest: 7b7d7bf02328678157037feff7e5ef898c998209ef53eacf07eae8074d7904cc
+Signer #1 certificate SHA-1 digest: 775c9d6f060d4855e238b16d62252fc10b2e049f
+Signer #1 certificate MD5 digest: 1ea463b1c6fe3c0b734bc8fdccbc29ec
+package: name='com.aurenza.app' versionCode='3' versionName='1.0.1' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+total 2732
+drwxr-xr-x 6 1001 1001    4096 Dec  9 05:25 .
+drwxr-xr-x 1 root root    4096 Dec  9 05:25 ..
+drwxr-xr-x 5 root root    4096 Dec  9 05:25 .gradle
+-rw-r--r-- 1 root root 1345580 Dec  9 05:25 Aurenza-1.0.1.apk
+-rw-r--r-- 1 root root   17894 Dec  9 05:25 Aurenza-1.0.1.apk.idsig
+-rw-r--r-- 1 root root 1303003 Dec  9 05:25 aligned.apk
+drwxr-xr-x 4 root root    4096 Dec  9 05:25 app
+-rw-r--r-- 1 1001 1001    2698 Dec  9 05:24 aurenza.keystore
+drwxr-xr-x 3 root root    4096 Dec  9 05:25 build
+-rw-r--r-- 1 root root    1130 Dec  9 05:25 build.gradle
+-rw-r--r-- 1 1001 1001    6325 Dec  9 05:25 build.log
+drwxr-xr-x 3 root root    4096 Dec  9 05:25 gradle
+-rw-r--r-- 1 root root    5794 Dec  9 05:25 gradle.log
+-rw-r--r-- 1 root root     751 Dec  9 05:25 gradle.properties
+-rwxr-xr-x 1 root root    8706 Dec  9 05:25 gradlew
+-rw-r--r-- 1 root root    2918 Dec  9 05:25 gradlew.bat
+-rw-r--r-- 1 root root      40 Dec  9 05:25 manifest-checksum.txt
+-rw-r--r-- 1 root root      15 Dec  9 05:25 settings.gradle
+-rw-r--r-- 1 root root   39841 Dec  9 05:25 store_icon.png
+-rw-r--r-- 1 1001 1001    1306 Dec  9 05:25 twa-manifest.json
+== gradle.log errors ==
+== gradle.log tail ==
+"Install Android SDK Build-Tools 35 v.35.0.0" finished.
+Checking the license for package Android SDK Platform 36 in /root/.bubblewrap/android_sdk/licenses
+License for package Android SDK Platform 36 accepted.
+Preparing "Install Android SDK Platform 36 (revision 2)".
+"Install Android SDK Platform 36 (revision 2)" ready.
+Installing Android SDK Platform 36 in /root/.bubblewrap/android_sdk/platforms/android-36
+"Install Android SDK Platform 36 (revision 2)" complete.
+"Install Android SDK Platform 36 (revision 2)" finished.
+Observed package id 'cmdline-tools;2.1' in inconsistent location '/root/.bubblewrap/android_sdk/tools' (Expected '/root/.bubblewrap/android_sdk/cmdline-tools/2.1')
+Warning: Observed package id 'cmdline-tools;2.1' in inconsistent location '/root/.bubblewrap/android_sdk/tools' (Expected '/root/.bubblewrap/android_sdk/cmdline-tools/2.1')
+Checking the license for package Android SDK Platform-Tools in /root/.bubblewrap/android_sdk/licenses
+License for package Android SDK Platform-Tools accepted.
+Preparing "Install Android SDK Platform-Tools v.37.0.3".
+"Install Android SDK Platform-Tools v.37.0.3" ready.
+Installing Android SDK Platform-Tools in /root/.bubblewrap/android_sdk/platform-tools
+"Install Android SDK Platform-Tools v.37.0.3" complete.
+"Install Android SDK Platform-Tools v.37.0.3" finished.
+Warning: Observed package id 'cmdline-tools;2.1' in inconsistent location '/root/.bubblewrap/android_sdk/tools' (Expected '/root/.bubblewrap/android_sdk/cmdline-tools/2.1')
+> Task :app:generateShorcutsFile UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders
+> Task :app:mergeReleaseNativeLibs NO-SOURCE
+> Task :app:stripReleaseDebugSymbols NO-SOURCE
+> Task :app:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:javaPreCompileRelease
+> Task :app:checkReleaseDuplicateClasses
+> Task :app:checkReleaseAarMetadata
+> Task :app:generateReleaseResValues
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:packageReleaseResources
+> Task :app:mergeReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :app:parseReleaseLocalResources
+
+> Task :app:processReleaseMainManifest
+package="com.aurenza.app" found in source AndroidManifest.xml: /app/app/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.aurenza.app" from the source AndroidManifest.xml: /app/app/src/main/AndroidManifest.xml.
+
+> Task :app:processReleaseManifest
+> Task :app:mergeReleaseArtProfile
+> Task :app:processReleaseManifestForPackage
+> Task :app:extractProguardFiles
+> Task :app:processReleaseJavaRes NO-SOURCE
+> Task :app:mergeReleaseStartupProfile
+> Task :app:mergeReleaseShaders
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:processReleaseResources
+> Task :app:mergeReleaseAssets
+> Task :app:mergeReleaseJavaResource
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:compressReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:collectReleaseDependencies
+> Task :app:sdkReleaseDependencyData
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:optimizeReleaseResources
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:minifyReleaseWithR8
+> Task :app:compileReleaseArtProfile
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+[Incubating] Problems report is available at: file:///app/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 49s
+36 actionable tasks: 36 executed
