@@ -77,7 +77,7 @@ jobs:
                 fi
               done
               mkdir -p /root/.android && touch /root/.android/repositories.cfg
-              { printf 'y\n\n'; yes ''; } | timeout 900 bubblewrap build --skipPwaValidation --skipSigning
+              { printf 'y\n'; yes ''; } | timeout 900 bubblewrap build --skipPwaValidation --skipSigning
               echo "build exit=$?"
               ls -la /app
               BT=$(ls -d "${ANDROID_HOME:-/opt/android-sdk}"/build-tools/* 2>/dev/null | sort -V | tail -1)
