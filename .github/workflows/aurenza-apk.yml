@@ -64,31 +64,34 @@ jobs:
         env:
           KSPASS: ${{ secrets.AURENZA_KS_PASS }}
         run: |
-          docker run --rm -v "$PWD/build:/app" -w /app \
-            ghcr.io/googlechromelabs/bubblewrap:latest \
-            build --skipPwaValidation \
-              --signingKeyPath ./aurenza.keystore \
-              --signingKeyAlias aurenza \
-              --ksPass "$KSPASS" \
-              --ksKeyPass "$KSPASS" < /dev/null > build/build.log 2>&1
-          echo "docker exit: $?"
-          tail -30 build/build.log || true
+          docker run --rm --entrypoint bash -e KSPASS \
+            -v "$PWD/build:/app" -w /app \
+            ghcr.io/googlechromelabs/bubblewrap:latest -lc '
+              echo "ANDROID_HOME=$ANDROID_HOME ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT JAVA_HOME=$JAVA_HOME"
+              ls /opt 2>/dev/null || true
+              SDKM=$(command -v sdkmanager || true)
+              if [ -z "$SDKM" ]; then SDKM=$(find / -name sdkmanager -type f 2>/dev/null | head -1); fi
+              echo "sdkmanager=$SDKM"
+              if [ -n "$SDKM" ]; then (yes | "$SDKM" --licenses > /dev/null 2>&1) || true; fi
+              bubblewrap build --skipPwaValidation \
+                --signingKeyPath ./aurenza.keystore \
+                --signingKeyAlias aurenza \
+                --ksPass "$KSPASS" \
+                --ksKeyPass "$KSPASS" < /dev/null
+              echo "exit=$?"
+              ls -la /app
+              find /app -name "*.apk" -o -name "*.aab" 2>/dev/null | head
+            ' 2>&1 | tee build/build.log
 
       - name: Diagnostics
         if: always()
         run: |
           {
-            echo "== image config =="
-            docker image inspect ghcr.io/googlechromelabs/bubblewrap:latest --format 'Entrypoint={{.Config.Entrypoint}} Cmd={{.Config.Cmd}} WorkDir={{.Config.WorkingDir}} User={{.Config.User}}' || true
             echo "== files =="
             ls -la
             ls -R build | head -80
-            echo "== build log =="
-            cat build/build.log 2>/dev/null || echo "no log file"
-            echo "== cli help =="
-            docker run --rm ghcr.io/googlechromelabs/bubblewrap:latest --help 2>&1 | head -40 || true
-            echo "== build help =="
-            docker run --rm ghcr.io/googlechromelabs/bubblewrap:latest build --help 2>&1 | head -40 || true
+            echo "== build log tail =="
+            tail -80 build/build.log 2>/dev/null || echo "no log file"
           } > diag.txt 2>&1
           git config user.email bot@local
           git config user.name bot
@@ -100,10 +103,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          echo "=== build log (last 60) ==="
-          tail -60 build/build.log || echo "no log file"
-          echo "=== build tree ==="
-          ls -R build | head -60
           apk=$(find . -name '*.apk' | head -1)
           echo "APK=$apk"
           if [ -z "$apk" ]; then echo "NO APK PRODUCED"; exit 1; fi
