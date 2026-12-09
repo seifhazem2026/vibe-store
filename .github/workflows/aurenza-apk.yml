@@ -77,11 +77,7 @@ jobs:
                 fi
               done
               mkdir -p /root/.android && touch /root/.android/repositories.cfg
-              yes | timeout 900 bubblewrap build --skipPwaValidation \
-                --signingKeyPath ./aurenza.keystore \
-                --signingKeyAlias aurenza \
-                --ksPass "$KSPASS" \
-                --ksKeyPass "$KSPASS"
+              { printf 'y\n\n%s\n%s\n' "$KSPASS" "$KSPASS"; yes ''; } | timeout 900 bubblewrap build --skipPwaValidation --signingKeyPath ./aurenza.keystore --signingKeyAlias aurenza
               echo "exit=$?"
               ls -la /app
               find /app -name "*.apk" -o -name "*.aab" 2>/dev/null | head
