@@ -78,21 +78,21 @@
       "tagline": "لعبة بناء قرية وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ قريتك وطوّر دفاعاتك، واجمع الذهب والإكسير البمبا والإكسير الأسود، وارفع جيشك، وهاجم وادافع مع أصحابك. بالعربي والإنجليزي والألماني والفرنسي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "6.9.9",
-      "versionCode": 69,
-      "size": "85.1 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.9/dominionwars-6.9.9.apk",
-      "sha256": "da3f9fde2fe78a147038ebeb389fc68f28968555a848ab97e0d0de25647fc0ad",
-      "notes": "تحديث 6.9.9: دورة مشي حقيقية — القدم بتثبت على الأرض والبوزات بتتغير مع كل خطوة، مع ثقل وتراب تحت القدمين. ثبّته فوق القديمة.",
+      "version": "6.9.10",
+      "versionCode": 70,
+      "size": "90.6 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.10/dominionwars-6.9.10.apk",
+      "sha256": "b66bc17188ceca39458cadf4f74c8d23e7007a838159d1fc7ab3f1a93b4060a2",
+      "notes": "تحديث صور وحركات خمسة أبطال، وإضافة رسوم المعركة لأربع وحدات، وتحسين أرض العشب الافتراضية. ثبّته فوق القديمة.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.8/dw698-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.8/dw698-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.8/dw698-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.8/dw698-shot5.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.8/dw698-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.8/dw698-shot6.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.10/dw6910-village.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.10/dw6910-farm-action.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.10/dw6910-trade-action.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.10/dw6910-priest-action.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.10/dw6910-duke-action.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.10/dw6910-champ-action.jpg"
       ],
       "developer": "سيف حازم"
     }
