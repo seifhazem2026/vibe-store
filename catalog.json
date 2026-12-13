@@ -78,21 +78,21 @@
       "tagline": "لعبة بناء قرية وحروب أونلاين مع الأصدقاء",
       "desc": "لعبة استراتيجية أونلاين: ابنِ قريتك وطوّر دفاعاتك، واجمع الذهب والإكسير البمبا والإكسير الأسود، وارفع جيشك، وهاجم وادافع مع أصحابك. بالعربي والإنجليزي والألماني والفرنسي، مجانية وبدون إعلانات.",
       "package": "com.seifhazem.dominionwars",
-      "version": "6.9.12",
-      "versionCode": 72,
+      "version": "6.9.13",
+      "versionCode": 73,
       "size": "91.0 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.12/dominionwars-6.9.12.apk",
-      "sha256": "60a2d5be8c4616040d9bd42b5c8dd8654d2b07af61797f9729f0427f6a988ae3",
-      "notes": "الجنود في المعركة بقوا مجسّمات 3D حقيقية بدل الصور المسطحة: السيّاف والبطل والرامي (بيشد القوس ويطلق السهم في نفس لحظة الإطلاق) والفارس على حصان. شكل حيطة المعركة بقى بشكل المدافع في كل المراحل. شاشة جديدة في الإعدادات باسم حقوق الأصول فيها اسم كل أصل ومؤلفه وترخيصه ولينكه. التحديث بنفس المفتاح، ثبّته فوق النسخة القديمة وحسابك زي ما هو.",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.13/dominionwars-6.9.13.apk",
+      "sha256": "a852dcb32278af157772e2d37cea37cb8463ae57dde94694090c44f7b2bf6b72",
+      "notes": "ثبات حركة الجنود في المعارك الجماعية: الصور ثلاثية الأبعاد للحركات بقت بتتجهّز من أول تشغيل قبل المعركة، فالجندي بيلبس الحركة الصح من أول ثانية بدل ما يستنى. المقاس: مع ٣٠ وحدة زادت الإطارات من ٩١ لـ١٢٦ في ٢.١ ثانية، ونسبة الحركات المطابقة من ٢٥٪ لـ٩٩٪. باقي التحسينات زي ما هي: الرامي والفارس والحيطة بشكل المدافع وشاشة حقوق الأصول. التحديث بنفس المفتاح، ثبّته فوق النسخة القديمة وحسابك زي ما هو.",
       "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-v2.5/dominionwars-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.12/dw6912-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.12/dw6912-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.12/dw6912-shot3.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.12/dw6912-shot4.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.12/dw6912-shot5.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.12/dw6912-shot6.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.13/dw6912-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.13/dw6912-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.13/dw6912-shot3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.13/dw6912-shot4.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.13/dw6912-shot5.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/dominionwars-6.9.13/dw6912-shot6.jpg"
       ],
       "developer": "سيف حازم"
     }
