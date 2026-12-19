@@ -71,6 +71,23 @@
       "category": "إنتاجية",
       "screenshots": [],
       "developer": "سيف حازم"
+    },
+    {
+      "id": "ninety",
+      "name": "٩٠ دقيقة",
+      "tagline": "ماتش كرة قدم ١١ ضد ١١ بإحصائيات لاعبين",
+      "desc": "محرك ماتش ٢D من فوق: ١١ ضد ١١، كل لاعب له سرعة وتمرير وتسديد وذكاء بيحكموا اللعب. وضعين: تلعب بنفسك بالجويستيك، أو مدير فني تحدد الخطة والتبديلات والماتش بيتلعب لوحده. فرق حقيقية بأطقمها، من غير شعارات مرخصة.",
+      "package": "com.hekaya.ninety",
+      "version": "0.1",
+      "versionCode": 1,
+      "size": "41 كيلو",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/ninety-v0.1/Ninety-0.1.apk",
+      "sha256": "63cf67044fddc28a77f5bedffdf2e3b116053ecd8c5be150bc43c8d1494ce2b0",
+      "notes": "أول سامبل: ماتش كامل ١١ ضد ١١ بوضعين — العب بنفسك، ومدير فني.",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/ninety-v0.1/ninety-icon.png",
+      "category": "ألعاب",
+      "screenshots": [],
+      "developer": "سيف حازم"
     }
   ]
 }
