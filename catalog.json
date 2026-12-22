@@ -71,6 +71,26 @@
       "category": "إنتاجية",
       "screenshots": [],
       "developer": "سيف حازم"
+    },
+    {
+      "id": "vectorstrike",
+      "name": "Vector Strike",
+      "tagline": "قتال جوي أركيد",
+      "desc": "لعبة قتال جوي أركيد: تحكم بالإصبع، ٥ طيارات وترقيات بالعملات، ١٢ مهمة بتصعب تدريجياً وزعيم كل ٣ مهام، تحذير صواريخ وفلير، عربي افتراضي مع تبديل إنجليزي. مجاني وبدون إعلانات.",
+      "package": "com.seifhazem.vectorstrike",
+      "version": "1.0",
+      "versionCode": 1,
+      "size": "0.4 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.0/VectorStrike-1.0.apk",
+      "sha256": "1249e21f3be22ca632950c043dab2e17031b40baefd62500c413459fdcfefa88",
+      "notes": "أول إصدار: تحكم بالإصبع، طيارات وترقيات، موجات وزعماء، عربي/إنجليزي.",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.0/vectorstrike-icon.png",
+      "category": "ألعاب",
+      "screenshots": [
+        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.0/01-menu.png",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.0/04-action.png"
+      ],
+      "developer": "سيف حازم"
     }
   ]
 }
