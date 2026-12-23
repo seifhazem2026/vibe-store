@@ -63,3 +63,36 @@ node tests/test-hud2.mjs         # تراكب الأزرار على ٣٦٠/٣٩�
 3. مفيش نسخ جزئية: تعديل واحد مجمّع، اختبار كل بند، وبعدين رفع واحد على المتجر مع تحديث `catalog.json` (version, versionCode, apk_url, sha256, screenshots) في نفس اليوم.
 4. الأعداء بيهاجموا من قدام بس؛ مفيش هروب ولا orbit ولا تحذير «ورا» من غير تهديد حقيقي.
 5. الطيارة واقفة على المدرج لحد ما اللاعب يدوس «إقلاع».
+
+---
+
+## حاجات مش مكتوبة في الكود (اقراها قبل أي شغل)
+
+**١) نسخة الإصدار بتتغير في ٣ أماكن — كلهم لازم يتغيروا مع بعض:**
+- `vectorstrike-android/app/AndroidManifest.xml` → `versionCode` (+1 كل نشرة) و`versionName`
+- `game/js/data.js` → `APP_VERSION`
+- `game/index.html` → `<div class="verline" id="verline">الإصدار X.Y.Z</div>`
+وبعدها لازم تعيد بناء الحزمة والـAPK، وتتأكد إن الـAPK فيه النسخة الجديدة:
+`unzip -p vectorstrike-1.8.3.apk assets/game/index.html | grep verline`
+
+**٢) الـbundle اللي في الريبو ممكن يكون أقدم من المصدر.** المرجع النهائي هو آخر أرشيف (`vs-src-183.tar.gz` = 1.8.3). دايماً أعِد بناء `game/bundle.js` من `game/js` قبل بناء الـAPK، وإلا الـAPK هيطلع بالكود القديم من غير أي رسالة خطأ.
+
+**٣) التوقيع:** الـkeystore في ريبو خاص `vectorstrike-signing` (alias `vectorstrike`)، الباسورد في الـvault باسم «Vector Strike signing key». انسخه لـ`/workspace/vectorstrike-android/vectorstrike.keystore` و`export KSPASS=...` قبل البناء. **مفتاح جديد = التحديثات تترفض على أجهزة اللاعبين.**
+
+**٤) خطوات النشر على المتجر (اتجربت وبتشتغل):**
+1. صفحة ريليز جديدة: `https://github.com/seifhazem2026/vibe-store/releases/new?tag=vectorstrike-vX.Y.Z&title=...` → اكتب الوصف → ارفع الـAPK من «Attach binaries» → «Publish release».
+2. **باينري واحد بس في كل تحميل صفحة.** لو رفعت اتنين في نفس الصفحة، التاني بيفشل. ولو أعدت رفع نفس الاسم، GitHub بيسميه `name.N.apk` — أعِد تسميته من خانة «Change this file's name» قبل «Update release».
+3. لو رفع الباينري رجّع `HTTP 400` عند الحفظ أو «Upload failed»: بدّل إعداد المتصفح (config-c → config-b نجح فعلاً في ١.٨.٣) وارفع تاني.
+4. الكتالوج: **متستخدمش صفحة `/upload`** — بتسمي الملف `catalog (2).json` وساعتها الكتالوج الحقيقي مبيتحدثش. الطريقة الشغالة: `https://github.com/seifhazem2026/vibe-store/edit/main/catalog.json` → استبدل المحتوى كله → «Commit changes...» → «Commit changes» في الديالوج.
+5. تحقق دايماً من `https://api.github.com/repos/seifhazem2026/vibe-store/contents/catalog.json?ref=main&cb=<عشوائي>` (base64) — `raw.githubusercontent` بيفضل متخزن دقايق وبيديك نسخة قديمة.
+6. تأكد إن `sha256` في الكتالوج = `digest` بتاع الأصل في `https://api.github.com/repos/seifhazem2026/vibe-store/releases/tags/<tag>`.
+
+**٥) الصور:** لازم تتحدث مع كل نشرة (الكتالوج بياخد أول صور من آخر ريليز). الصور بتترفع كأصول على الريليز، مش في الريبو.
+
+**٦) اختبار اللمس:** الاختبارات اللي بتستخدم `pg.tap('#id')` هي اللي بتختبر لمس حقيقي. الأحداث الاصطناعية (`dispatchEvent(new TouchEvent(...))`) بتعدّي حتى لو الزرار `pointer-events:none` — ده اللي خبّى باج زرار «إقلاع» في ١.٨.١.
+
+**٧) الاختبار على الأصول المنشورة مش على السورس:**
+```bash
+unzip -q vectorstrike-X.Y.Z.apk 'assets/game/*' -d /tmp/apkX
+# وبعدين شغّل الاختبار على /tmp/apkX/assets/game بدل مجلد السورس
+```
