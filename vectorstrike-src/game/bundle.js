@@ -1,5 +1,5 @@
 (() => {
-  // vendor/three.module.js
+  // game/vendor/three.module.js
   var REVISION = "169";
   var CullFaceNone = 0;
   var CullFaceBack = 1;
@@ -4857,10 +4857,10 @@
       }
       output.object = object;
       return output;
-      function extractFromCache(cache) {
+      function extractFromCache(cache2) {
         const values = [];
-        for (const key in cache) {
-          const data = cache[key];
+        for (const key in cache2) {
+          const data = cache2[key];
           delete data.metadata;
           values.push(data);
         }
@@ -5829,10 +5829,10 @@
       if (this.toneMapped === false) data.toneMapped = false;
       if (this.fog === false) data.fog = false;
       if (Object.keys(this.userData).length > 0) data.userData = this.userData;
-      function extractFromCache(cache) {
+      function extractFromCache(cache2) {
         const values = [];
-        for (const key in cache) {
-          const data2 = cache[key];
+        for (const key in cache2) {
+          const data2 = cache2[key];
           delete data2.metadata;
           values.push(data2);
         }
@@ -9005,7 +9005,7 @@
       return false;
     }
     function saveCache(object, geometry, program, index) {
-      const cache = {};
+      const cache2 = {};
       const attributes2 = geometry.attributes;
       let attributesNum = 0;
       const programAttributes = program.getAttributes();
@@ -9022,11 +9022,11 @@
           if (attribute && attribute.data) {
             data.data = attribute.data;
           }
-          cache[name] = data;
+          cache2[name] = data;
           attributesNum++;
         }
       }
-      currentState.attributes = cache;
+      currentState.attributes = cache2;
       currentState.attributesNum = attributesNum;
       currentState.index = index;
     }
@@ -10757,213 +10757,213 @@
     return r;
   }
   function setValueV1f(gl, v) {
-    const cache = this.cache;
-    if (cache[0] === v) return;
+    const cache2 = this.cache;
+    if (cache2[0] === v) return;
     gl.uniform1f(this.addr, v);
-    cache[0] = v;
+    cache2[0] = v;
   }
   function setValueV2f(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     if (v.x !== void 0) {
-      if (cache[0] !== v.x || cache[1] !== v.y) {
+      if (cache2[0] !== v.x || cache2[1] !== v.y) {
         gl.uniform2f(this.addr, v.x, v.y);
-        cache[0] = v.x;
-        cache[1] = v.y;
+        cache2[0] = v.x;
+        cache2[1] = v.y;
       }
     } else {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniform2fv(this.addr, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     }
   }
   function setValueV3f(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     if (v.x !== void 0) {
-      if (cache[0] !== v.x || cache[1] !== v.y || cache[2] !== v.z) {
+      if (cache2[0] !== v.x || cache2[1] !== v.y || cache2[2] !== v.z) {
         gl.uniform3f(this.addr, v.x, v.y, v.z);
-        cache[0] = v.x;
-        cache[1] = v.y;
-        cache[2] = v.z;
+        cache2[0] = v.x;
+        cache2[1] = v.y;
+        cache2[2] = v.z;
       }
     } else if (v.r !== void 0) {
-      if (cache[0] !== v.r || cache[1] !== v.g || cache[2] !== v.b) {
+      if (cache2[0] !== v.r || cache2[1] !== v.g || cache2[2] !== v.b) {
         gl.uniform3f(this.addr, v.r, v.g, v.b);
-        cache[0] = v.r;
-        cache[1] = v.g;
-        cache[2] = v.b;
+        cache2[0] = v.r;
+        cache2[1] = v.g;
+        cache2[2] = v.b;
       }
     } else {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniform3fv(this.addr, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     }
   }
   function setValueV4f(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     if (v.x !== void 0) {
-      if (cache[0] !== v.x || cache[1] !== v.y || cache[2] !== v.z || cache[3] !== v.w) {
+      if (cache2[0] !== v.x || cache2[1] !== v.y || cache2[2] !== v.z || cache2[3] !== v.w) {
         gl.uniform4f(this.addr, v.x, v.y, v.z, v.w);
-        cache[0] = v.x;
-        cache[1] = v.y;
-        cache[2] = v.z;
-        cache[3] = v.w;
+        cache2[0] = v.x;
+        cache2[1] = v.y;
+        cache2[2] = v.z;
+        cache2[3] = v.w;
       }
     } else {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniform4fv(this.addr, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     }
   }
   function setValueM2(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const elements = v.elements;
     if (elements === void 0) {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniformMatrix2fv(this.addr, false, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     } else {
-      if (arraysEqual(cache, elements)) return;
+      if (arraysEqual(cache2, elements)) return;
       mat2array.set(elements);
       gl.uniformMatrix2fv(this.addr, false, mat2array);
-      copyArray(cache, elements);
+      copyArray(cache2, elements);
     }
   }
   function setValueM3(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const elements = v.elements;
     if (elements === void 0) {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniformMatrix3fv(this.addr, false, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     } else {
-      if (arraysEqual(cache, elements)) return;
+      if (arraysEqual(cache2, elements)) return;
       mat3array.set(elements);
       gl.uniformMatrix3fv(this.addr, false, mat3array);
-      copyArray(cache, elements);
+      copyArray(cache2, elements);
     }
   }
   function setValueM4(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const elements = v.elements;
     if (elements === void 0) {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniformMatrix4fv(this.addr, false, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     } else {
-      if (arraysEqual(cache, elements)) return;
+      if (arraysEqual(cache2, elements)) return;
       mat4array.set(elements);
       gl.uniformMatrix4fv(this.addr, false, mat4array);
-      copyArray(cache, elements);
+      copyArray(cache2, elements);
     }
   }
   function setValueV1i(gl, v) {
-    const cache = this.cache;
-    if (cache[0] === v) return;
+    const cache2 = this.cache;
+    if (cache2[0] === v) return;
     gl.uniform1i(this.addr, v);
-    cache[0] = v;
+    cache2[0] = v;
   }
   function setValueV2i(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     if (v.x !== void 0) {
-      if (cache[0] !== v.x || cache[1] !== v.y) {
+      if (cache2[0] !== v.x || cache2[1] !== v.y) {
         gl.uniform2i(this.addr, v.x, v.y);
-        cache[0] = v.x;
-        cache[1] = v.y;
+        cache2[0] = v.x;
+        cache2[1] = v.y;
       }
     } else {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniform2iv(this.addr, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     }
   }
   function setValueV3i(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     if (v.x !== void 0) {
-      if (cache[0] !== v.x || cache[1] !== v.y || cache[2] !== v.z) {
+      if (cache2[0] !== v.x || cache2[1] !== v.y || cache2[2] !== v.z) {
         gl.uniform3i(this.addr, v.x, v.y, v.z);
-        cache[0] = v.x;
-        cache[1] = v.y;
-        cache[2] = v.z;
+        cache2[0] = v.x;
+        cache2[1] = v.y;
+        cache2[2] = v.z;
       }
     } else {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniform3iv(this.addr, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     }
   }
   function setValueV4i(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     if (v.x !== void 0) {
-      if (cache[0] !== v.x || cache[1] !== v.y || cache[2] !== v.z || cache[3] !== v.w) {
+      if (cache2[0] !== v.x || cache2[1] !== v.y || cache2[2] !== v.z || cache2[3] !== v.w) {
         gl.uniform4i(this.addr, v.x, v.y, v.z, v.w);
-        cache[0] = v.x;
-        cache[1] = v.y;
-        cache[2] = v.z;
-        cache[3] = v.w;
+        cache2[0] = v.x;
+        cache2[1] = v.y;
+        cache2[2] = v.z;
+        cache2[3] = v.w;
       }
     } else {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniform4iv(this.addr, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     }
   }
   function setValueV1ui(gl, v) {
-    const cache = this.cache;
-    if (cache[0] === v) return;
+    const cache2 = this.cache;
+    if (cache2[0] === v) return;
     gl.uniform1ui(this.addr, v);
-    cache[0] = v;
+    cache2[0] = v;
   }
   function setValueV2ui(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     if (v.x !== void 0) {
-      if (cache[0] !== v.x || cache[1] !== v.y) {
+      if (cache2[0] !== v.x || cache2[1] !== v.y) {
         gl.uniform2ui(this.addr, v.x, v.y);
-        cache[0] = v.x;
-        cache[1] = v.y;
+        cache2[0] = v.x;
+        cache2[1] = v.y;
       }
     } else {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniform2uiv(this.addr, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     }
   }
   function setValueV3ui(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     if (v.x !== void 0) {
-      if (cache[0] !== v.x || cache[1] !== v.y || cache[2] !== v.z) {
+      if (cache2[0] !== v.x || cache2[1] !== v.y || cache2[2] !== v.z) {
         gl.uniform3ui(this.addr, v.x, v.y, v.z);
-        cache[0] = v.x;
-        cache[1] = v.y;
-        cache[2] = v.z;
+        cache2[0] = v.x;
+        cache2[1] = v.y;
+        cache2[2] = v.z;
       }
     } else {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniform3uiv(this.addr, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     }
   }
   function setValueV4ui(gl, v) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     if (v.x !== void 0) {
-      if (cache[0] !== v.x || cache[1] !== v.y || cache[2] !== v.z || cache[3] !== v.w) {
+      if (cache2[0] !== v.x || cache2[1] !== v.y || cache2[2] !== v.z || cache2[3] !== v.w) {
         gl.uniform4ui(this.addr, v.x, v.y, v.z, v.w);
-        cache[0] = v.x;
-        cache[1] = v.y;
-        cache[2] = v.z;
-        cache[3] = v.w;
+        cache2[0] = v.x;
+        cache2[1] = v.y;
+        cache2[2] = v.z;
+        cache2[3] = v.w;
       }
     } else {
-      if (arraysEqual(cache, v)) return;
+      if (arraysEqual(cache2, v)) return;
       gl.uniform4uiv(this.addr, v);
-      copyArray(cache, v);
+      copyArray(cache2, v);
     }
   }
   function setValueT1(gl, v, textures) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const unit = textures.allocateTextureUnit();
-    if (cache[0] !== unit) {
+    if (cache2[0] !== unit) {
       gl.uniform1i(this.addr, unit);
-      cache[0] = unit;
+      cache2[0] = unit;
     }
     let emptyTexture2D;
     if (this.type === gl.SAMPLER_2D_SHADOW) {
@@ -10975,29 +10975,29 @@
     textures.setTexture2D(v || emptyTexture2D, unit);
   }
   function setValueT3D1(gl, v, textures) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const unit = textures.allocateTextureUnit();
-    if (cache[0] !== unit) {
+    if (cache2[0] !== unit) {
       gl.uniform1i(this.addr, unit);
-      cache[0] = unit;
+      cache2[0] = unit;
     }
     textures.setTexture3D(v || empty3dTexture, unit);
   }
   function setValueT6(gl, v, textures) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const unit = textures.allocateTextureUnit();
-    if (cache[0] !== unit) {
+    if (cache2[0] !== unit) {
       gl.uniform1i(this.addr, unit);
-      cache[0] = unit;
+      cache2[0] = unit;
     }
     textures.setTextureCube(v || emptyCubeTexture, unit);
   }
   function setValueT2DArray1(gl, v, textures) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const unit = textures.allocateTextureUnit();
-    if (cache[0] !== unit) {
+    if (cache2[0] !== unit) {
       gl.uniform1i(this.addr, unit);
-      cache[0] = unit;
+      cache2[0] = unit;
     }
     textures.setTexture2DArray(v || emptyArrayTexture, unit);
   }
@@ -11138,48 +11138,48 @@
     gl.uniform4uiv(this.addr, v);
   }
   function setValueT1Array(gl, v, textures) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const n = v.length;
     const units = allocTexUnits(textures, n);
-    if (!arraysEqual(cache, units)) {
+    if (!arraysEqual(cache2, units)) {
       gl.uniform1iv(this.addr, units);
-      copyArray(cache, units);
+      copyArray(cache2, units);
     }
     for (let i = 0; i !== n; ++i) {
       textures.setTexture2D(v[i] || emptyTexture, units[i]);
     }
   }
   function setValueT3DArray(gl, v, textures) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const n = v.length;
     const units = allocTexUnits(textures, n);
-    if (!arraysEqual(cache, units)) {
+    if (!arraysEqual(cache2, units)) {
       gl.uniform1iv(this.addr, units);
-      copyArray(cache, units);
+      copyArray(cache2, units);
     }
     for (let i = 0; i !== n; ++i) {
       textures.setTexture3D(v[i] || empty3dTexture, units[i]);
     }
   }
   function setValueT6Array(gl, v, textures) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const n = v.length;
     const units = allocTexUnits(textures, n);
-    if (!arraysEqual(cache, units)) {
+    if (!arraysEqual(cache2, units)) {
       gl.uniform1iv(this.addr, units);
-      copyArray(cache, units);
+      copyArray(cache2, units);
     }
     for (let i = 0; i !== n; ++i) {
       textures.setTextureCube(v[i] || emptyCubeTexture, units[i]);
     }
   }
   function setValueT2DArrayArray(gl, v, textures) {
-    const cache = this.cache;
+    const cache2 = this.cache;
     const n = v.length;
     const units = allocTexUnits(textures, n);
-    if (!arraysEqual(cache, units)) {
+    if (!arraysEqual(cache2, units)) {
       gl.uniform1iv(this.addr, units);
-      copyArray(cache, units);
+      copyArray(cache2, units);
     }
     for (let i = 0; i !== n; ++i) {
       textures.setTexture2DArray(v[i] || emptyArrayTexture, units[i]);
@@ -12042,20 +12042,20 @@
       this.materialCache.clear();
     }
     _getShaderCacheForMaterial(material) {
-      const cache = this.materialCache;
-      let set = cache.get(material);
+      const cache2 = this.materialCache;
+      let set = cache2.get(material);
       if (set === void 0) {
         set = /* @__PURE__ */ new Set();
-        cache.set(material, set);
+        cache2.set(material, set);
       }
       return set;
     }
     _getShaderStage(code) {
-      const cache = this.shaderCache;
-      let stage = cache.get(code);
+      const cache2 = this.shaderCache;
+      let stage = cache2.get(code);
       if (stage === void 0) {
         stage = new WebGLShaderStage(code);
-        cache.set(code, stage);
+        cache2.set(code, stage);
       }
       return stage;
     }
@@ -12798,7 +12798,7 @@
     return (lightB.castShadow ? 2 : 0) - (lightA.castShadow ? 2 : 0) + (lightB.map ? 1 : 0) - (lightA.map ? 1 : 0);
   }
   function WebGLLights(extensions) {
-    const cache = new UniformsCache();
+    const cache2 = new UniformsCache();
     const shadowCache = ShadowUniformsCache();
     const state = {
       version: 0,
@@ -12871,7 +12871,7 @@
           }
           numLightProbes++;
         } else if (light.isDirectionalLight) {
-          const uniforms = cache.get(light);
+          const uniforms = cache2.get(light);
           uniforms.color.copy(light.color).multiplyScalar(light.intensity);
           if (light.castShadow) {
             const shadow = light.shadow;
@@ -12889,7 +12889,7 @@
           state.directional[directionalLength] = uniforms;
           directionalLength++;
         } else if (light.isSpotLight) {
-          const uniforms = cache.get(light);
+          const uniforms = cache2.get(light);
           uniforms.position.setFromMatrixPosition(light.matrixWorld);
           uniforms.color.copy(color).multiplyScalar(intensity);
           uniforms.distance = distance;
@@ -12918,14 +12918,14 @@
           }
           spotLength++;
         } else if (light.isRectAreaLight) {
-          const uniforms = cache.get(light);
+          const uniforms = cache2.get(light);
           uniforms.color.copy(color).multiplyScalar(intensity);
           uniforms.halfWidth.set(light.width * 0.5, 0, 0);
           uniforms.halfHeight.set(0, light.height * 0.5, 0);
           state.rectArea[rectAreaLength] = uniforms;
           rectAreaLength++;
         } else if (light.isPointLight) {
-          const uniforms = cache.get(light);
+          const uniforms = cache2.get(light);
           uniforms.color.copy(light.color).multiplyScalar(light.intensity);
           uniforms.distance = light.distance;
           uniforms.decay = light.decay;
@@ -12947,7 +12947,7 @@
           state.point[pointLength] = uniforms;
           pointLength++;
         } else if (light.isHemisphereLight) {
-          const uniforms = cache.get(light);
+          const uniforms = cache2.get(light);
           uniforms.skyColor.copy(light.color).multiplyScalar(intensity);
           uniforms.groundColor.copy(light.groundColor).multiplyScalar(intensity);
           state.hemi[hemiLength] = uniforms;
@@ -13383,12 +13383,12 @@
       const material = event.target;
       material.removeEventListener("dispose", onMaterialDispose);
       for (const id in _materialCache) {
-        const cache = _materialCache[id];
+        const cache2 = _materialCache[id];
         const uuid = event.target.uuid;
-        if (uuid in cache) {
-          const shadowMaterial = cache[uuid];
+        if (uuid in cache2) {
+          const shadowMaterial = cache2[uuid];
           shadowMaterial.dispose();
-          delete cache[uuid];
+          delete cache2[uuid];
         }
       }
     }
@@ -16577,13 +16577,13 @@ void main() {
     function updateBufferData(uniformsGroup) {
       const buffer = buffers[uniformsGroup.id];
       const uniforms = uniformsGroup.uniforms;
-      const cache = uniformsGroup.__cache;
+      const cache2 = uniformsGroup.__cache;
       gl.bindBuffer(gl.UNIFORM_BUFFER, buffer);
       for (let i = 0, il = uniforms.length; i < il; i++) {
         const uniformArray = Array.isArray(uniforms[i]) ? uniforms[i] : [uniforms[i]];
         for (let j = 0, jl = uniformArray.length; j < jl; j++) {
           const uniform = uniformArray[j];
-          if (hasUniformChanged(uniform, i, j, cache) === true) {
+          if (hasUniformChanged(uniform, i, j, cache2) === true) {
             const offset = uniform.__offset;
             const values = Array.isArray(uniform.value) ? uniform.value : [uniform.value];
             let arrayOffset = 0;
@@ -16617,21 +16617,21 @@ void main() {
       }
       gl.bindBuffer(gl.UNIFORM_BUFFER, null);
     }
-    function hasUniformChanged(uniform, index, indexArray, cache) {
+    function hasUniformChanged(uniform, index, indexArray, cache2) {
       const value = uniform.value;
       const indexString = index + "_" + indexArray;
-      if (cache[indexString] === void 0) {
+      if (cache2[indexString] === void 0) {
         if (typeof value === "number" || typeof value === "boolean") {
-          cache[indexString] = value;
+          cache2[indexString] = value;
         } else {
-          cache[indexString] = value.clone();
+          cache2[indexString] = value.clone();
         }
         return true;
       } else {
-        const cachedObject = cache[indexString];
+        const cachedObject = cache2[indexString];
         if (typeof value === "number" || typeof value === "boolean") {
           if (cachedObject !== value) {
-            cache[indexString] = value;
+            cache2[indexString] = value;
             return true;
           }
         } else {
@@ -18216,6 +18216,27 @@ void main() {
       const gl = this.getContext();
       gl.drawingBufferColorSpace = colorSpace === DisplayP3ColorSpace ? "display-p3" : "srgb";
       gl.unpackColorSpace = ColorManagement.workingColorSpace === LinearDisplayP3ColorSpace ? "display-p3" : "srgb";
+    }
+  };
+  var Fog = class _Fog {
+    constructor(color, near = 1, far = 1e3) {
+      this.isFog = true;
+      this.name = "";
+      this.color = new Color(color);
+      this.near = near;
+      this.far = far;
+    }
+    clone() {
+      return new _Fog(this.color, this.near, this.far);
+    }
+    toJSON() {
+      return {
+        type: "Fog",
+        name: this.name,
+        color: this.color.getHex(),
+        near: this.near,
+        far: this.far
+      };
     }
   };
   var Scene = class extends Object3D {
@@ -21675,7 +21696,62 @@ void main() {
       boss_incoming: "\u0627\u0644\u0632\u0639\u064A\u0645 \u062C\u0627\u064A",
       hit: "\u0625\u0635\u0627\u0628\u0629",
       destroyed: "\u062A\u0645 \u0627\u0644\u0625\u0633\u0642\u0627\u0637",
-      mission_failed_hint: "\u0637\u0648\u0651\u0631 \u0637\u064A\u0627\u0631\u062A\u0643 \u0623\u0648 \u062C\u0631\u0651\u0628 \u062A\u0627\u0646\u064A"
+      mission_failed_hint: "\u0637\u0648\u0651\u0631 \u0637\u064A\u0627\u0631\u062A\u0643 \u0623\u0648 \u062C\u0631\u0651\u0628 \u062A\u0627\u0646\u064A",
+      rank: "\u0627\u0644\u0631\u062A\u0628\u0629",
+      rank_next: "\u0644\u0644\u0631\u062A\u0628\u0629 \u0627\u0644\u062C\u0627\u064A\u0629",
+      rank_up: "\u0627\u062A\u0631\u0642\u0651\u064A\u062A!",
+      rank_locked: "\u0645\u062D\u062A\u0627\u062C\u0629 \u0631\u062A\u0628\u0629",
+      xp: "\u062E\u0628\u0631\u0629",
+      stats_title: "\u0627\u0644\u0625\u062D\u0635\u0627\u0626\u064A\u0627\u062A",
+      st_kills: "\u0625\u062C\u0645\u0627\u0644\u064A \u0627\u0644\u0625\u0633\u0642\u0627\u0637\u0627\u062A",
+      st_accuracy: "\u062F\u0642\u0629 \u0627\u0644\u062A\u0635\u0648\u064A\u0628",
+      st_hours: "\u0633\u0627\u0639\u0627\u062A \u0627\u0644\u0637\u064A\u0631\u0627\u0646",
+      st_best: "\u0623\u0641\u0636\u0644 \u0645\u0647\u0645\u0629",
+      st_missions: "\u0645\u0647\u0627\u0645 \u062E\u0644\u0651\u0635\u062A\u0647\u0627",
+      st_shots: "\u0637\u0644\u0642\u0627\u062A",
+      st_hits: "\u0625\u0635\u0627\u0628\u0627\u062A",
+      st_none: "\u0644\u0633\u0647 \u0645\u0641\u064A\u0634 \u0628\u064A\u0627\u0646\u0627\u062A",
+      emblem: "\u0627\u0644\u0634\u0639\u0627\u0631 \u0639\u0644\u0649 \u0627\u0644\u062C\u0646\u0627\u062D",
+      shock: "\u0645\u0648\u062C\u0629 \u0635\u062F\u0645\u0629",
+      laser: "\u0645\u062F\u0641\u0639 \u0644\u064A\u0632\u0631",
+      shock_empty: "\u0627\u0644\u0645\u0648\u062C\u0629 \u0644\u0633\u0647 \u0628\u062A\u062A\u062C\u0647\u0632",
+      laser_hot: "\u0627\u0644\u0645\u062F\u0641\u0639 \u0633\u062E\u0646 \u2014 \u0627\u0633\u062A\u0646\u0649 \u064A\u0628\u0631\u062F",
+      shock_go: "\u0645\u0648\u062C\u0629 \u0635\u062F\u0645\u0629!",
+      shock_hit: "\u0627\u0644\u0645\u0648\u062C\u0629 \u0636\u0631\u0628\u062A",
+      weather_now: "\u0627\u0644\u0637\u0642\u0633",
+      wind: "\u0631\u064A\u062D",
+      weather_clear: "\u0635\u0627\u0641\u064A",
+      weather_dusk: "\u063A\u0631\u0648\u0628",
+      weather_storm: "\u0639\u0627\u0635\u0641\u0629",
+      weather_rain: "\u0645\u0637\u0631",
+      weather_night: "\u0644\u064A\u0644",
+      wind_push: "\u0627\u0644\u0631\u064A\u062D \u0628\u062A\u062D\u0631\u0651\u0641\u0643",
+      m_basedef: "\u062F\u0641\u0627\u0639 \u0639\u0646 \u0627\u0644\u0642\u0627\u0639\u062F\u0629",
+      obj_basedef: "\u062F\u0627\u0641\u0639 \u0639\u0646 \u0627\u0644\u0642\u0627\u0639\u062F\u0629",
+      base: "\u0627\u0644\u0642\u0627\u0639\u062F\u0629",
+      base_lost: "\u0627\u0644\u0642\u0627\u0639\u062F\u0629 \u0627\u062A\u0636\u0631\u0628\u062A",
+      base_ok: "\u0627\u0644\u0642\u0627\u0639\u062F\u0629 \u0635\u0627\u0645\u062F\u0629",
+      convoy: "\u0642\u0627\u0641\u0644\u0629",
+      brief: "\u0628\u0631\u064A\u0641\u064A\u0646\u062C \u0627\u0644\u0645\u0647\u0645\u0629",
+      brief_obj: "\u0627\u0644\u0647\u062F\u0641",
+      brief_enemy: "\u0627\u0644\u0639\u062F\u0648 \u0627\u0644\u0645\u062A\u0648\u0642\u0639",
+      brief_weather: "\u0627\u0644\u0637\u0642\u0633",
+      brief_reward: "\u0627\u0644\u0645\u0643\u0627\u0641\u0623\u0629",
+      brief_go: "\u064A\u0644\u0627 \u0628\u064A\u0646\u0627",
+      brief_back: "\u0631\u062C\u0648\u0639",
+      threat_low: "\u062E\u0641\u064A\u0641",
+      threat_mid: "\u0645\u062A\u0648\u0633\u0637",
+      threat_high: "\u062A\u0642\u064A\u0644",
+      difficulty: "\u0627\u0644\u0635\u0639\u0648\u0628\u0629",
+      diff_easy: "\u0633\u0647\u0644",
+      diff_normal: "\u0639\u0627\u062F\u064A",
+      diff_hard: "\u0635\u0639\u0628",
+      sensitivity: "\u062D\u0633\u0627\u0633\u064A\u0629 \u0627\u0644\u062A\u062D\u0643\u0645",
+      sens_low: "\u0645\u0646\u062E\u0641\u0636\u0629",
+      sens_mid: "\u0639\u0627\u062F\u064A\u0629",
+      sens_high: "\u0639\u0627\u0644\u064A\u0629",
+      vibration: "\u0627\u0644\u0627\u0647\u062A\u0632\u0627\u0632",
+      stats_btn: "\u0625\u062D\u0635\u0627\u0626\u064A\u0627\u062A\u064A"
     },
     en: {
       dir: "ltr",
@@ -21791,10 +21867,65 @@ void main() {
       boss_incoming: "Boss incoming",
       hit: "Hit",
       destroyed: "Destroyed",
-      mission_failed_hint: "Upgrade your jet or try again"
+      mission_failed_hint: "Upgrade your jet or try again",
+      rank: "Rank",
+      rank_next: "to next rank",
+      rank_up: "RANK UP!",
+      rank_locked: "Needs rank",
+      xp: "XP",
+      stats_title: "Stats",
+      st_kills: "Total kills",
+      st_accuracy: "Accuracy",
+      st_hours: "Flight hours",
+      st_best: "Best mission",
+      st_missions: "Missions cleared",
+      st_shots: "Rounds fired",
+      st_hits: "Hits",
+      st_none: "No data yet",
+      emblem: "Wing emblem",
+      shock: "Shockwave",
+      laser: "Laser",
+      shock_empty: "Shockwave recharging",
+      laser_hot: "Laser overheated \u2014 let it cool",
+      shock_go: "SHOCKWAVE!",
+      shock_hit: "Shockwave hit",
+      weather_now: "Weather",
+      wind: "Wind",
+      weather_clear: "Clear",
+      weather_dusk: "Dusk",
+      weather_storm: "Storm",
+      weather_rain: "Rain",
+      weather_night: "Night",
+      wind_push: "Wind pushing you",
+      m_basedef: "Base defence",
+      obj_basedef: "Defend the base",
+      base: "Base",
+      base_lost: "The base went down",
+      base_ok: "Base holding",
+      convoy: "Convoy",
+      brief: "Mission briefing",
+      brief_obj: "Objective",
+      brief_enemy: "Expected enemy",
+      brief_weather: "Weather",
+      brief_reward: "Reward",
+      brief_go: "Let's go",
+      brief_back: "Back",
+      threat_low: "Light",
+      threat_mid: "Medium",
+      threat_high: "Heavy",
+      difficulty: "Difficulty",
+      diff_easy: "Easy",
+      diff_normal: "Normal",
+      diff_hard: "Hard",
+      sensitivity: "Stick sensitivity",
+      sens_low: "Low",
+      sens_mid: "Normal",
+      sens_high: "High",
+      vibration: "Vibration",
+      stats_btn: "My stats"
     }
   };
-  var APP_VERSION = "1.8.2";
+  var APP_VERSION = "1.9.0";
   var JETS = [
     {
       id: "falcon",
@@ -21980,6 +22111,46 @@ void main() {
       missileDamage: 62,
       missileCount: 6,
       gunRate: 15
+    },
+    {
+      id: "sukhoi",
+      nameAr: "\u0633\u0648\u062E\u0648\u064A",
+      nameEn: "Sukhoi",
+      price: 3800,
+      rank: 3,
+      model: "sukhoi",
+      weapon: "burst",
+      body: 9410723,
+      dark: 2830648,
+      accent: 3596543,
+      bars: { speed: 5, armor: 3, fire: 4, missiles: 3 },
+      hp: 145,
+      speed: 1.45,
+      agility: 1.18,
+      gunDamage: 13,
+      missileDamage: 46,
+      missileCount: 4,
+      gunRate: 17
+    },
+    {
+      id: "titan",
+      nameAr: "\u0642\u0627\u0630\u0641\u0629 \u062B\u0642\u064A\u0644\u0629",
+      nameEn: "Heavy Bomber",
+      price: 8200,
+      rank: 5,
+      model: "heavy",
+      weapon: "carpet",
+      body: 6055022,
+      dark: 2237995,
+      accent: 16747068,
+      bars: { speed: 2, armor: 5, fire: 5, missiles: 5 },
+      hp: 330,
+      speed: 0.66,
+      agility: 0.72,
+      gunDamage: 22,
+      missileDamage: 58,
+      missileCount: 7,
+      gunRate: 9
     }
   ];
   var PAINTS = [
@@ -22002,7 +22173,7 @@ void main() {
   };
   function levelConfig(n) {
     const boss = n % 3 === 0;
-    const cycle = ["sweep", "strike", "escort", "defend", "sweep", "strike"];
+    const cycle = ["sweep", "strike", "escort", "defend", "basedef", "sweep", "strike"];
     const nonBoss = n - 1 - Math.floor((n - 1) / 3);
     const mission = boss ? "sweep" : cycle[nonBoss % cycle.length];
     const waves = Math.min(9, 2 + Math.floor(n / 2));
@@ -22027,12 +22198,26 @@ void main() {
       groundCount: 3 + Math.floor(n / 4),
       escortDist: 1400 + n * 30,
       sky: skies[(n - 1) % skies.length],
-      weather: ["clear", "clear", "dusk", "storm", "night", "clear"][(n - 1) % 6]
+      weather: WEATHERS[(n - 1) % WEATHERS.length],
+      ...windFor(n, WEATHERS[(n - 1) % WEATHERS.length]),
+      baseHp: 900 + n * 90
     };
+  }
+  var WEATHERS = ["clear", "rain", "dusk", "storm", "night", "clear"];
+  function windFor(n, weather) {
+    const ang = n * 0.83 % (Math.PI * 2);
+    const pow = weather === "storm" ? 30 : weather === "rain" ? 17 : weather === "night" ? 9 : 7;
+    return { windX: Math.cos(ang) * pow, windZ: Math.sin(ang) * pow, windPow: pow, windAng: ang };
   }
   var LEVEL_COUNT = 100;
   var DEFAULT_PROFILE = {
     coins: 0,
+    xp: 0,
+    stats: { kills: 0, shots: 0, hits: 0, flight: 0, missions: 0, bestScore: 0, bestLevel: 0 },
+    emblem: "none",
+    difficulty: "normal",
+    sens: "mid",
+    vibrate: true,
     jet: "falcon",
     owned: { falcon: true },
     upgrades: {},
@@ -22048,6 +22233,215 @@ void main() {
     perks: {},
     seen: false
   };
+  var RANKS = [
+    { xp: 0, ar: "\u0637\u064A\u0627\u0631 \u0645\u0628\u062A\u062F\u0626", en: "Cadet" },
+    { xp: 300, ar: "\u0637\u064A\u0627\u0631", en: "Pilot" },
+    { xp: 800, ar: "\u0637\u064A\u0627\u0631 \u0623\u0648\u0644", en: "Senior Pilot" },
+    { xp: 1600, ar: "\u0642\u0627\u0626\u062F \u0633\u0631\u0628", en: "Flight Lead" },
+    { xp: 2800, ar: "\u0631\u0627\u0626\u062F \u062C\u0648\u064A", en: "Squadron Leader" },
+    { xp: 4500, ar: "\u0646\u0642\u064A\u0628 \u0637\u064A\u0631\u0627\u0646", en: "Wing Commander" },
+    { xp: 7e3, ar: "\u0645\u0642\u062F\u0645 \u062C\u0648\u064A", en: "Group Captain" },
+    { xp: 1e4, ar: "\u0639\u0642\u064A\u062F \u062C\u0648\u064A", en: "Air Colonel" },
+    { xp: 14e3, ar: "\u0639\u0645\u064A\u062F \u062C\u0648\u064A", en: "Air Commodore" },
+    { xp: 2e4, ar: "\u0646\u0633\u0631 \u0627\u0644\u062C\u0648", en: "Sky Eagle" }
+  ];
+  function rankIndex(xp) {
+    let r = 0;
+    for (let i = 0; i < RANKS.length; i++) if ((xp || 0) >= RANKS[i].xp) r = i;
+    return r;
+  }
+  function rankNext(xp) {
+    const i = rankIndex(xp);
+    return i + 1 < RANKS.length ? RANKS[i + 1] : null;
+  }
+  var SPECIALS = {
+    shock: { charges: 2, radius: 900, groundRadius: 700, damage: 240, groundDamage: 220, reload: 26 },
+    laser: { dps: 62, groundDps: 48, maxDist: 1150, minDot: 0.9, heatPerSec: 0.42, coolPerSec: 0.3, restartAt: 0.35 }
+  };
+  var EMBLEMS = [
+    { id: "none", ar: "\u0628\u062F\u0648\u0646", en: "None" },
+    { id: "eg", ar: "\u0639\u0644\u0645 \u0645\u0635\u0631", en: "Egypt" },
+    { id: "eagle", ar: "\u0646\u0633\u0631", en: "Eagle" },
+    { id: "falcon", ar: "\u0635\u0642\u0631", en: "Falcon" },
+    { id: "star", ar: "\u0646\u062C\u0645\u0629", en: "Star" },
+    { id: "crescent", ar: "\u0647\u0644\u0627\u0644", en: "Crescent" },
+    { id: "bolt", ar: "\u0628\u0631\u0642", en: "Lightning" },
+    { id: "skull", ar: "\u062C\u0645\u062C\u0645\u0629", en: "Skull" },
+    { id: "shield", ar: "\u062F\u0631\u0639", en: "Shield" }
+  ];
+  var DIFFICULTY = {
+    easy: { ar: "\u0633\u0647\u0644", en: "Easy", enemyHp: 0.85, enemyDmg: 0.68, reward: 0.9 },
+    normal: { ar: "\u0639\u0627\u062F\u064A", en: "Normal", enemyHp: 1, enemyDmg: 1, reward: 1 },
+    hard: { ar: "\u0635\u0639\u0628", en: "Hard", enemyHp: 1.18, enemyDmg: 1.38, reward: 1.25 }
+  };
+
+  // game/js/emblem.js
+  var cache = {};
+  function star(ctx, cx, cy, r, points, inner) {
+    ctx.beginPath();
+    for (let i = 0; i < points * 2; i++) {
+      const a = Math.PI / points * i - Math.PI / 2;
+      const rad = i % 2 ? inner : r;
+      const x = cx + Math.cos(a) * rad, y = cy + Math.sin(a) * rad;
+      if (i === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    }
+    ctx.closePath();
+  }
+  function draw(id, ctx) {
+    ctx.clearRect(0, 0, 128, 128);
+    if (id === "eg") {
+      ctx.fillStyle = "#ce1126";
+      ctx.fillRect(6, 30, 116, 22);
+      ctx.fillStyle = "#f4f4f0";
+      ctx.fillRect(6, 52, 116, 22);
+      ctx.fillStyle = "#101014";
+      ctx.fillRect(6, 74, 116, 22);
+      ctx.fillStyle = "#d4af37";
+      ctx.beginPath();
+      ctx.moveTo(64, 44);
+      ctx.lineTo(74, 62);
+      ctx.lineTo(64, 58);
+      ctx.lineTo(54, 62);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillRect(60, 58, 8, 12);
+      return;
+    }
+    if (id === "eagle" || id === "falcon") {
+      const gold = id === "eagle" ? "#d4af37" : "#3ad9ff";
+      ctx.fillStyle = gold;
+      ctx.beginPath();
+      ctx.moveTo(64, 18);
+      ctx.lineTo(76, 52);
+      ctx.lineTo(118, 44);
+      ctx.lineTo(84, 70);
+      ctx.lineTo(94, 108);
+      ctx.lineTo(64, 84);
+      ctx.lineTo(34, 108);
+      ctx.lineTo(44, 70);
+      ctx.lineTo(10, 44);
+      ctx.lineTo(52, 52);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = "#0b1218";
+      ctx.beginPath();
+      ctx.arc(58, 46, 4, 0, 7);
+      ctx.arc(70, 46, 4, 0, 7);
+      ctx.fill();
+      return;
+    }
+    if (id === "star") {
+      ctx.fillStyle = "#ffd76a";
+      star(ctx, 64, 64, 52, 5, 21);
+      ctx.fill();
+      ctx.strokeStyle = "#0b1218";
+      ctx.lineWidth = 4;
+      ctx.stroke();
+      return;
+    }
+    if (id === "crescent") {
+      ctx.fillStyle = "#e8eef2";
+      ctx.beginPath();
+      ctx.arc(64, 64, 46, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "rgba(0,0,0,0)";
+      ctx.globalCompositeOperation = "destination-out";
+      ctx.beginPath();
+      ctx.arc(84, 56, 40, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.globalCompositeOperation = "source-over";
+      ctx.fillStyle = "#ffd76a";
+      star(ctx, 92, 96, 16, 5, 7);
+      ctx.fill();
+      return;
+    }
+    if (id === "bolt") {
+      ctx.fillStyle = "#ffe14a";
+      ctx.beginPath();
+      ctx.moveTo(76, 8);
+      ctx.lineTo(34, 70);
+      ctx.lineTo(60, 70);
+      ctx.lineTo(48, 120);
+      ctx.lineTo(96, 52);
+      ctx.lineTo(68, 52);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = "#3a2a00";
+      ctx.lineWidth = 3;
+      ctx.stroke();
+      return;
+    }
+    if (id === "skull") {
+      ctx.fillStyle = "#e8eef2";
+      ctx.beginPath();
+      ctx.arc(64, 56, 40, Math.PI, 0);
+      ctx.fill();
+      ctx.fillRect(24, 56, 80, 30);
+      ctx.fillRect(44, 84, 40, 18);
+      ctx.fillStyle = "#0b1218";
+      ctx.beginPath();
+      ctx.arc(50, 62, 11, 0, 7);
+      ctx.arc(78, 62, 11, 0, 7);
+      ctx.fill();
+      ctx.fillRect(60, 74, 8, 14);
+      for (let i = 0; i < 3; i++) ctx.fillRect(46 + i * 12, 88, 5, 14);
+      return;
+    }
+    if (id === "shield") {
+      ctx.fillStyle = "#2f6fa8";
+      ctx.beginPath();
+      ctx.moveTo(64, 10);
+      ctx.lineTo(112, 30);
+      ctx.lineTo(112, 68);
+      ctx.quadraticCurveTo(112, 104, 64, 120);
+      ctx.quadraticCurveTo(16, 104, 16, 68);
+      ctx.lineTo(16, 30);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = "#7cf3ff";
+      ctx.lineWidth = 5;
+      ctx.stroke();
+      ctx.fillStyle = "#7cf3ff";
+      ctx.fillRect(58, 32, 12, 62);
+      ctx.fillRect(36, 50, 56, 12);
+      return;
+    }
+  }
+  function emblemTexture(id) {
+    if (!id || id === "none") return null;
+    if (cache[id]) return cache[id];
+    const cv = document.createElement("canvas");
+    cv.width = 128;
+    cv.height = 128;
+    draw(id, cv.getContext("2d"));
+    const tex = new CanvasTexture(cv);
+    tex.colorSpace = SRGBColorSpace;
+    tex.anisotropy = 2;
+    cache[id] = tex;
+    return tex;
+  }
+  function emblemDataURL(id, size) {
+    const s = size || 64;
+    const cv = document.createElement("canvas");
+    cv.width = 128;
+    cv.height = 128;
+    const ctx = cv.getContext("2d");
+    if (!id || id === "none") {
+      ctx.fillStyle = "rgba(255,255,255,.35)";
+      ctx.font = "bold 64px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("\u2014", 64, 68);
+    } else {
+      draw(id, ctx);
+    }
+    const small = document.createElement("canvas");
+    small.width = s;
+    small.height = s;
+    small.getContext("2d").drawImage(cv, 0, 0, s, s);
+    return small.toDataURL("image/png");
+  }
 
   // src/util.js
   function mulberry32(a) {
@@ -23350,7 +23744,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     }
   };
 
-  // vendor/addons/utils/BufferGeometryUtils.js
+  // game/vendor/addons/utils/BufferGeometryUtils.js
   function mergeGeometries(geometries, useGroups = false) {
     const isIndexed = geometries[0].index !== null;
     const attributesUsed = new Set(Object.keys(geometries[0].attributes));
@@ -23498,6 +23892,61 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       result.gpuType = gpuType;
     }
     return result;
+  }
+
+  // game/js/models.js
+  function buildSukhoiModel(def) {
+    const g = buildJet({ bodyColor: def.body, darkColor: def.dark, accent: def.accent, enemy: def.enemy });
+    const dark = new MeshStandardMaterial({ color: def.dark, metalness: 0.7, roughness: 0.45 });
+    const accent = new MeshStandardMaterial({ color: def.accent, emissive: def.accent, emissiveIntensity: 1.5, metalness: 0.4, roughness: 0.4 });
+    const body = new MeshStandardMaterial({ color: def.body, metalness: 0.55, roughness: 0.34 });
+    for (const sd of [1, -1]) {
+      const canard = new Mesh(new BoxGeometry(2.7, 0.13, 1.15), body);
+      canard.position.set(sd * 2.35, 0.46, -4.5);
+      canard.rotation.z = sd * 0.05;
+      canard.rotation.y = sd * 0.34;
+      g.add(canard);
+      const fin = new Mesh(new BoxGeometry(0.15, 2.05, 1.75), dark);
+      fin.position.set(sd * 1.42, 1.18, 6.5);
+      fin.rotation.z = -sd * 0.36;
+      g.add(fin);
+      const tip = new Mesh(new BoxGeometry(0.1, 0.55, 1.3), accent);
+      tip.position.set(sd * 1.86, 2.08, 6.5);
+      tip.rotation.z = -sd * 0.36;
+      g.add(tip);
+      const nac = new Mesh(new CylinderGeometry(0.44, 0.52, 3.8, 10), dark);
+      nac.rotation.x = Math.PI / 2;
+      nac.position.set(sd * 1.55, -0.34, 3.7);
+      g.add(nac);
+    }
+    return g;
+  }
+  function buildHeavyModel(def) {
+    const g = buildAirframe({ kind: "bomber", bodyColor: def.body, darkColor: def.dark, accent: def.accent });
+    g.scale.setScalar(1.85);
+    const dark = new MeshStandardMaterial({ color: def.dark, metalness: 0.65, roughness: 0.5 });
+    for (const sd of [1, -1]) {
+      for (const z of [1.6, -1.6]) {
+        const nac = new Mesh(new CylinderGeometry(0.52, 0.62, 2.8, 10), dark);
+        nac.rotation.x = Math.PI / 2;
+        nac.position.set(sd * 3.15, -0.18, z);
+        g.add(nac);
+        const flame = new Mesh(
+          new SphereGeometry(0.36, 8, 6),
+          new MeshBasicMaterial({ color: 6740223, transparent: true, opacity: 0.7, depthWrite: false })
+        );
+        flame.position.set(sd * 3.15, -0.18, z + 1.7);
+        flame.scale.set(1, 1, 2.6);
+        g.add(flame);
+        g.userData.afterburners.push(flame);
+      }
+    }
+    return g;
+  }
+  function buildModel(def) {
+    if (def.model === "sukhoi") return buildSukhoiModel(def);
+    if (def.model === "heavy") return buildHeavyModel(def);
+    return buildJet({ bodyColor: def.body, darkColor: def.dark, accent: def.accent, enemy: def.enemy });
   }
 
   // game/js/world.js
@@ -23660,7 +24109,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       return g;
     }
     addJet(def) {
-      const raw = buildJet({ bodyColor: def.body, darkColor: def.dark, accent: def.accent, enemy: def.enemy });
+      const raw = buildModel(def);
       const g = mergeJet(raw);
       g.userData.flames = raw.userData.afterburners.map((f, i) => {
         const flame = new Mesh(f.geometry, f.material);
@@ -23825,6 +24274,13 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         this.hemi.color.set(6978186);
         this.setSunDir(0.3, 0.42, 0.55);
         this.setSkyTint(0.78, 0.82, 0.88, 0.3);
+      } else if (this.weather === "rain") {
+        this.sun.intensity = 2.9;
+        this.sun.color.set(12766422);
+        this.hemi.intensity = 0.44;
+        this.hemi.color.set(9675698);
+        this.setSunDir(0.34, 0.56, 0.3);
+        this.setSkyTint(0.94, 0.96, 1, 0.1);
       } else {
         this.sun.intensity = 3.6;
         this.sun.color.set(SUN_COLOR);
@@ -23833,6 +24289,29 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         this.setSunDir(SUN_DIR.x, SUN_DIR.y, SUN_DIR.z);
         this.setSkyTint(1, 1, 1, 0);
       }
+      const vis = {
+        clear: [0, 1, 10469592],
+        dusk: [2600, 11e3, 14198914],
+        rain: [1100, 6400, 11122884],
+        storm: [520, 3400, 9083302],
+        night: [1200, 6800, 1055278]
+      }[this.weather] || [0, 1, 10469592];
+      if (vis[0] > 0) {
+        if (!this.scene.fog) this.scene.fog = new Fog(vis[2], vis[0], vis[1]);
+        else {
+          this.scene.fog.color.setHex(vis[2]);
+          this.scene.fog.near = vis[0];
+          this.scene.fog.far = vis[1];
+        }
+      } else {
+        this.scene.fog = null;
+      }
+    }
+    // wind is part of the weather: it pushes the aircraft and slants the rain
+    setWind(pow, ang) {
+      this.wind = { pow: pow || 0, ang: ang || 0 };
+      this.windX = Math.cos(this.wind.ang) * this.wind.pow;
+      this.windZ = Math.sin(this.wind.ang) * this.wind.pow;
     }
     updateEnvironment(camera, playerPos, time, dt) {
       const wrap = (items, tile) => {
@@ -23955,7 +24434,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
 
   // game/js/cockpit.js
   var CANVAS = 256;
-  function makeScreen(w, h, draw) {
+  function makeScreen(w, h, draw2) {
     const cv = document.createElement("canvas");
     cv.width = CANVAS;
     cv.height = Math.round(CANVAS * (h / w));
@@ -23965,7 +24444,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     tex.anisotropy = 2;
     const mat = new MeshBasicMaterial({ map: tex, toneMapped: false });
     const mesh = new Mesh(new PlaneGeometry(w, h), mat);
-    mesh.userData = { ctx, tex, cv, draw };
+    mesh.userData = { ctx, tex, cv, draw: draw2 };
     return mesh;
   }
   function panelBox(w, h, d, color) {
@@ -24321,6 +24800,11 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       this.invuln = 1;
       this.dead = false;
       this.hitFlash = 0;
+      this.shock = SPECIALS.shock.charges;
+      this.shockTimer = 0;
+      this.laserHeat = 0;
+      this.laserOn = false;
+      this.overheated = false;
       const cls = stats.cls || "jet";
       if (cls === "jet") {
         this.mesh = game2.world.addJet({ body: stats.body, dark: stats.dark, accent: stats.accent });
@@ -24350,6 +24834,31 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       this.mesh.userData.flames.forEach((f) => {
         f.material = f.material.clone();
       });
+      this.attachEmblem(game2.profile && game2.profile.emblem);
+    }
+    // the emblem he picked, painted on both wings
+    attachEmblem(id) {
+      if (this.emblemMeshes) {
+        for (const m of this.emblemMeshes) {
+          if (m.parent) m.parent.remove(m);
+        }
+        this.emblemMeshes = null;
+      }
+      const tex = emblemTexture(id);
+      if (!tex) return;
+      const big = this.mesh.scale && this.mesh.scale.x > 1.4;
+      const wide = big ? 1.55 : 1;
+      this.emblemMeshes = [];
+      for (const sd of [1, -1]) {
+        const mat = new MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, opacity: 0.95, side: DoubleSide });
+        const q = new Mesh(new PlaneGeometry(1.9 * wide, 1.9 * wide), mat);
+        q.rotation.x = -Math.PI / 2;
+        q.rotation.z = sd > 0 ? Math.PI / 2 : -Math.PI / 2;
+        q.position.set(sd * 3.6 * wide, 0.34, 1.1);
+        q.renderOrder = 3;
+        this.mesh.add(q);
+        this.emblemMeshes.push(q);
+      }
     }
     get forward() {
       return FWD.clone().applyQuaternion(this.quat);
@@ -24390,6 +24899,14 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       this.quat.setFromEuler(new Euler(this.pitch, this.yaw, this.roll, "YXZ"));
       const fwd = this.forward;
       this.pos.addScaledVector(fwd, this.speed * dt);
+      {
+        const cfg = this.game.cfg;
+        if (cfg && cfg.windPow) {
+          const k = (1 - clamp3(this.pos.y / 3200, 0, 0.55)) * dt;
+          this.pos.x += cfg.windX * k;
+          this.pos.z += cfg.windZ * k;
+        }
+      }
       this.invuln = Math.max(0, this.invuln - dt);
       this.hitFlash = Math.max(0, this.hitFlash - dt * 2);
       this.gunTimer -= dt;
@@ -24459,6 +24976,10 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     }
     lockOn(enemy) {
       if (!enemy || enemy.dead) return false;
+      if (enemy.pos) {
+        const to = enemy.pos.clone().sub(this.pos);
+        if (to.normalize().dot(this.forward) < 0.05) return false;
+      }
       this.lockTarget = enemy;
       this.manualLock = true;
       this.lockProgress = 1;
@@ -24489,9 +25010,22 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
           aim = fwd.clone().lerp(toG, 0.95).normalize();
         }
       }
-      const dir = aim.add(V((Math.random() - 0.5) * spread, (Math.random() - 0.5) * spread, (Math.random() - 0.5) * spread)).normalize();
-      this.game.spawnBullet(origin, dir, 980, this.stats.gunDamage, "player");
-      this.game.world.effects.glow.add(origin.x, origin.y, origin.z, 2.2, 0.9, 1, 0.85, 0.5);
+      const rounds = this.stats.weapon === "burst" ? 2 : 1;
+      for (let i = 0; i < rounds; i++) {
+        const dir = aim.clone().add(V((Math.random() - 0.5) * spread, (Math.random() - 0.5) * spread, (Math.random() - 0.5) * spread)).normalize();
+        const o = origin.clone().addScaledVector(right, i ? -6.4 : 0);
+        this.game.spawnBullet(o, dir, 980, this.stats.gunDamage, "player");
+        this.game.world.effects.glow.add(o.x, o.y, o.z, 2.2, 0.9, 1, 0.85, 0.5);
+      }
+      this.game.shotsFired = (this.game.shotsFired || 0) + rounds;
+    }
+    // shockwave: everything around him takes it, inbound missiles included
+    fireShock() {
+      if (this.dead || this.shock <= 0) return false;
+      this.shock--;
+      this.shockTimer = SPECIALS.shock.reload;
+      this.game.detonateShock(this.pos.clone());
+      return true;
     }
     nearestAhead(minDot, maxDist) {
       let best = null, bestD = maxDist;
@@ -24524,6 +25058,14 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       }
       if (wpn === "bomb") {
         this.game.spawnMissile(origin.clone().add(V(0, -2, 0)), fwd, null, this.stats.missileDamage * 2.8, "player", { bomb: true });
+        this.game.onHud({ event: "salvo" });
+        return true;
+      }
+      if (wpn === "carpet") {
+        for (let i = -1; i <= 1; i++) {
+          const o = origin.clone().addScaledVector(right, i * 7).add(V(0, -1 - Math.abs(i), 0));
+          this.game.spawnMissile(o, fwd.clone(), null, this.stats.missileDamage * 1.6, "player", { bomb: true });
+        }
         this.game.onHud({ event: "salvo" });
         return true;
       }
@@ -24581,9 +25123,10 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       this.kind = isBoss ? "bomber" : ENEMY_KINDS[kind] ? kind : "jet";
       const K = ENEMY_KINDS[this.kind];
       this.K = K;
-      this.hpMax = isBoss ? cfg.bossHp : Math.round(cfg.enemyHp * K.hpMul);
+      const diff = game2 && game2.diff || { enemyHp: 1, enemyDmg: 1 };
+      this.hpMax = Math.round((isBoss ? cfg.bossHp : Math.round(cfg.enemyHp * K.hpMul)) * (diff.enemyHp || 1));
       this.hp = this.hpMax;
-      this.dmg = cfg.enemyDamage;
+      this.dmg = cfg.enemyDamage * (diff.enemyDmg || 1);
       this.speed = (200 + Math.random() * 40) * cfg.enemySpeed * K.speed;
       this.dead = false;
       this.quat = new Quaternion();
@@ -24675,6 +25218,13 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       const pFwd = p.forward;
       const relDot = -dir.dot(pFwd);
       this.behindT = relDot < 0.7 ? (this.behindT || 0) + dt : 0;
+      this.rearT = relDot < 0 ? (this.rearT || 0) + dt : 0;
+      if (this.rearT > 0.5 && !this.isBoss) {
+        this.rearT = 0;
+        this.behindT = 0;
+        this.respawnAhead();
+        return;
+      }
       if (this.kind === "heli") {
         const radial = this.pos.clone().sub(p.pos);
         const d = Math.max(1, radial.length());
@@ -24777,7 +25327,18 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         const o = this.pos.clone().addScaledVector(this.forward, 6);
         this.game.spawnMissile(o, this.forward.clone(), p, 16 * this.dmg, "enemy", { src: this });
       }
-      if (this.behindT > 1.2 && relDot < 0.25) {
+      if (this.game.base && !this.game.base.dead) {
+        const b = this.game.base;
+        const db = this.pos.distanceTo(b.pos);
+        this.baseFireT = (this.baseFireT || 0) - dt;
+        if (db < 980 && this.baseFireT <= 0) {
+          this.baseFireT = 0.5;
+          const from = this.pos.clone().addScaledVector(this.forward, 8);
+          const to = b.pos.clone().add(V(0, 16, 0));
+          this.game.spawnBullet(from, to.sub(from).normalize(), 700, 3.4 * this.dmg, "base", this);
+        }
+      }
+      if (this.behindT > 0.35 && relDot < 0.25) {
         const station = p.pos.clone().addScaledVector(pFwd, this.isBoss ? 430 : 360).addScaledVector(V(1, 0, 0).applyQuaternion(p.quat), (Math.random() - 0.5) * 120).addScaledVector(UP2, 30 + Math.random() * 40);
         this.pos.copy(station);
         steerTowards(this.quat, p.pos.clone().sub(this.pos).normalize(), Math.PI);
@@ -24786,6 +25347,20 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         this.game.onHud({ event: "rear_fix" });
       }
       this.hitFlash = Math.max(0, this.hitFlash - dt * 3);
+    }
+    // pulled out of the player's six and put back in front, at a sane station
+    respawnAhead() {
+      const p = this.game.player;
+      const fwd = p.forward.clone();
+      const side = V(1, 0, 0).applyQuaternion(p.quat).multiplyScalar((Math.random() - 0.5) * 320);
+      const station = p.pos.clone().addScaledVector(fwd, 340 + Math.random() * 160).add(side).add(V(0, 30 + Math.random() * 50, 0));
+      this.pos.copy(station);
+      steerTowards(this.quat, p.pos.clone().sub(this.pos).normalize(), Math.PI);
+      this.vel = new Vector3();
+      this.rearT = 0;
+      this.behindT = 0;
+      this.gunTimer = Math.min(this.gunTimer, 0.6);
+      this.game.onHud({ event: "rear_fix" });
     }
     damage(amount) {
       if (this.dead) return;
@@ -24811,19 +25386,23 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     }
   };
   var GroundTarget = class {
-    constructor(game2, pos, kind) {
+    constructor(game2, pos, kind, opts = {}) {
       this.game = game2;
       this.kind = kind;
       this.pos = pos.clone();
       this.dead = false;
-      this.hpMax = kind === "ship" ? 170 : 80;
+      this.hpMax = kind === "ship" ? 170 : kind === "convoy" ? 140 : 80;
       this.hp = this.hpMax;
-      this.radius = kind === "ship" ? 34 : 18;
+      this.radius = kind === "ship" ? 52 : kind === "convoy" ? 46 : 26;
       this.fireTimer = 1.2 + Math.random() * 2;
+      this.patrol = pos.clone();
+      this.range = opts.range || (kind === "convoy" ? 380 : 520);
+      const spd = opts.speed != null ? opts.speed : kind === "convoy" ? 21 : kind === "aa" ? 0 : 27;
+      const ang = Math.random() * Math.PI * 2;
+      this.vel = new Vector3(Math.cos(ang), 0, Math.sin(ang)).multiplyScalar(spd);
+      this.heading = Math.atan2(this.vel.x, this.vel.z);
       this.mesh = this.build();
-      this.mesh.scale.setScalar(kind === "ship" ? 2 : 1.5);
-      if (kind === "ship") this.radius = 52;
-      else this.radius = 26;
+      this.mesh.scale.setScalar(kind === "ship" ? 2 : kind === "convoy" ? 1 : 1.5);
       this.mesh.position.copy(this.pos);
       game2.scene.add(this.mesh);
     }
@@ -24843,6 +25422,30 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         add(new CylinderGeometry(1.4, 1.4, 10, 8), matB, 6, 9, 0);
         add(new BoxGeometry(6, 4, 6), matA, 12, 4, 0);
         add(new BoxGeometry(46, 0.6, 6), new MeshBasicMaterial({ color: 10471384, transparent: true, opacity: 0.45 }), -38, -3.2, 0);
+      } else if (this.kind === "convoy") {
+        const pad = new Mesh(new CylinderGeometry(150, 158, 4, 22), new MeshStandardMaterial({ color: 12757111, roughness: 0.95 }));
+        pad.position.set(0, -2, 0);
+        g.add(pad);
+        const road = new Mesh(new BoxGeometry(300, 0.4, 26), new MeshStandardMaterial({ color: 3815992, roughness: 0.9 }));
+        road.position.set(0, 0.4, 0);
+        g.add(road);
+        const truckMat = new MeshStandardMaterial({ color: 7043674, metalness: 0.3, roughness: 0.6, emissive: 1909784 });
+        const cabMat = new MeshStandardMaterial({ color: 9080952, metalness: 0.3, roughness: 0.6, emissive: 2370080 });
+        for (let i = -1; i <= 1; i++) {
+          const t2 = new Group();
+          const bed = new Mesh(new BoxGeometry(22, 9, 11), truckMat);
+          bed.position.set(0, 8, 0);
+          t2.add(bed);
+          const cab = new Mesh(new BoxGeometry(9, 8, 10), cabMat);
+          cab.position.set(13, 7, 0);
+          t2.add(cab);
+          const gun = new Mesh(new CylinderGeometry(0.7, 0.7, 10, 6), matB);
+          gun.position.set(-4, 16, 0);
+          gun.rotation.z = 0.4;
+          t2.add(gun);
+          t2.position.set(i * 52, 0, 0);
+          g.add(t2);
+        }
       } else {
         add(new CylinderGeometry(9, 12, 5, 8), matB, 0, 0, 0);
         add(new CylinderGeometry(5, 6, 5, 8), matA, 0, 5, 0);
@@ -24857,6 +25460,18 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       if (this.dead) return;
       const game2 = this.game, p = game2.player;
       if (!p || p.dead) return;
+      this.pos.addScaledVector(this.vel, dt);
+      const off = this.pos.clone().sub(this.patrol);
+      off.y = 0;
+      if (off.length() > this.range) {
+        this.vel.negate();
+        this.heading = Math.atan2(this.vel.x, this.vel.z);
+        this.pos.copy(this.patrol).addScaledVector(off, 0.92);
+      }
+      if (this.mesh) {
+        this.mesh.position.copy(this.pos);
+        if (this.vel.lengthSq() > 0.01) this.mesh.rotation.y = this.heading - Math.PI / 2;
+      }
       this.fireTimer -= dt;
       const toGun = this.pos.clone().sub(p.pos);
       this.threat = false;
@@ -24883,6 +25498,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       this.game.score += 150 + this.game.level * 15;
       this.game.coinsEarned += 12 + this.game.level * 5;
       this.game.kills++;
+      this.game.xpEarned += 8;
       for (let k = 0; k < 20; k++) {
         const a = Math.random() * 6.283, b = Math.random() * 1.2;
         const d = V(Math.cos(a) * Math.cos(b), Math.sin(b) + 0.4, Math.sin(a) * Math.cos(b));
@@ -24923,6 +25539,14 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       });
       this.gunSide = false;
       this.shake = 0;
+      this.diff = DIFFICULTY[profile2 && profile2.difficulty || "normal"] || DIFFICULTY.normal;
+      this.base = null;
+      this.shockRings = [];
+      this.laserBeam = null;
+      this.shotsFired = 0;
+      this.hitsLanded = 0;
+      this.flightTime = 0;
+      this.xpEarned = 0;
       this.cockpit = new Cockpit();
       this.cockpitMode = false;
       this.scene.add(this.cockpit.group);
@@ -24951,6 +25575,13 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       this.score = 0;
       this.kills = 0;
       this.coinsEarned = 0;
+      this.shotsFired = 0;
+      this.hitsLanded = 0;
+      this.flightTime = 0;
+      this.xpEarned = 0;
+      this.shockRings = [];
+      this.laserBeam = null;
+      this.base = null;
       this.time = 0;
       this.wave = 0;
       this.waveTimer = 1.2;
@@ -24971,6 +25602,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       this.player.mesh.visible = !this.cockpitMode;
       this.spawnWingman();
       if (this.world.setWeather) this.world.setWeather(this.cfg.region === "night" ? "night" : this.cfg.weather);
+      if (this.world.setWind) this.world.setWind(this.cfg.windPow || 0, this.cfg.windAng || 0);
       if (this.world.setRegion) {
         this.world.setRegion(this.cfg.region);
         this.world.updateRegion(this.player.pos);
@@ -24991,6 +25623,11 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       if (this.cfg.mission === "escort") this.spawnEscort();
       if (this.cfg.mission === "defend") this.objMax = this.cfg.missionTime;
       if (this.cfg.mission === "sweep") this.objMax = this.cfg.waves;
+      if (this.cfg.mission === "basedef") {
+        this.spawnBase();
+        this.objMax = this.base.hpMax;
+        this.objNow = this.base.hpMax;
+      }
       this.player.syncMesh(0);
       this.buildRunway();
       this.state = "parked";
@@ -25105,6 +25742,12 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
           p.pos.y = 260;
         }
         if (p.pos.y > 380 || skip && p.pos.y >= 260) {
+          if (this.base && this.cfg.mission === "basedef") {
+            const b = this.base;
+            b.mesh.position.copy(p.pos.clone().addScaledVector(p.forward, 1400));
+            b.mesh.position.y = 0;
+            b.pos.copy(b.mesh.position);
+          }
           this.state = "waves";
           this.takeoffDone = true;
           this.skipTakeoff = false;
@@ -25160,7 +25803,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         const to = e.pos.clone().sub(p.pos);
         const d = to.length();
         if (d > 900) continue;
-        if (to.normalize().dot(p.forward) < 0.2) continue;
+        if (to.normalize().dot(p.forward) < 0.25) continue;
         const score = d * ((e.markT || 0) > this.time - 1.2 ? 0.45 : 1);
         if (score < td) {
           td = score;
@@ -25182,10 +25825,13 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         const isGround = t2.radius !== void 0;
         const aim = t2.pos.clone();
         const standoff = isGround ? 300 : 420;
-        if (dist < standoff) {
+        if (isGround && dist < standoff) {
           const side = V(1, 0, 0).applyQuaternion(p.quat);
           aim.addScaledVector(side, (standoff - dist) * 1.35 * (this.autoSide || 1));
           aim.y += (standoff - dist) * 0.35;
+        } else if (!isGround) {
+          aim.copy(t2.pos).addScaledVector(t2.forward || FWD, (t2.speed || 0) * (dist / 980) * 0.9);
+          if (dist < 260) aim.y += 8;
         }
         const rel = aim.sub(p.pos).applyQuaternion(p.quat.clone().invert());
         const yawErr = Math.atan2(rel.x, -rel.z);
@@ -25276,7 +25922,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       const p = this.player;
       const right = V(1, 0, 0).applyQuaternion(p.quat);
       for (let i = 0; i < n; i++) {
-        const kind = i % 3 === 2 ? "aa" : "ship";
+        const kind = i % 3 === 2 ? "aa" : i % 3 === 1 ? "convoy" : "ship";
         const side = i % 2 === 0 ? 1 : -1;
         const ahead = 900 + Math.floor(i / 2) * 520;
         const pos = p.pos.clone().addScaledVector(p.forward, ahead).addScaledVector(right, side * (180 + i % 3 * 150));
@@ -25285,6 +25931,182 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       }
       this.objMax = n;
       this.objNow = 0;
+    }
+    // a carrier base with towers and AA turrets: the thing the waves come for
+    spawnBase() {
+      if (this.base && this.base.mesh) this.scene.remove(this.base.mesh);
+      const g = new Group();
+      const hull = new Mesh(new BoxGeometry(420, 26, 240), new MeshStandardMaterial({ color: 5068640, metalness: 0.35, roughness: 0.7 }));
+      hull.position.y = 6;
+      g.add(hull);
+      const deck = new Mesh(new BoxGeometry(400, 3, 220), new MeshStandardMaterial({ color: 2830648, roughness: 0.95 }));
+      deck.position.y = 21;
+      g.add(deck);
+      const paint = new MeshStandardMaterial({ color: 14212578, emissive: 3355443 });
+      for (let i = -2; i <= 2; i++) {
+        const d = new Mesh(new BoxGeometry(6, 0.6, 90), paint);
+        d.position.set(i * 34, 23, 0);
+        g.add(d);
+      }
+      const tower = new Mesh(new BoxGeometry(60, 70, 50), new MeshStandardMaterial({ color: 9414324, emissive: 2241084 }));
+      tower.position.set(-120, 56, -40);
+      g.add(tower);
+      const mast = new Mesh(new CylinderGeometry(2, 2, 90, 8), new MeshStandardMaterial({ color: 12108490 }));
+      mast.position.set(-120, 130, -40);
+      g.add(mast);
+      this.baseTurrets = [];
+      for (const [tx, tz] of [[-160, 60], [160, 60], [160, -60], [-160, -60]]) {
+        const t2 = new Mesh(new CylinderGeometry(14, 18, 16, 10), new MeshStandardMaterial({ color: 7305860, metalness: 0.4 }));
+        t2.position.set(tx, 30, tz);
+        g.add(t2);
+        const barrel = new Mesh(new CylinderGeometry(2.4, 2.4, 30, 8), new MeshStandardMaterial({ color: 2830648 }));
+        barrel.position.set(tx, 44, tz);
+        barrel.rotation.x = -0.5;
+        g.add(barrel);
+        this.baseTurrets.push({ mesh: t2, pos: new Vector3(tx, 30, tz), cool: Math.random() * 2 });
+      }
+      const flag = new Mesh(new BoxGeometry(26, 16, 1), new MeshStandardMaterial({ color: 13504806, emissive: 3802888 }));
+      flag.position.set(-120, 178, -40);
+      g.add(flag);
+      const start = this.player ? this.player.pos.clone() : V(0, 200, 0);
+      const fwd = this.player ? this.player.forward.clone() : V(0, 0, -1);
+      g.position.copy(start.clone().addScaledVector(fwd, 1500));
+      g.position.y = 0;
+      this.scene.add(g);
+      this.base = { mesh: g, pos: g.position.clone(), hp: this.cfg.baseHp || 900, hpMax: this.cfg.baseHp || 900, dead: false };
+    }
+    damageBase(amount) {
+      const b = this.base;
+      if (!b || b.dead) return;
+      b.hp -= amount;
+      if (Math.random() < 0.25) this.effects.explosions.spawn(this.time, b.pos.clone().add(V((Math.random() - 0.5) * 300, 26, (Math.random() - 0.5) * 180)), 0.6);
+      if (b.hp <= 0) {
+        b.hp = 0;
+        b.dead = true;
+        this.effects.explosions.spawn(this.time, b.pos.clone().add(V(0, 30, 0)), 2.2);
+        this.shake = 1.6;
+        this.onHud({ event: "base_lost" });
+        setTimeout(() => this.finish(false), 900);
+      }
+    }
+    // the base shoots back at whatever comes for it
+    updateBase(dt) {
+      const b = this.base;
+      if (!b || b.dead || !b.mesh) return;
+      b.mesh.position.y = Math.sin(this.time * 0.6) * 1.2;
+      for (const t2 of this.baseTurrets || []) {
+        t2.cool -= dt;
+        if (t2.cool > 0) continue;
+        let tgt = null, td = 1100;
+        for (const e of this.enemies) {
+          if (e.dead) continue;
+          const d = e.pos.distanceTo(b.pos);
+          if (d < td) {
+            td = d;
+            tgt = e;
+          }
+        }
+        if (!tgt) continue;
+        t2.cool = 0.9 + Math.random() * 0.5;
+        const from = b.pos.clone().add(t2.pos).add(V(0, 14, 0));
+        const dir = tgt.pos.clone().sub(from).normalize();
+        this.spawnBullet(from, dir, 780, 9, "player");
+        this.effects.glow.add(from.x, from.y, from.z, 3.4, 1, 0.9, 0.4, 0.5);
+      }
+    }
+    // shockwave bomb: a ring of blast that hits every aircraft, ship and missile around him
+    detonateShock(center) {
+      const S = SPECIALS.shock;
+      for (const e of this.enemies) {
+        if (e.dead) continue;
+        const d = e.pos.distanceTo(center);
+        if (d <= S.radius) {
+          e.damage(S.damage * (1 - 0.35 * (d / S.radius)));
+          this.hitsLanded++;
+        }
+      }
+      for (const gt of this.ground) {
+        if (gt.dead) continue;
+        if (gt.pos.distanceTo(center) <= S.groundRadius) gt.damage(S.groundDamage);
+      }
+      for (let i = this.missiles.length - 1; i >= 0; i--) {
+        const m = this.missiles[i];
+        if (m.owner === "enemy" && m.pos.distanceTo(center) <= S.radius) {
+          this.effects.explosions.spawn(this.time, m.pos.clone(), 0.7);
+          this.missiles.splice(i, 1);
+        }
+      }
+      this.shockRings.push({ pos: center.clone(), t: 0, dur: 0.9 });
+      this.shake = Math.max(this.shake, 1.5);
+      this.onHud({ event: "shock" });
+    }
+    // rapid laser cannon: a beam on whatever is straight ahead, with a heat limit
+    updateLaser(dt, input2) {
+      const p = this.player;
+      if (!p || p.dead) {
+        this.laserBeam = null;
+        return;
+      }
+      const S = SPECIALS.laser;
+      const want = !!(input2 && input2.laser);
+      if (want && !p.overheated) {
+        p.laserHeat += S.heatPerSec * dt;
+        if (p.laserHeat >= 1) {
+          p.laserHeat = 1;
+          p.overheated = true;
+          this.onHud({ event: "laser_hot" });
+        }
+      } else {
+        p.laserHeat = Math.max(0, p.laserHeat - S.coolPerSec * dt);
+        if (p.overheated && p.laserHeat <= S.restartAt) p.overheated = false;
+      }
+      p.laserOn = want && !p.overheated;
+      if (!p.laserOn) {
+        this.laserBeam = null;
+        return;
+      }
+      const fwd = p.forward;
+      let best = null, bd = S.maxDist;
+      for (const e of this.enemies) {
+        if (e.dead) continue;
+        const to2 = e.pos.clone().sub(p.pos);
+        const d = to2.length();
+        if (d > bd) continue;
+        if (to2.normalize().dot(fwd) < S.minDot) continue;
+        best = e;
+        bd = d;
+      }
+      let gBest = null, gd = S.maxDist;
+      if (!best) {
+        for (const gt of this.ground) {
+          if (gt.dead) continue;
+          const to2 = gt.pos.clone().sub(p.pos);
+          const d = to2.length();
+          if (d > gd) continue;
+          if (to2.normalize().dot(fwd) < 0.86) continue;
+          gBest = gt;
+          gd = d;
+        }
+      }
+      const tgt = best || gBest;
+      const from = p.pos.clone().addScaledVector(fwd, 8);
+      const to = tgt ? tgt.pos.clone() : p.pos.clone().addScaledVector(fwd, S.maxDist);
+      this.laserBeam = { from, to, t: this.time };
+      if (tgt) {
+        if (best) {
+          best.damage(S.dps * dt);
+          this.hitsLanded++;
+        } else {
+          gBest.damage(S.groundDps * dt);
+          this.hitsLanded++;
+        }
+        this.effects.glow.add(to.x, to.y, to.z, 5, 0.55, 1, 1, 0.4);
+      }
+      this.laserSoundT = (this.laserSoundT || 0) - dt;
+      if (this.laserSoundT <= 0) {
+        this.laserSoundT = 0.14;
+        this.onHud({ event: "laser_fire" });
+      }
     }
     spawnEscort() {
       const p = this.player;
@@ -25358,7 +26180,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       this.wave++;
       const cfg = this.cfg;
       const totalWaves = cfg.boss ? cfg.waves : cfg.waves;
-      if (this.cfg.mission !== "sweep" && this.wave > totalWaves) this.wave = 1;
+      if (this.cfg.mission !== "sweep" && this.cfg.mission !== "basedef" && this.wave > totalWaves) this.wave = 1;
       if (this.wave > totalWaves) {
         if (cfg.boss && !this.bossSpawned) {
           this.bossSpawned = true;
@@ -25467,6 +26289,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       this.kills++;
       const base = crashed ? 0 : e.isBoss ? 1e3 : 100 + this.level * 12;
       this.score += base;
+      this.xpEarned += crashed ? 4 : e.isBoss ? 150 : 14;
       this.coinsEarned += crashed ? 0 : e.isBoss ? this.cfg.bossReward : 10 + this.level * 4;
       this.effects.explosions.spawn(this.time, e.pos, e.isBoss ? 1.9 : 1);
       this.shake = Math.max(this.shake, e.isBoss ? 1.4 : 0.8);
@@ -25491,8 +26314,24 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     finish(won) {
       if (this.state === "done") return;
       this.state = "done";
-      const reward = won ? Math.round(this.cfg.reward * (this.daily ? 2 : 1)) : 0;
-      this.onEnd({ won, level: this.level, score: this.score, kills: this.kills, coins: this.coinsEarned + reward, reward, daily: !!this.daily, endless: !!this.endless, wave: this.wave });
+      const diffMul = this.diff && this.diff.reward || 1;
+      const reward = won ? Math.round(this.cfg.reward * (this.daily ? 2 : 1) * diffMul) : 0;
+      this.onEnd({
+        won,
+        level: this.level,
+        score: this.score,
+        kills: this.kills,
+        coins: this.coinsEarned + reward,
+        reward,
+        daily: !!this.daily,
+        endless: !!this.endless,
+        wave: this.wave,
+        xp: this.xpEarned + (won ? 60 : 0),
+        shots: this.shotsFired,
+        hits: this.hitsLanded,
+        flight: this.flightTime,
+        baseHp: this.base ? this.base.hp : null
+      });
     }
     update(dt, input2) {
       this.lastInput = input2;
@@ -25511,8 +26350,16 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         return;
       }
       this.time += dt;
+      this.flightTime += dt;
       const p = this.player;
       this.bombTimer = Math.max(0, this.bombTimer - dt);
+      p.shockTimer = Math.max(0, p.shockTimer - dt);
+      if (p.shock < SPECIALS.shock.charges && p.shockTimer <= 0) {
+        p.shock++;
+        p.shockTimer = SPECIALS.shock.reload;
+        this.onHud({ event: "shock_ready", shock: p.shock });
+      }
+      this.updateLaser(dt, input2);
       if (Math.abs(input2.stickX) + Math.abs(input2.stickY) > 0.12) this.autoPause = 2;
       this.autoPause = Math.max(0, this.autoPause - dt);
       const autoOn = this.auto && this.autoPause <= 0;
@@ -25560,8 +26407,15 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
           this.world.updateSpeedLines(dt, pl.forward, right, up, pl.speed, input2.boost ? 1 : 0);
         }
       }
+      for (const gt of this.ground) gt.update(dt, this.time);
+      if (this.cfg.mission === "basedef") {
+        this.updateBase(dt);
+        if (this.base) {
+          this.objNow = this.base.hp;
+          this.objMax = this.base.hpMax;
+        }
+      }
       if (this.cfg.mission === "strike") {
-        for (const gt of this.ground) gt.update(dt, this.time);
         this.objNow = this.ground.filter((gt) => gt.dead).length;
         if (this.objMax && this.objNow >= this.objMax) this.finish(true);
       } else if (this.cfg.mission === "escort") {
@@ -25689,6 +26543,11 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
               break;
             }
           }
+        } else if (b.owner === "base") {
+          if (this.base && !this.base.dead && sweep(this.base.pos.clone().add(V(0, 30, 0)), 150)) {
+            this.damageBase(b.damage);
+            hit = true;
+          }
         } else if (!p.dead) {
           if (sweep(p.pos, 11)) {
             const toSrc = b.pos.clone().sub(p.pos).normalize().dot(p.forward);
@@ -25698,6 +26557,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
             }
           }
         }
+        if (hit && b.owner === "player") this.hitsLanded++;
         if (hit || b.life <= 0) this.bullets.splice(i, 1);
       }
     }
@@ -25972,6 +26832,22 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         score: this.score,
         kills: this.kills,
         boost: p.speed > 330 * p.stats.speedMul,
+        shock: p.shock,
+        shockMax: SPECIALS.shock.charges,
+        laserHeat: p.laserHeat,
+        laserOn: !!p.laserOn,
+        overheated: !!p.overheated,
+        windPow: this.cfg.windPow || 0,
+        windAng: this.cfg.windAng || 0,
+        weather: this.cfg.weather,
+        baseHp: this.base ? this.base.hp : 0,
+        baseHpMax: this.base ? this.base.hpMax : 0,
+        baseMark: (() => {
+          if (!this.base || this.base.dead) return null;
+          const pr = this.projectToScreen(this.base.pos.clone().add(V(0, 40, 0)));
+          if (!pr) return null;
+          return { x: Math.max(0.05, Math.min(0.95, pr.x)), y: Math.max(0.07, Math.min(0.93, pr.y)), d: Math.round(this.base.pos.distanceTo(p.pos)) };
+        })(),
         bossHp: (this.enemies.find((e) => e.isBoss && !e.dead) || {}).hp || 0,
         bossHpMax: this.cfg.bossHp,
         heading: p.yaw,
@@ -26046,13 +26922,37 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
           if (Math.random() < 0.35) fx.glow.add(tail.x + (Math.random() - 0.5) * 6, tail.y + 2, tail.z, 1.6, 0.8, 1, 0.8, 0.6);
         }
       }
-      if (this.cfg && this.cfg.weather === "storm") {
+      for (let i = this.shockRings.length - 1; i >= 0; i--) {
+        const r = this.shockRings[i];
+        r.t += dt;
+        const k = Math.min(1, r.t / r.dur);
+        const rad = 60 + k * SPECIALS.shock.radius;
+        for (let j = 0; j < 44; j++) {
+          const a = j / 44 * Math.PI * 2 + k * 0.7;
+          const y = Math.sin(k * Math.PI) * 46;
+          fx.glow.add(r.pos.x + Math.cos(a) * rad, r.pos.y + y, r.pos.z + Math.sin(a) * rad, 9 * (1 - k) + 3, 0.55, 1, 1, 0.5);
+        }
+        if (k >= 1) this.shockRings.splice(i, 1);
+      }
+      if (this.laserBeam && this.time - this.laserBeam.t < 0.1) {
+        const b = this.laserBeam;
+        const steps = 16;
+        for (let i = 0; i <= steps; i++) {
+          const q = b.from.clone().lerp(b.to, i / steps);
+          fx.glow.add(q.x, q.y, q.z, 3, 0.5, 1, 1, 0.45);
+        }
+        fx.glow.add(b.to.x, b.to.y, b.to.z, 7, 0.7, 1, 1, 0.5);
+      }
+      if (this.cfg && (this.cfg.weather === "storm" || this.cfg.weather === "rain")) {
         const cam = this.camera.position;
-        for (let i = 0; i < 6; i++) {
-          const rx = cam.x + (Math.random() - 0.5) * 220;
-          const ry = cam.y + (Math.random() - 0.2) * 120;
-          const rz = cam.z + (Math.random() - 0.5) * 220;
-          fx.smoke.add(rx, ry, rz, 2.6, 0.1, 0.72, 0.82, 0.95);
+        const heavy = this.cfg.weather === "storm";
+        const wx = (this.cfg.windX || 0) * 0.6, wz = (this.cfg.windZ || 0) * 0.6;
+        for (let i = 0; i < (heavy ? 14 : 10); i++) {
+          const rx = cam.x + (Math.random() - 0.5) * 260;
+          const ry = cam.y + (Math.random() - 0.15) * 160;
+          const rz = cam.z + (Math.random() - 0.5) * 260;
+          fx.smoke.add(rx, ry, rz, 3.4, 0.16, 0.82, 0.92, 1);
+          if (wx || wz) fx.smoke.add(rx + wx * 0.5, ry - 8, rz + wz * 0.5, 2.8, 0.14, 0.8, 0.9, 0.95);
         }
       }
       const p = this.player;
@@ -26099,6 +26999,16 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     }
   }
   var profile = loadProfile();
+  (function normalise() {
+    if (typeof profile.xp !== "number") profile.xp = 0;
+    if (!profile.stats || typeof profile.stats !== "object") profile.stats = { kills: 0, shots: 0, hits: 0, flight: 0, missions: 0, bestScore: 0, bestLevel: 0 };
+    const st = profile.stats;
+    for (const k of ["kills", "shots", "hits", "flight", "missions", "bestScore", "bestLevel"]) if (typeof st[k] !== "number") st[k] = 0;
+    if (!profile.emblem) profile.emblem = "none";
+    if (!DIFFICULTY[profile.difficulty]) profile.difficulty = "normal";
+    if (!["low", "mid", "high"].includes(profile.sens)) profile.sens = "mid";
+    if (typeof profile.vibrate !== "boolean") profile.vibrate = true;
+  })();
   function save() {
     try {
       localStorage.setItem(KEY, JSON.stringify(profile));
@@ -26147,14 +27057,97 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     $("btnBoost").textContent = ar ? "\u062F\u0641\u0639" : "BOOST";
     if ($("btnAuto")) $("btnAuto").textContent = ar ? "\u0622\u0644\u064A" : "AUTO";
     if ($("btnBomb")) $("btnBomb").textContent = ar ? "\u0642\u0646\u0627\u0628\u0644" : "BOMBS";
+    if ($("btnStats")) $("btnStats").textContent = t("stats_btn");
+    if ($("btnShock")) $("btnShock").innerHTML = t("shock") + ' <b id="shockN">' + (game && game.player ? game.player.shock : SPECIALS.shock.charges) + "</b>";
+    if ($("btnLaser")) $("btnLaser").textContent = t("laser");
+    if ($("baselbl")) $("baselbl").textContent = t("base");
+    if ($("briefTitle")) $("briefTitle").textContent = t("brief");
+    if ($("briefGo")) $("briefGo").textContent = t("brief_go");
+    if ($("briefBack")) $("briefBack").textContent = t("brief_back");
+    if ($("statsTitle")) $("statsTitle").textContent = t("stats_title");
+    if ($("statsBack")) $("statsBack").textContent = t("brief_back");
+    if ($("embTitle")) $("embTitle").textContent = t("emblem");
     document.title = GAME_NAME;
     refreshCoins();
+    renderRankLine();
   }
   function refreshCoins() {
     const c = profile.coins.toLocaleString("en-US");
     ["menuCoins", "hangarCoins", "levelsCoins"].forEach((id) => {
       if ($(id)) $(id).textContent = c;
     });
+  }
+  function renderRankLine() {
+    const el = $("rankline");
+    if (!el) return;
+    const xp = profile.xp || 0;
+    const i = rankIndex(xp);
+    const r = RANKS[i];
+    const nx = rankNext(xp);
+    const ar = profile.lang === "ar";
+    if ($("rankBadge")) $("rankBadge").textContent = String(i + 1);
+    if ($("rankName")) $("rankName").textContent = ar ? r.ar : r.en;
+    if ($("rankXp")) {
+      const txt = nx ? `${xp} / ${nx.xp}` : `${xp} ${t("xp")}`;
+      $("rankXp").textContent = txt;
+      $("rankXp").style.direction = "ltr";
+    }
+    if ($("rankFill")) {
+      const pct = nx ? Math.max(0, Math.min(100, (xp - r.xp) / Math.max(1, nx.xp - r.xp) * 100)) : 100;
+      $("rankFill").style.width = pct.toFixed(0) + "%";
+    }
+  }
+  function fmtHours(sec) {
+    const h = (sec || 0) / 3600;
+    if (h < 1) return `${Math.round((sec || 0) / 60)} ${profile.lang === "ar" ? "\u062F\u0642\u064A\u0642\u0629" : "min"}`;
+    return h.toFixed(1) + (profile.lang === "ar" ? " \u0633\u0627\u0639\u0629" : " h");
+  }
+  function renderStats() {
+    const host = $("statsBody");
+    if (!host) return;
+    const ar = profile.lang === "ar";
+    const st = profile.stats || {};
+    const acc = st.shots ? Math.round(st.hits / st.shots * 100) : 0;
+    const i = rankIndex(profile.xp || 0);
+    const r = RANKS[i];
+    const nx = rankNext(profile.xp || 0);
+    host.innerHTML = "";
+    const card = document.createElement("div");
+    card.className = "briefcard";
+    card.innerHTML = `<div class="bh">${ar ? r.ar : r.en}</div><div class="bs">${t("rank")} ${i + 1}/${RANKS.length} \xB7 ${profile.xp || 0} ${t("xp")}` + (nx ? ` \xB7 ${nx.xp - (profile.xp || 0)} ${t("rank_next")}` : "") + `</div><div class="bar"><i style="width:${nx ? Math.min(100, (profile.xp - r.xp) / Math.max(1, nx.xp - r.xp) * 100).toFixed(0) : 100}%"></i></div>`;
+    host.appendChild(card);
+    const grid = document.createElement("div");
+    grid.className = "statgrid";
+    grid.style.marginTop = "12px";
+    const cell = (val, label) => `<div class="statbox"><b>${val}</b><span>${label}</span></div>`;
+    grid.innerHTML = cell(String(st.kills || 0), t("st_kills")) + cell(acc + "%", t("st_accuracy")) + cell(fmtHours(st.flight), t("st_hours")) + cell(String(st.missions || 0), t("st_missions")) + cell(String(st.shots || 0), t("st_shots")) + cell(String(st.hits || 0), t("st_hits")) + cell(st.bestScore ? `${st.bestScore}` : "\u2014", `${t("st_best")}${st.bestLevel ? " \xB7 " + t("level") + " " + st.bestLevel : ""}`);
+    host.appendChild(grid);
+    if (profile.coins != null && $("statsCoins")) $("statsCoins").textContent = profile.coins.toLocaleString("en-US");
+  }
+  var briefState = null;
+  function expectedEnemies(n) {
+    const ar = profile.lang === "ar";
+    const out = [];
+    out.push(ar ? "\u0645\u0642\u0627\u062A\u0644\u0629" : "Jets");
+    if (n >= 2) out.push(ar ? "\u062D\u0631\u0628\u064A\u0629" : "Warbirds");
+    if (n >= 4) out.push(ar ? "\u0645\u0631\u0648\u062D\u064A\u0629" : "Helicopters");
+    if (n >= 7) out.push(ar ? "\u0642\u0627\u0630\u0641\u0629" : "Bombers");
+    return out;
+  }
+  function showBrief(level, daily, endless) {
+    const cfg = levelConfig(level);
+    const ar = profile.lang === "ar";
+    const objKey = { sweep: "obj_sweep", strike: "obj_strike", escort: "obj_escort", defend: "obj_defend", basedef: "obj_basedef" }[cfg.mission] || "obj_sweep";
+    const missionKey = cfg.mission === "basedef" ? "m_basedef" : "m_" + cfg.mission;
+    const threat = cfg.enemyHp > 300 ? "threat_high" : cfg.enemyHp > 140 ? "threat_mid" : "threat_low";
+    const weather = cfg.weather || "clear";
+    briefState = { level, daily: !!daily, endless: !!endless };
+    const host = $("briefBody");
+    if (!host) return;
+    const row = (k, v, gold) => `<div class="brow"><span>${k}</span><b class="${gold ? "gold" : ""}">${v}</b></div>`;
+    host.innerHTML = `<div class="bh">${daily ? t("daily") : endless ? t("endless") : `${t("level")} ${level}`} \xB7 ${t(missionKey)}</div><div class="bs">${t("brief")} \xB7 ${ar ? cfg.region && t("region_" + cfg.region) : cfg.region || ""}</div>` + row(t("brief_obj"), t(objKey)) + row(t("brief_enemy"), expectedEnemies(level).join(" \xB7 ") + ` \u2014 ${t(threat)}`) + row(t("brief_weather"), `${t("weather_" + weather)} \xB7 ${t("wind")} ${Math.round(cfg.windPow || 0)}`) + row(t("difficulty"), (DIFFICULTY[profile.difficulty] || DIFFICULTY.normal)[ar ? "ar" : "en"]) + row(t("brief_reward"), (daily ? cfg.reward * 2 : cfg.reward) + " " + t("coins"), true);
+    if ($("briefCoins")) $("briefCoins").textContent = profile.coins.toLocaleString("en-US");
+    show("scrBrief");
   }
   function show(id) {
     document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("on", s.id === id));
@@ -26525,14 +27518,12 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     }
     return out;
   }
-  var input = { stickX: 0, stickY: 0, fire: false, missile: false, flare: false, boost: false };
+  var input = { stickX: 0, stickY: 0, fire: false, missile: false, flare: false, boost: false, laser: false };
   function startGame(level, daily, endless) {
     currentLevel = level;
     AudioFX.unlock();
     AudioFX.playMusic("battle");
     AudioFX.startAmbience();
-    hideAll();
-    $("hud").classList.add("on");
     if (!game) {
       game = new Game(renderer, canvas2, profile, {
         onHud,
@@ -26547,6 +27538,13 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     game.endless = !!endless;
     game.realistic = !!profile.realistic;
     game.startLevel(level, st);
+    try {
+      if (game.renderer && game.scene) game.renderer.compile(game.scene, game.camera);
+      game.draw(1 / 60);
+    } catch (e) {
+    }
+    hideAll();
+    $("hud").classList.add("on");
     {
       const gEl = $("grade");
       if (gEl) {
@@ -26791,14 +27789,23 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     AudioFX.play("click", 0.5);
   }
   function buzz(ms) {
+    if (profile.vibrate === false) return;
     try {
       if (navigator.vibrate) navigator.vibrate(ms);
     } catch (e) {
     }
   }
+  var SENS = { low: 0.72, mid: 1, high: 1.3 };
+  function sensMul() {
+    return SENS[profile.sens] || 1;
+  }
   function onHud(s) {
     window.__lastHud = s;
-    if (s.marks) renderMarks(s.marks.concat((s.ground || []).map((g, gi) => ({ x: g.x, y: g.y, d: g.d, kind: "ground", lock: !!g.lock, hit: !!g.hit, idx: 1e3 + gi }))));
+    if (s.marks) {
+      const extra = (s.ground || []).map((g, gi) => ({ x: g.x, y: g.y, d: g.d, kind: "ground", lock: !!g.lock, hit: !!g.hit, idx: 1e3 + gi }));
+      if (s.baseMark) extra.push({ x: s.baseMark.x, y: s.baseMark.y, d: s.baseMark.d, kind: "base" });
+      renderMarks(s.marks.concat(extra));
+    }
     {
       const hd = $("hitarrow");
       if (hd) {
@@ -26898,6 +27905,31 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       AudioFX.play("click", 0.8);
       return;
     }
+    if (s.event === "shock") {
+      showToast(t("shock_go"), 1300);
+      AudioFX.play("boom", 1);
+      buzz([30, 40, 60]);
+      flashVig(0.7);
+      return;
+    }
+    if (s.event === "shock_ready") {
+      showToast(t("shock"), 900);
+      return;
+    }
+    if (s.event === "laser_hot") {
+      showToast(t("laser_hot"), 1500);
+      AudioFX.play("warn", 0.6);
+      return;
+    }
+    if (s.event === "laser_fire") {
+      AudioFX.play("gun", 0.18);
+      return;
+    }
+    if (s.event === "base_lost") {
+      showToast(t("base_lost"), 2200);
+      AudioFX.play("boom", 1);
+      return;
+    }
     if (s.event === "takeoff_done") {
       AudioFX.play("click", 0.7);
       return;
@@ -26945,6 +27977,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         if (s.mission === "strike") txt = `${t("obj_strike")} ${s.objNow}/${s.objMax}`;
         else if (s.mission === "escort") txt = `${t("obj_escort")} ${Math.round(s.objNow / Math.max(1, s.objMax) * 100)}%`;
         else if (s.mission === "defend") txt = `${t("obj_defend")} ${Math.max(0, Math.ceil(s.objMax - s.objNow))} ${t("sec")}`;
+        else if (s.mission === "basedef") txt = `${t("obj_basedef")} \xB7 ${Math.max(0, Math.round(s.baseHp / Math.max(1, s.baseHpMax) * 100))}%`;
         else txt = `${t("m_sweep")} \xB7 ${s.objNow}/${s.objMax}`;
         objEl.textContent = txt;
       }
@@ -26955,13 +27988,48 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       if (tb) tb.classList.toggle("on", s.phase === "parked");
     }
     {
+      const sb = $("btnShock");
+      if (sb) {
+        sb.classList.toggle("cool", !s.shock);
+        const n = $("shockN");
+        if (n && s.shock != null) n.textContent = String(s.shock);
+      }
+      const lb = $("btnLaser");
+      if (lb) {
+        lb.classList.toggle("act", !!s.laserOn);
+        lb.classList.toggle("cool", !!s.overheated);
+      }
+      const lf = $("laserfill");
+      if (lf) lf.style.width = Math.round(Math.max(0, Math.min(1, s.laserHeat || 0)) * 100) + "%";
+      const wi = $("windind");
+      if (wi) {
+        const pow = s.windPow || 0;
+        wi.style.opacity = pow > 0 ? "0.85" : "0";
+        const arrow = $("windarrow");
+        const wv = $("windval");
+        if (arrow) {
+          const rel = Math.atan2(s.windAng == null ? 0 : Math.sin(s.windAng), Math.cos(s.windAng || 0)) - (s.heading || 0);
+          arrow.style.transform = `rotate(${(rel * 180 / Math.PI).toFixed(0)}deg)`;
+        }
+        if (wv) wv.textContent = Math.round(pow);
+      }
+      const bb2 = $("basebar");
+      if (bb2) {
+        const on = (s.baseHpMax || 0) > 0;
+        bb2.classList.toggle("on", on);
+        if (on) {
+          const pct = Math.max(0, s.baseHp / s.baseHpMax);
+          if ($("basefill")) $("basefill").style.width = (pct * 100).toFixed(1) + "%";
+          bb2.classList.toggle("low", pct < 0.4);
+        }
+      }
       const ab = $("btnAuto");
       if (ab) ab.classList.toggle("on", !!s.auto);
-      const bb2 = $("btnBomb");
-      if (bb2) {
+      const bb3 = $("btnBomb");
+      if (bb3) {
         const n = $("bombN");
         if (n) n.textContent = String(s.bombs == null ? 0 : s.bombs);
-        bb2.classList.toggle("cool", !s.bombs);
+        bb3.classList.toggle("cool", !s.bombs);
       }
     }
     {
@@ -27048,6 +28116,24 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     running = false;
     $("hud").classList.remove("on");
     profile.coins += res.coins;
+    {
+      const st = profile.stats || (profile.stats = { kills: 0, shots: 0, hits: 0, flight: 0, missions: 0, bestScore: 0, bestLevel: 0 });
+      st.kills += res.kills || 0;
+      st.shots += res.shots || 0;
+      st.hits += res.hits || 0;
+      st.flight += res.flight || 0;
+      if (res.won) st.missions = (st.missions || 0) + 1;
+      if ((res.score || 0) > (st.bestScore || 0)) {
+        st.bestScore = res.score || 0;
+        st.bestLevel = res.level || 0;
+      }
+      const before = rankIndex(profile.xp || 0);
+      profile.xp = (profile.xp || 0) + (res.xp || 0);
+      const after = rankIndex(profile.xp);
+      window.__rankUp = after > before ? { from: before, to: after } : null;
+      if (after > before) setTimeout(() => showToast(`${t("rank_up")} ${profile.lang === "ar" ? RANKS[after].ar : RANKS[after].en}`, 2400), 900);
+      renderRankLine();
+    }
     if (res.endless) {
       profile.endlessBest = Math.max(profile.endlessBest || 0, res.score);
       profile.endlessWave = Math.max(profile.endlessWave || 0, res.wave || 0);
@@ -27127,8 +28213,9 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     const k = len > max ? max / len : 1;
     const kx = dx * k, ky = dy * k;
     knobEl.style.transform = `translate(${kx}px,${ky}px)`;
-    input.stickX = Math.max(-1, Math.min(1, kx / max));
-    input.stickY = Math.max(-1, Math.min(1, -ky / max));
+    const sm = sensMul();
+    input.stickX = Math.max(-1, Math.min(1, kx / max * sm));
+    input.stickY = Math.max(-1, Math.min(1, -ky / max * sm));
   }
   hud.addEventListener("pointerdown", (e) => {
     if (window.__game && window.__game.state === "parked") return;
@@ -27193,6 +28280,30 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     refreshDecoy();
   });
   bindHold("btnBoost", "boost");
+  bindHold("btnLaser", "laser", () => {
+    AudioFX.play("click", 0.4);
+  });
+  if ($("btnShock")) {
+    const sb = $("btnShock");
+    let lastShock = 0;
+    const go = (e) => {
+      const now = Date.now();
+      if (now - lastShock < 350) return;
+      lastShock = now;
+      if (e) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+      if (!game || !game.player) return;
+      if (game.player.shock <= 0) {
+        showToast(t("shock_empty"));
+        return;
+      }
+      if (game.player.fireShock()) AudioFX.play("boom", 0.9);
+    };
+    sb.addEventListener("touchstart", go, { passive: false });
+    sb.addEventListener("click", go);
+  }
   if ($("btnAuto")) $("btnAuto").onclick = () => {
     if (!game) return;
     game.auto = !game.auto;
@@ -27241,8 +28352,11 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     if (keys.Space) input.fire = true;
     if (keys.KeyF) input.missile = true;
     if (keys.KeyE) input.flare = true;
+    if (keys.KeyR) input.laser = true;
+    if (keys.KeyQ) input.shockKey = true;
   }
   window.addEventListener("keyup", (e) => {
+    if (e.code === "KeyR") input.laser = false;
     if (e.code === "Space") input.fire = false;
     if (e.code === "ShiftLeft") input.boost = false;
   });
@@ -27262,6 +28376,27 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     const el = $("verline");
     if (!el) return;
     el.textContent = (profile.lang === "ar" ? "\u0627\u0644\u0625\u0635\u062F\u0627\u0631 " : "Version ") + APP_VERSION;
+  }
+  function renderEmblems() {
+    const wrap = $("emblems");
+    if (!wrap) return;
+    const ar = profile.lang === "ar";
+    wrap.innerHTML = "";
+    for (const e of EMBLEMS) {
+      const d = document.createElement("div");
+      d.className = "emb" + ((profile.emblem || "none") === e.id ? " sel" : "");
+      d.title = ar ? e.ar : e.en;
+      const url = emblemDataURL(e.id);
+      d.innerHTML = url ? `<img src="${url}" alt="${ar ? e.ar : e.en}">` : `<span style="font-size:10px;opacity:.7">${ar ? e.ar : e.en}</span>`;
+      d.onclick = () => {
+        profile.emblem = e.id;
+        save();
+        renderEmblems();
+        AudioFX.click();
+        if (game && game.player && game.player.attachEmblem) game.player.attachEmblem(e.id);
+      };
+      wrap.appendChild(d);
+    }
   }
   function renderPerks() {
     const host = $("perkPanel");
@@ -27299,6 +28434,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
   function renderHangar() {
     renderEnemyStrip();
     renderPerks();
+    renderEmblems();
     const wrap = $("jetCards");
     wrap.innerHTML = "";
     const selJet = JETS.find((j) => j.id === profile.jet) || JETS[0];
@@ -27320,7 +28456,13 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       <div class="row"></div>`;
       const row = card.querySelector(".row");
       const b = document.createElement("div");
-      if (!owned) {
+      const needRank = j.rank ? rankIndex(profile.xp || 0) < j.rank : false;
+      if (!owned && needRank) {
+        const rr2 = RANKS[j.rank];
+        b.className = "btn ghost";
+        b.textContent = `${t("rank_locked")} ${j.rank + 1} \xB7 ${profile.lang === "ar" ? rr2.ar : rr2.en}`;
+        b.setAttribute("disabled", "1");
+      } else if (!owned) {
         b.className = "btn primary";
         b.textContent = `${t("buy")} \xB7 ${j.price.toLocaleString()}`;
         b.onclick = () => {
@@ -27418,7 +28560,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
         const locked = i > profile.unlocked;
         n.className = "node" + (locked ? " locked" : i < profile.unlocked ? " done" : " cur");
         n.textContent = String(i);
-        if (!locked) n.onclick = () => startGame(i);
+        if (!locked) n.onclick = () => showBrief(i, false, false);
         camp.appendChild(n);
       }
       grid.appendChild(camp);
@@ -27427,7 +28569,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       const eEl = document.createElement("div");
       eEl.className = "lvl endless";
       eEl.innerHTML = `<div class="n">\u221E</div><div class="t">${t("endless")}</div>` + (profile.endlessBest ? `<div class="best">${profile.endlessBest}</div>` : "");
-      eEl.onclick = () => startGame(12, false, true);
+      eEl.onclick = () => showBrief(12, false, true);
       grid.appendChild(eEl);
     }
     {
@@ -27435,7 +28577,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       const dEl = document.createElement("div");
       dEl.className = "lvl daily" + (di.done ? " done" : "");
       dEl.innerHTML = `<div class="n">\u2605</div><div class="t">${t("daily")}</div>` + (di.best ? `<div class="best">${di.best}</div>` : "");
-      dEl.onclick = () => startGame(di.level, true);
+      dEl.onclick = () => showBrief(di.level, true, false);
       grid.appendChild(dEl);
     }
     for (let i = 1; i <= LEVEL_COUNT; i++) {
@@ -27444,7 +28586,7 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       const el = document.createElement("div");
       el.className = "lvl" + (locked ? " locked" : "") + (cfg.boss ? " boss" : "");
       el.innerHTML = `<div class="n">${i}</div><div class="t">${cfg.boss ? t("boss") : t("level")}</div>` + (profile.best[i] ? `<div class="best">${profile.best[i]}</div>` : "");
-      if (!locked) el.onclick = () => startGame(i);
+      if (!locked) el.onclick = () => showBrief(i, false, false);
       grid.appendChild(el);
     }
   }
@@ -27478,6 +28620,51 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
       }));
       w.appendChild(segBtn(t("on"), !!profile.realistic, () => {
         profile.realistic = true;
+        save();
+        renderSettings();
+      }));
+      return w;
+    })()));
+    body.appendChild(row(t("difficulty"), (() => {
+      const w = document.createElement("div");
+      w.style.display = "flex";
+      w.style.gap = "6px";
+      ["easy", "normal", "hard"].forEach((d) => {
+        const label = DIFFICULTY[d][profile.lang === "ar" ? "ar" : "en"];
+        w.appendChild(segBtn(label, profile.difficulty === d, () => {
+          profile.difficulty = d;
+          save();
+          renderSettings();
+          if (game) game.diff = DIFFICULTY[d];
+        }));
+      });
+      return w;
+    })()));
+    body.appendChild(row(t("sensitivity"), (() => {
+      const w = document.createElement("div");
+      w.style.display = "flex";
+      w.style.gap = "6px";
+      [["low", t("sens_low")], ["mid", t("sens_mid")], ["high", t("sens_high")]].forEach(([k, label]) => {
+        w.appendChild(segBtn(label, profile.sens === k, () => {
+          profile.sens = k;
+          save();
+          renderSettings();
+        }));
+      });
+      return w;
+    })()));
+    body.appendChild(row(t("vibration"), (() => {
+      const w = document.createElement("div");
+      w.style.display = "flex";
+      w.style.gap = "6px";
+      w.appendChild(segBtn(t("on"), profile.vibrate !== false, () => {
+        profile.vibrate = true;
+        save();
+        renderSettings();
+        buzz(20);
+      }));
+      w.appendChild(segBtn(t("off"), profile.vibrate === false, () => {
+        profile.vibrate = false;
         save();
         renderSettings();
       }));
@@ -27559,10 +28746,26 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
     const about = document.createElement("div");
     about.className = "sub";
     about.style.marginTop = "18px";
-    about.textContent = `${GAME_NAME} \xB7 v1.0 \xB7 ${profile.lang === "ar" ? "\u0645\u0646 \u062A\u0637\u0648\u064A\u0631 \u0633\u064A\u0641 \u062D\u0627\u0632\u0645" : "by Seif Hazem"}`;
+    about.textContent = `${GAME_NAME} \xB7 v${APP_VERSION} \xB7 ${profile.lang === "ar" ? "\u0645\u0646 \u062A\u0637\u0648\u064A\u0631 \u0633\u064A\u0641 \u062D\u0627\u0632\u0645" : "by Seif Hazem"}`;
     body.appendChild(about);
   }
-  $("btnPlay").onclick = () => startGame(Math.min(profile.unlocked, LEVEL_COUNT));
+  $("btnPlay").onclick = () => showBrief(Math.min(profile.unlocked, LEVEL_COUNT), false, false);
+  $("briefGo").onclick = () => {
+    const b = briefState || { level: Math.min(profile.unlocked, LEVEL_COUNT), daily: false, endless: false };
+    startGame(b.level, b.daily, b.endless);
+  };
+  $("briefBack").onclick = () => {
+    refreshCoins();
+    show("scrMenu");
+  };
+  function openStats() {
+    renderStats();
+    show("scrStats");
+  }
+  $("btnStats").onclick = openStats;
+  $("statsBack").onclick = () => {
+    show("scrMenu");
+  };
   $("btnHangar").onclick = () => {
     renderHangar();
     show("scrHangar");
@@ -27586,8 +28789,8 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
   $("setBack").onclick = () => {
     show("scrMenu");
   };
-  $("resNext").onclick = () => startGame(Math.min(currentLevel + 1, LEVEL_COUNT));
-  $("resRetry").onclick = () => startGame(currentLevel);
+  $("resNext").onclick = () => showBrief(Math.min(currentLevel + 1, LEVEL_COUNT), false, false);
+  $("resRetry").onclick = () => showBrief(currentLevel, false, false);
   $("resMenu").onclick = () => {
     refreshCoins();
     show("scrMenu");
@@ -27691,11 +28894,12 @@ vec3 skyColor(vec3 dir, vec3 sunDir) {
   };
   applyStaticText();
   renderVerline();
+  renderRankLine();
   renderHangar();
   renderLevels();
   show("scrMenu");
   resize();
-  window.__dev = { start: startGame, profile: () => profile };
+  window.__dev = { start: startGame, brief: showBrief, profile: () => profile, stats: openStats, renderStats };
   window.__audio = AudioFX;
   window.__input = input;
   (function() {
