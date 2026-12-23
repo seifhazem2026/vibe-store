@@ -96,3 +96,32 @@ node tests/test-hud2.mjs         # تراكب الأزرار على ٣٦٠/٣٩�
 unzip -q vectorstrike-X.Y.Z.apk 'assets/game/*' -d /tmp/apkX
 # وبعدين شغّل الاختبار على /tmp/apkX/assets/game بدل مجلد السورس
 ```
+
+---
+
+## 1.9.0 — what changed and how it is built now
+
+**New in 1.9.0 (one release, ten items):**
+1. Two new jets with their own airframes and weapons, built in `game/js/models.js` (`buildSukhoiModel`, `buildHeavyModel`) so the game, the hangar art and the preview all use one model: `sukhoi` (twin engine, canards, canted fins, `weapon: 'burst'` fires two rounds a shot) and `titan` (four-engine heavy bomber, `weapon: 'carpet'` drops a stick of three bombs). شبح was already in the hangar, so it was not duplicated.
+2. Special weapons: `SPECIALS` in `data.js`. Shockwave (`Player.fireShock` -> `Game.detonateShock`) damages every aircraft inside 900 m, every ground target inside 700 m and detonates inbound missiles; two charges, 26 s reload. Laser (`Game.updateLaser`) is a held beam on the target straight ahead, with a heat bar that overheats at 1.0 and only restarts below 0.35.
+3. Weather that changes the flight: `windFor()` in `data.js` gives every mission a wind vector, `Player.update` drifts the aircraft by it, `World.setWeather` sets fog distance per weather (storm 520 m, rain 1100 m, clear none) and `Game.draw` draws slanted rain.
+4. Base defence (`mission: 'basedef'`, level 7 is the first): `Game.spawnBase` builds the carrier base with four AA turrets, the base is moved to 1400 m ahead of the player when takeoff ends, enemies inside 980 m bomb it, turrets shoot back, and losing the base ends the mission.
+5. Moving ground targets: `GroundTarget` patrols (ships and convoys move, AA stays put); convoys are three trucks on a sand pad.
+6. Ranks: `RANKS` + `rankIndex()`; xp is 14 a kill, 8 a ground kill, 150 a boss, 60 a mission. Jets can carry `rank:` (sukhoi 3, titan 5) and the hangar refuses to sell below it.
+7. Player stats: `profile.stats` (kills, shots, hits, flight seconds, missions, best score/level) filled from the end-of-mission payload and shown on the stats screen.
+8. Wing emblem: `game/js/emblem.js` draws eight emblems on a canvas; `Player.attachEmblem` puts the picked one on both wings.
+9. Settings: difficulty (`DIFFICULTY`, scales enemy hp/damage and the reward), stick sensitivity, vibration.
+10. Briefing screen before every mission (objective, expected enemy, weather and wind, difficulty, reward).
+
+**Build note that cost time (read this first):** the agent workspace has a JRE but **no `javac`**, so `build.sh` cannot compile the Java sources. The Java shell of the app has not changed since 1.8.3, so the build now reuses the published `classes.dex`:
+
+```bash
+curl -sSL -o /tmp/vs183.apk https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.8.3/vectorstrike-1.8.3.apk
+unzip -o -q /tmp/vs183.apk classes.dex -d /tmp/vs183
+# then: aapt2 compile/link -> add classes.dex -> zipalign -> apksigner
+bash tools/step_all.sh        # rebuilds the bundle, stages assets, builds and signs
+```
+
+`tools/step_all.sh` + `tools/step_build.sh` do the whole APK build in two calls (the workspace filesystem is slow: a single aapt2 link can take 30 s). If the Java code ever changes, install a JDK (17) first, then use `vectorstrike-android/build.sh`.
+
+**Tests for 1.9.0:** `tests/apkflow.mjs` (continuous flow on the extracted APK at 390x1612: briefing -> runway first frame -> takeoff -> combat -> rear-attack sampling -> HUD overlap), `tests/ext.mjs` (headless logic stepping: rear rule over 30 s, laser heat and damage, shockwave, base defence, weather/wind, moving ground, xp and stats), `tests/storeshots.mjs` + `tests/storeshots2.mjs` (the 17 store screenshots).
