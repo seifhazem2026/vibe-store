@@ -88,7 +88,9 @@
       "category": "ألعاب",
       "screenshots": [
         "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.0/01-menu.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.0/04-action.png"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.0/04-action.png",
+        "https://raw.githubusercontent.com/seifhazem2026/vibe-store/main/vs-boss.jpg",
+        "https://raw.githubusercontent.com/seifhazem2026/vibe-store/main/vs-result.jpg"
       ],
       "developer": "سيف حازم"
     }
