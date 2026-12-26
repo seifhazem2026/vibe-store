@@ -71,41 +71,6 @@
       "category": "إنتاجية",
       "screenshots": [],
       "developer": "سيف حازم"
-    },
-    {
-      "id": "vectorstrike",
-      "name": "Vector Strike",
-      "tagline": "قتال جوي أركيد",
-      "desc": "لعبة قتال جوي أركيد: تحكم بالإصبع، كابينة من جوه الطيارة بشاشات عدادات حيّة ورادار، ١٣ طيارة بصورها الحقيقية وترقيات بالعملات، ١٠٠ مهمة بتصعب تدريجياً وزعيم كل ٣ مهام، طقس بيأثر على الطيران (ريح ومطر وعاصفة)، دفاع عن القاعدة، أهداف أرضية متحركة، موجة صدمة ومدفع ليزر، رتب وشارات وإحصائيات وشعار على الجناح، عربي افتراضي مع تبديل إنجليزي. مجاني وبدون إعلانات.",
-      "package": "com.seifhazem.vectorstrike",
-      "version": "1.10.0",
-      "versionCode": 32,
-      "size": "7.2 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.10.0/vectorstrike-1.10.0.apk",
-      "sha256": "0b66c27161ba3485bf32d0b75f1bdfb8a08e8d71cc73d326c8c7bb05bb780251",
-      "notes": "١.١٠.٠: تحكم جديد — عصا مخفية بتظهر وقت اللمس، بصّة حرة بالسحب، نار كبيرة لوحدها، غاز تلقائي + دفع، وضع «سحب»، «اقلب الاتجاه»، «اليد الشمال»، اهتزاز، ووضع كوكبيت. وخمس طيارات بأشكال مختلفة، أهداف أرضية بتضرب، قنابل وترقيات، جنود بالبراشوط، ومدينة.",
-      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.3/vectorstrike-icon.png",
-      "category": "ألعاب",
-      "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/01-menu-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/02-hangar-upgrades-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/03-hangar-emblems-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/04-hangar-new-jets-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/05-hangar-heavy-bomber-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/06-levels-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/07-briefing-basedef-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/08-runway-first-frame-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/09-air-combat-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/10-laser-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/11-shockwave-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/12-base-defence-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/13-rain-ground-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/14-cockpit-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/15-result-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/16-stats-190.png",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/vectorstrike-v1.9.0/17-settings-190.png"
-      ],
-      "developer": "سيف حازم"
     }
   ]
 }
