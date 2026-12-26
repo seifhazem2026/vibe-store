@@ -18,6 +18,28 @@
       "developer": "سيف حازم"
     },
     {
+      "id": "acestrike",
+      "name": "Ace Strike",
+      "tagline": "قتال جوي فوق البحر في غروب حقيقي",
+      "desc": "لعبة قتال جوي: طيران بفيزياء حقيقية — بتفقد سرعتك في الطلوع وتكسبها في الغطسة، واللف بالبنك مش بالضغط. كاميرا مطاردة، هانجار بالسرعة والارتفاع، ومدفع بيرمي رصاص حقيقي. غروب على البحر بضباب وضوء وانعكاسات، وصوت محرك وريح بيتغيروا مع السرعة. تحكم باللمس: عصا مخفية وزر إطلاق. مجانية وبدون إعلانات.",
+      "package": "com.instinct.acestrike",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "size": "7.5 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.1.0/acestrike-0.1.0.apk",
+      "sha256": "a9df2ad30f90c557d21a0b602b52daba3c5ad7c0d35c272c2b1043740ec96fd1",
+      "notes": "أول نسخة (شريحة طيران): فيزياء طيران حقيقية، كاميرا مطاردة، هانجار بالسرعة والارتفاع، وصوت المحرك والريح والمدفع. المهمات والأهداف والمناطق جاية في التحديثات اللي بعدها.",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.1.0/acestrike-icon.png",
+      "category": "ألعاب",
+      "screenshots": [
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.1.0/acestrike-1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.1.0/acestrike-2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.1.0/acestrike-3.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.1.0/acestrike-4.jpg"
+      ],
+      "developer": "سيف حازم"
+    },
+    {
       "id": "naseem",
       "name": "نسيم الوحي",
       "tagline": "مصحف، تفسير، سيرة، أذكار",
