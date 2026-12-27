@@ -78,18 +78,18 @@
       "tagline": "قتال جوي فوق المدينة",
       "desc": "لعبة قتال جوي أركيد فوق مدينة كاملة: طيران حر، مهمة من ثلاث مراحل بأهداف أرضية وطيارات معادية، صواريخ وتحذير قبل الصاروخ وتلف في الهيكل، شاشة نتائج وإعادة، عربي افتراضي وموسيقى. مجاني وبدون إعلانات.",
       "package": "com.seifhazem.acestrike",
-      "version": "0.4.2",
-      "versionCode": 6,
+      "version": "0.4.1",
+      "versionCode": 5,
       "size": "23 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.2/acestrike-0.4.2.apk",
-      "sha256": "5d1782611cceaecc0e28f828b124f5e0f3e0d88853d1415f8f4b9dcc5aee4cdc",
-      "notes": "جديد: زرار إيقاف مع إعدادات الصوت والموسيقى، وشرح تحكم بيظهر أول مرة بس، وتأكيد قبل ما تبدأ المرحلة من الأول.",
-      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.2/acestrike-icon.png",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-0.4.1.apk",
+      "sha256": "a826d9886614f017f9bd8a2aaf7d10c71fd01756c94085691e1290bfbdc6f3e4",
+      "notes": "تصليح: المرحلة كانت ممكن تعلّق لو الضربة اللي خلّصتها كانت على طيارة بدل هدف أرضي. دلوقتي أي قتلة بتكمّل المرحلة وتنقلك اللي بعدها.",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.2/acestrike-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.2/acestrike-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.2/acestrike-shot3.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-shot3.jpg"
       ],
       "developer": "سيف حازم"
     }
