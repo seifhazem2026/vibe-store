@@ -78,18 +78,18 @@
       "tagline": "قتال جوي فوق المدينة",
       "desc": "لعبة قتال جوي أركيد فوق مدينة كاملة: طيران حر، مهمة من ثلاث مراحل بأهداف أرضية وطيارات معادية، صواريخ وتحذير قبل الصاروخ وتلف في الهيكل، شاشة نتائج وإعادة، عربي افتراضي وموسيقى. مجاني وبدون إعلانات.",
       "package": "com.seifhazem.acestrike",
-      "version": "0.4.1",
-      "versionCode": 5,
-      "size": "23 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-0.4.1.apk",
-      "sha256": "a826d9886614f017f9bd8a2aaf7d10c71fd01756c94085691e1290bfbdc6f3e4",
-      "notes": "تصليح: المرحلة كانت ممكن تعلّق لو الضربة اللي خلّصتها كانت على طيارة بدل هدف أرضي. دلوقتي أي قتلة بتكمّل المرحلة وتنقلك اللي بعدها.",
-      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-icon.png",
+      "version": "0.4.3",
+      "versionCode": 7,
+      "size": "25 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.3/acestrike-0.4.3.apk",
+      "sha256": "5ff0122fd11a04777519ff20c334714024d38cad97174add3373368a52d0d1fb",
+      "notes": "ضباب الغروب اتصلح فالمدينة رجعت بتفاصيلها\nطيارة تانية، وظل للطيارة على الأرض، وصوت محيط\nدخان تلف بيطلع من المحرك لما الهيكل ينزل\nكاميرا سينمائية في أول المهمة، وتحكم بالتقويم كبديل للتحكم العادي\nوضع كابينة من جوه: لوحة أجهزة كاملة من غير ما جسم الطيارة يحجب الشاشة",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.3/acestrike-icon.png",
       "category": "ألعاب",
       "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.1/acestrike-shot3.jpg"
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.3/acestrike-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.3/acestrike-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.3/acestrike-shot3.jpg"
       ],
       "developer": "سيف حازم"
     }
