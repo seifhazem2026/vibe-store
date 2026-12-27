@@ -71,6 +71,27 @@
       "category": "إنتاجية",
       "screenshots": [],
       "developer": "سيف حازم"
+    },
+    {
+      "id": "acestrike",
+      "name": "Ace Strike",
+      "tagline": "قتال جوي فوق المدينة",
+      "desc": "لعبة قتال جوي أركيد فوق مدينة كاملة: طيران حر، مهمة من ثلاث مراحل بأهداف أرضية وطيارات معادية، صواريخ وتحذير قبل الصاروخ وتلف في الهيكل، شاشة نتائج وإعادة، عربي افتراضي وموسيقى. مجاني وبدون إعلانات.",
+      "package": "com.seifhazem.acestrike",
+      "version": "0.4.0",
+      "versionCode": 4,
+      "size": "23 ميجا",
+      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.0/acestrike-0.4.0.apk",
+      "sha256": "d7f086bcb299d2fc7edb978beb29c3373665fc03bd423cf3bf3ed573414a72e5",
+      "notes": "أول إصدار: مدينة جديدة كاملة بتبني نفسها، طيران حر، مهمة من ثلاث مراحل، طيارة بطلاء معدني، أعداء بيضربوا صواريخ وتحذير قبل الصاروخ، شاشة نتائج وإعادة، وموسيقى.",
+      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.0/acestrike-icon.png",
+      "category": "ألعاب",
+      "screenshots": [
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.0/acestrike-shot1.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.0/acestrike-shot2.jpg",
+        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.0/acestrike-shot3.jpg"
+      ],
+      "developer": "سيف حازم"
     }
   ]
 }
