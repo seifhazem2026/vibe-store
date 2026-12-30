@@ -1,0 +1,55 @@
+name: upload-release-assets
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to attach the files to
+        required: true
+      manifest:
+        description: 'One line per item: file|NAME|URL|SHA256 , part|URL|SHA256 , join|NAME|SHA256'
+        required: true
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag }}
+      MANIFEST: ${{ inputs.manifest }}
+    steps:
+      - name: download join verify
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          printf '%s\n' "$MANIFEST" > m.txt
+          i=0
+          parts=""
+          while IFS='|' read -r kind a b c; do
+            [ -z "${kind:-}" ] && continue
+            case "$kind" in
+              file)
+                curl -sSL --retry 3 -o "out/$a" "$b" < /dev/null
+                printf '%s  %s\n' "$c" "out/$a" | sha256sum -c -
+                ;;
+              part)
+                i=$((i+1))
+                curl -sSL --retry 3 -o "/tmp/p$i" "$a" < /dev/null
+                printf '%s  %s\n' "$b" "/tmp/p$i" | sha256sum -c -
+                parts="$parts /tmp/p$i"
+                ;;
+              join)
+                cat $parts > "out/$a"
+                printf '%s  %s\n' "$b" "out/$a" | sha256sum -c -
+                parts=""
+                ;;
+              *)
+                echo "bad line: $kind"
+                exit 1
+                ;;
+            esac
+          done < m.txt
+          ls -l out
+      - name: upload to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" out/* --clobber -R "$GITHUB_REPOSITORY"
