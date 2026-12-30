@@ -1,0 +1,59 @@
+name: upload-mishwar
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to attach the files to
+        required: true
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag }}
+    steps:
+      - name: download join verify upload
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          cat > m.txt <<'MANIFEST'
+          part|https://drive.usercontent.google.com/download?id=1doA3Ov_65dqTu1WBYBAiEHQjuMFAE06w&export=download&confirm=t|63130320020dc3a164ab66ee5e98a8075d0a37d29b313a9884887c5a0c6327ad
+          part|https://drive.usercontent.google.com/download?id=1eDllpZFl5G9W9qAgx4J2tticvCIVhp_U&export=download&confirm=t|2f9ca386f38ff1f8e807775de0809d4e5e5a20d0386f00892ae37ab86c9d6442
+          part|https://drive.usercontent.google.com/download?id=14TyyQ6egHQRmV97Y87gaToyBy0gUJ-PV&export=download&confirm=t|e1f5080e9df8b5b016c9217860a4c060fe6d859b7c5edeaf6b38ab2142b51ad0
+          join|mishwar-0.4.0.apk|0eb009dbef192f6b7a90e095dfe6d2849f9b68c3be55a5f98ba331135c8f83b8
+          file|mishwar-shot1.jpg|https://drive.usercontent.google.com/download?id=109pyywAWDics1uUlkD9JYzSY6UcXVbhA&export=download&confirm=t|5f5cd679ad84e9fb29680d45645cdcd84621b812f7542d040094f82b46571633
+          file|mishwar-shot2.jpg|https://drive.usercontent.google.com/download?id=1BFQPt3DAEc2c-icBM1pZ6m9YZvtrpHtk&export=download&confirm=t|d87e2d26b0cde96233d7520c9acc80b4627999425ece1b24c08670309e2047e2
+          file|mishwar-shot3.jpg|https://drive.usercontent.google.com/download?id=1zhHFV9dfLxBAzixIhPYD9jU7TG8eg1fn&export=download&confirm=t|7f315fdf22cdd53f85ef1698389e8058f7c51a460194932656d01fb235392bee
+          MANIFEST
+          sed -i 's/^ *//' m.txt
+          i=0
+          parts=""
+          while IFS='|' read -r kind a b c; do
+            [ -z "${kind:-}" ] && continue
+            case "$kind" in
+              file)
+                curl -sSL --retry 3 -o "out/$a" "$b" < /dev/null
+                printf '%s  %s\n' "$c" "out/$a" | sha256sum -c -
+                ;;
+              part)
+                i=$((i+1))
+                curl -sSL --retry 3 -o "/tmp/p$i" "$a" < /dev/null
+                printf '%s  %s\n' "$b" "/tmp/p$i" | sha256sum -c -
+                parts="$parts /tmp/p$i"
+                ;;
+              join)
+                cat $parts > "out/$a"
+                printf '%s  %s\n' "$b" "out/$a" | sha256sum -c -
+                parts=""
+                ;;
+              *)
+                echo "bad line: $kind"
+                exit 1
+                ;;
+            esac
+          done < m.txt
+          ls -l out
+          gh release upload "$TAG" out/* --clobber -R "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
