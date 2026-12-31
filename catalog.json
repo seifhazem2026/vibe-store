@@ -99,18 +99,18 @@
    "tagline": "سواقة تاكسي في شوارع إسكندرية",
    "desc": "لعبة سواقة: إنت سواق تاكسي في شوارع إسكندرية، بتاخد راكب ورا راكب وكل واحد له وجهة وصوت. الشارع فيه عمار ومحلات ونخل وناس بتعدي وعربيات واقفة، وكاميرا ورا العربية. دركسون وغاز وفرامل وهاند بريك وكلاكس، وعداد أجرة وبونص وتيب وغرامات، وخريطة صغيرة، وراديو جوه العربية، ومطر وليل وأنوار. من تطوير سيف حازم. مجاني وبدون إعلانات.",
    "package": "com.seifhazem.mishwar",
-   "version": "0.4.0",
-   "versionCode": 4,
-   "size": "26.0 ميجا",
-   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-0.4.0.apk",
-   "sha256": "0eb009dbef192f6b7a90e095dfe6d2849f9b68c3be55a5f98ba331135c8f83b8",
-   "notes": "الجديد في 0.4.0:\n• عربيات 3D حقيقية بدل المبنية في الكود — ١٠ أنواع\n• اللوجان واللوجان الفضّي وسيدان نضيفة جداد\n• صوت موتور مسجّل بدل الصناعي\n• لوحة أزرار وعداد وخريطة جديدة\n• المباني: محلات وشبابيك وأسطح\n• قلعة قايتباي والساحل\n• شاشة كريدتس بحقوق الموديلات",
-   "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-icon.png",
+   "version": "0.4.1",
+   "versionCode": 5,
+   "size": "78.0 ميجا",
+   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.1/mishwar-0.4.1.apk",
+   "sha256": "3a1d45161f5990100049dc7a331aed339db68e8b174fed6dc299430a258c94ee",
+   "notes": "إصلاح خبط عربيات المرور: اللاعب بقى عقبة في الطريق، والعربيات اللي ورا بتفرمل وتقف، والحارات مفصولة بالاتجاه فمفيش عربية عكسية تدخل حارته.\nالأصول اللي كانت ناقصة: أيقونات الأزرار، ومحطات الراديو، وموسيقى المناطق الستة، وأصوات الأماكن، وصوت شاشة البداية — كلها بقت جوه التطبيق.\nتاكسي اللاعب بليفريه الصح: جسم أسود وشريط أصفر.\nإصلاح رعشة واجهات المحلات والمظلات.\nجديد: أضواء فرامل للعربيات وإشارات لعربية اللاعب، ومؤشر للعربيات اللي ورا، وعدّاد وبونص للسواقة من غير خبط، وأصوات كلاكس وفرامل وكاوتش وخبطة.",
+   "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.1/mishwar-icon.png",
    "category": "ألعاب",
    "screenshots": [
-    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-shot1.jpg",
-    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-shot2.jpg",
-    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-shot3.jpg"
+    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.1/mishwar-shot1.jpg",
+    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.1/mishwar-shot2.jpg",
+    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.1/mishwar-shot3.jpg"
    ],
    "developer": "سيف حازم"
   }
