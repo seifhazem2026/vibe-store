@@ -96,22 +96,21 @@
   {
    "id": "mishwar",
    "name": "مشوار",
-   "tagline": "سواقة تاكسي في شوارع الأنفوشي",
-   "desc": "ديمو لعبة سواقة مصرية: إنت سواق تاكسي في شوارع الأنفوشي بالإسكندرية. كاميرا ورا العربية، وشارع كامل بالعمار والبالكونات والنخل والمحلات والعربيات والناس، وشريحة توجيه تحت الإبهام في نص الشاشة الشمال، وغاز وفرامل وهاند بريك وكلاكس على اليمين. مجاني وبدون إعلانات.",
+   "tagline": "سواقة تاكسي في شوارع إسكندرية",
+   "desc": "لعبة سواقة: إنت سواق تاكسي في شوارع إسكندرية، بتاخد راكب ورا راكب وكل واحد له وجهة وصوت. الشارع فيه عمار ومحلات ونخل وناس بتعدي وعربيات واقفة، وكاميرا ورا العربية. دركسون وغاز وفرامل وهاند بريك وكلاكس، وعداد أجرة وبونص وتيب وغرامات، وخريطة صغيرة، وراديو جوه العربية، ومطر وليل وأنوار. من تطوير سيف حازم. مجاني وبدون إعلانات.",
    "package": "com.seifhazem.mishwar",
-   "version": "0.3.0",
-   "versionCode": 3,
-   "size": "7.6 ميجا",
-   "apk_url": "https://github.com/seifhazem2026/vibe-store/raw/main/apks/mishwar-0.3.0.apk",
-   "sha256": "8fe0f97853f4f98e28ee4bc3041f326053a7afa9b0345785e557431cffb41c26",
-   "notes": "تحديث كبير من آخر نسخة على المتجر:\n• راكبين بيكلموك بأصوات عربية لكل وجهة\n• عربيات واقفة وراكبين مختلفين في كل مشوار\n• ناس بتعدي الشارع، ولو خبطت حد فيهم غرامة ٢٥ جنيه\n• راديو جوه العربية بثلاث محطات\n• مطر، وليل بأنوار\n• عداد أجرة وبونص وتيب وغرامات، وخريطة صغيرة\n• مباني أحسن وصوت عربية أهدى\n• شمس حقيقية بتتحرك والظل بيعدي الشارع، وزجاج ونور العربية اتظبطوا",
-   "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.3.0/mishwar-icon.png",
+   "version": "0.4.0",
+   "versionCode": 4,
+   "size": "26.0 ميجا",
+   "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-0.4.0.apk",
+   "sha256": "0eb009dbef192f6b7a90e095dfe6d2849f9b68c3be55a5f98ba331135c8f83b8",
+   "notes": "الجديد في 0.4.0:\n• عربيات 3D حقيقية بدل المبنية في الكود — ١٠ أنواع\n• اللوجان واللوجان الفضّي وسيدان نضيفة جداد\n• صوت موتور مسجّل بدل الصناعي\n• لوحة أزرار وعداد وخريطة جديدة\n• المباني: محلات وشبابيك وأسطح\n• قلعة قايتباي والساحل\n• شاشة كريدتس بحقوق الموديلات",
+   "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-icon.png",
    "category": "ألعاب",
    "screenshots": [
-    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.3.0/mishwar-shot1.png",
-    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.3.0/mishwar-shot2.png",
-    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.3.0/mishwar-shot3.png",
-    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.3.0/mishwar-shot4.png"
+    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-shot1.jpg",
+    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-shot2.jpg",
+    "https://github.com/seifhazem2026/vibe-store/releases/download/mishwar-v0.4.0/mishwar-shot3.jpg"
    ],
    "developer": "سيف حازم"
   }
