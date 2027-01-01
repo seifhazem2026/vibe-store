@@ -73,27 +73,6 @@
       "developer": "سيف حازم"
     },
     {
-      "id": "acestrike",
-      "name": "Ace Strike",
-      "tagline": "قتال جوي فوق المدينة",
-      "desc": "لعبة قتال جوي أركيد فوق مدينة كاملة: طيران حر، مهمة من ثلاث مراحل بأهداف أرضية وطيارات معادية، صواريخ وتحذير قبل الصاروخ وتلف في الهيكل، شاشة نتائج وإعادة، عربي افتراضي وموسيقى. مجاني وبدون إعلانات.",
-      "package": "com.seifhazem.acestrike",
-      "version": "0.5.0",
-      "versionCode": 11,
-      "size": "24 ميجا",
-      "apk_url": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.5.0-v11/acestrike-0.5.0-v11.apk",
-      "sha256": "c5aec75c1523e80b8b5a0ae1caa05e1645f0871bc532b2281d729308a7536b1c",
-      "notes": "نور الغروب اتعاد بناه: الشمس بقت قرص فعلي بهالة، والسماء تدرّج دافي/بارد حقيقي بدل ما كانت بيضا مسطحة\nالضباب بقى دافي فالمباني البعيدة بتغرق في لون الجو بدل ما تبقى كروت ملزوقة\nسطوح المدينة بقت فيها خزانات مية وتكييفات وأطباق دش موزعة على السطوح\nبوكس الهدف: أربع أقواس بتقفل على العدو، وبتتحول أحمر لما القفل يكمل\nألوان الأسطح والخرسانة اتدفّت فالمدينة مش رمادية باردة",
-      "icon": "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.4.3/acestrike-icon.png",
-      "category": "ألعاب",
-      "screenshots": [
-        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.5.0-v11/acestrike-shot1.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.5.0-v11/acestrike-shot2.jpg",
-        "https://github.com/seifhazem2026/vibe-store/releases/download/acestrike-v0.5.0-v11/acestrike-shot3.jpg"
-      ],
-      "developer": "سيف حازم"
-    },
-    {
       "id": "mishwar",
       "name": "مشوار",
       "tagline": "سواقة تاكسي في شوارع إسكندرية",
