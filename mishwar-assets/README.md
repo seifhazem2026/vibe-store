@@ -6,32 +6,36 @@
 
 ```
 mishwar-assets/
-  textures/        52 ملف — 13 خامة × 4 maps (albedo, normal, roughness, ao) بدقة 2048
-  hdri/             3 ملف — سماء نهار صافي، نهار غايم، غروب (Radiance .hdr 2k)
-  audio/ambience/   7 ملف — أصوات شارع looping، mp3 160 kbps، peak -12 dBFS
-  manifest.json     بيانات كل ملف (النوع، الأبعاد/المدة، الحجم، الترخيص، المصدر، المؤلف)
+  textures/        52 ملف (24.7 MB) — 13 خامة × 4 maps (albedo, normal, roughness, ao)
+                   2048 للواجهات اللي اللاعب بيشوفها قريب، 1024 للأرضيات والأسفلت والباقي
+  hdri/             3 ملف (12.8 MB) — سماء نهار صافي، نهار غايم، غروب (Radiance .hdr 2k)
+  audio/ambience/   7 ملف (3.0 MB) — أصوات شارع looping، mp3 160 kbps، peak -12 dBFS
+  manifest.json     بيانات كل ملف (النوع، السطح، الأبعاد/المدة، الحجم، الترخيص، المصدر، المؤلف)
   CREDITS.md        نسب المصادر والتراخيص + نص جاهز لشاشة الـcredits
 ```
 
-## أسماء الخامات ووظيفتها
+الإجمالي: **40.4 MB** في 62 ملف.
 
-| Material | الملف | الاستخدام |
-|---|---|---|
-| `asphalt` | `asphalt_03_albedo_2k.jpg` | road surface (dirty asphalt) |
-| `sidewalk_tiles` | `concrete_tiles_02_albedo_2k.jpg` | sidewalk / pavement tiles |
-| `sidewalk_pavers` | `concrete_pavement_03_albedo_2k.jpg` | sidewalk pavers, gutters, forecourts |
-| `block_wall` | `concrete_block_wall_albedo_2k.jpg` | bare breeze-block / unfinished building walls |
-| `plaster_beige` | `beige_wall_002_albedo_2k.jpg` | plain beige plaster facade (wall strip 4:1) |
-| `plaster_painted` | `painted_plaster_wall_albedo_2k.jpg` | painted plaster facade |
-| `plaster_peeling` | `peeling_painted_wall_albedo_2k.jpg` | old peeling paint over plaster (salmon/red) |
-| `plaster_blue` | `blue_plaster_weathered_albedo_2k.jpg` | weathered blue-grey plaster facade |
-| `brick_painted` | `painted_brick_albedo_2k.jpg` | blue painted brick facade |
-| `brick_red` | `brick_4_albedo_2k.jpg` | bare red brick facade / boundary walls |
-| `facade_tiles` | `rectangular_facade_tiles_albedo_2k.jpg` | glazed tile cladding on building facades |
-| `wood_painted_blue` | `blue_painted_planks_albedo_2k.jpg` | balcony doors, wooden shutters, kiosks |
-| `metal_shutter` | `painted_metal_shutter_albedo_2k.jpg` | shop shutters / rolling metal doors |
+## الخامات وسطح كل واحدة في اللعبة
 
-كل خامة لها 4 ملفات بنفس الاسم: `_albedo_2k.jpg` و`_normal_2k.jpg` (OpenGL +Y) و`_roughness_2k.jpg` و`_ao_2k.jpg`.
+| Material | `use` | الدقة | الملفات | الاستخدام |
+|---|---|---|---|---|
+| `asphalt` | `road` | 1k | 4 | road surface (dirty asphalt) |
+| `plaster_beige` | `facade` | 2k | 4 | plain beige plaster facade (4:1 wall strip) |
+| `wood_painted_blue` | `balcony` | 1k | 4 | balcony doors, wooden shutters, kiosks |
+| `plaster_blue` | `facade` | 2k | 4 | weathered blue-grey plaster facade |
+| `brick_red` | `facade` | 2k | 4 | bare red brick facade / boundary walls |
+| `block_wall` | `facade` | 1k | 4 | bare breeze-block / unfinished building walls |
+| `sidewalk_pavers` | `pavement` | 1k | 4 | sidewalk pavers, gutters, forecourts |
+| `sidewalk_tiles` | `pavement` | 1k | 4 | sidewalk / pavement tiles |
+| `brick_painted` | `facade` | 1k | 4 | blue painted brick facade |
+| `metal_shutter` | `shopfront` | 1k | 4 | shop shutters / rolling metal doors |
+| `plaster_painted` | `facade` | 2k | 4 | painted plaster facade |
+| `plaster_peeling` | `facade` | 2k | 4 | old peeling paint over plaster (salmon/red) |
+| `facade_tiles` | `facade` | 1k | 4 | glazed tile cladding on building facades |
+
+كل خامة لها 4 ملفات بنفس الاسم: `_albedo_2k.jpg` أو `_albedo_1k.jpg` و`_normal_…` (OpenGL +Y) و`_roughness_…` و`_ao_…`.
+حقل `use` في `manifest.json` هو اللي يقول الملف يتحط على أنهي سطح: `facade` / `pavement` / `road` / `balcony` / `shopfront`.
 
 ## التحميل في three.js
 
@@ -41,7 +45,7 @@ const L = new TextureLoader().setPath('mishwar-assets/textures/');
 const load = (f, srgb) => {
   const t = L.load(f);
   t.wrapS = t.wrapT = RepeatWrapping;
-  t.anisotropy = 8;                      // important: 4-8 keeps facades sharp at grazing angles
+  t.anisotropy = 8;                       // important: keeps facades sharp at grazing angles
   if (srgb) t.colorSpace = SRGBColorSpace; // albedo only
   return t;
 };
@@ -50,9 +54,9 @@ const mat = new MeshStandardMaterial({
   normalMap:   load('peeling_painted_wall_normal_2k.jpg'),
   roughnessMap:load('peeling_painted_wall_roughness_2k.jpg'),
   aoMap:       load('peeling_painted_wall_ao_2k.jpg'),
-  aoMapIntensity: 1.0,                   // 1.6-2.0 if the facade still looks flat
+  aoMapIntensity: 1.0,                    // 1.6-2.0 if the facade still looks flat
   metalness: 0.0,
-  roughness: 1.0                         // the roughness map multiplies this
+  roughness: 1.0                          // the roughness map multiplies this
 });
 // aoMap in three.js samples uv2: mesh.geometry.setAttribute('uv2', mesh.geometry.attributes.uv)
 ```
@@ -78,7 +82,6 @@ new RGBELoader().load('mishwar-assets/hdri/kloofendal_43d_clear_puresky_2k.hdr',
 وكل ملف متظبط على **-12 dBFS peak**. المستوى النهائي لكل ملف في `manifest.json` (`peak_dbfs`).
 
 ```js
-// Web Audio (loop sample-accurate, no gap)
 const buf = await fetch('mishwar-assets/audio/ambience/street_traffic_hum.mp3')
   .then(r => r.arrayBuffer()).then(a => ctx.decodeAudioData(a));
 const src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
@@ -97,8 +100,8 @@ src.connect(g).connect(ctx.destination); src.start();
 | `rain_street.mp3` | rain with wet traffic | 30.0 s | -12.2 dBFS |
 
 ## ملاحظات
-- الخامات كلها PBR وtileable (قابلة للتكرار) من Poly Haven، بدقة 2048، اختيرت لتقرأ كشارع مصري: بياض قديم متقشّر، طوب مضروب بالدهان،
-  تكسيات واجهات، شبّاك معدني للمحلات، بلاط أرصفة، وأسفلت وسخ. الشبابيك والبلكونات نفسها تفضل geometry في الموديل.
+- الخامات كلها PBR وtileable من Poly Haven. 2048 على الأسطح اللي بتتقري من قريب (الواجهات والطوب)، و1024 على الأسفلت والبلاط والبلوك والتكسيات والبلكونات والشبّاك المعدني.
 - `beige_wall_002` نسبة 4:1 (شريط حائط) — اكررها أفقيًا على واجهة الدور.
+- الشبابيك والبلكونات نفسها geometry في الموديل، مفيش أطلس مرسوم.
 - مفيش ملفات كود ولا تعديل على أي حاجة تانية في الريبو.
 - الترخيص CC0 لكل الملفات: تعديل وإعادة توزيع مسموح. التفاصيل في `CREDITS.md`.

@@ -5,25 +5,25 @@
 Every asset in this folder is **CC0 1.0** (public domain dedication): commercial use allowed, no attribution required. The credits below are given as a courtesy and as a record of provenance.
 
 - License text: <https://creativecommons.org/publicdomain/zero/1.0/>
-- Generated: 2027-01-02T11:26:03+02:00
+- Generated: 2027-01-02T11:27:32+02:00
 
 ## Summary by source asset
 
 | Package | Asset | Files | Author | License | Source |
 |---|---|---|---|---|---|
 | textures | asphalt | 4 | Dario Barresi (processing), Charlotte Baglioni (photography) | CC0 1.0 | https://polyhaven.com/a/asphalt_03 |
-| textures | sidewalk_tiles | 4 | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
-| textures | sidewalk_pavers | 4 | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
-| textures | block_wall | 4 | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
 | textures | plaster_beige | 4 | Dimitrios Savva (Photography), Rico Cilliers (Processing) | CC0 1.0 | https://polyhaven.com/a/beige_wall_002 |
+| textures | wood_painted_blue | 4 | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
+| textures | plaster_blue | 4 | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/blue_plaster_weathered |
+| textures | brick_red | 4 | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/brick_4 |
+| textures | block_wall | 4 | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
+| textures | sidewalk_pavers | 4 | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
+| textures | sidewalk_tiles | 4 | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
+| textures | brick_painted | 4 | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
+| textures | metal_shutter | 4 | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
 | textures | plaster_painted | 4 | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall |
 | textures | plaster_peeling | 4 | Dimitrios Savva (All) | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall |
-| textures | plaster_blue | 4 | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/blue_plaster_weathered |
-| textures | brick_painted | 4 | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
-| textures | brick_red | 4 | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/brick_4 |
 | textures | facade_tiles | 4 | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/rectangular_facade_tiles |
-| textures | wood_painted_blue | 4 | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
-| textures | metal_shutter | 4 | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
 | hdri | clear_day | 1 | Greg Zaal (All) | CC0 1.0 | https://polyhaven.com/a/kloofendal_43d_clear_puresky |
 | hdri | overcast_day | 1 | Greg Zaal (All) | CC0 1.0 | https://polyhaven.com/a/kloofendal_overcast_puresky |
 | hdri | sunset | 1 | Greg Zaal (Original), Jarod Guest (Sky edits) | CC0 1.0 | https://polyhaven.com/a/kloppenheim_06_puresky |
@@ -39,58 +39,58 @@ Every asset in this folder is **CC0 1.0** (public domain dedication): commercial
 
 | File | Type | Author | License | Source |
 |---|---|---|---|---|
-| `mishwar-assets/textures/asphalt_03_albedo_2k.jpg` | texture | Dario Barresi (processing), Charlotte Baglioni (photography) | CC0 1.0 | https://polyhaven.com/a/asphalt_03 |
-| `mishwar-assets/textures/asphalt_03_normal_2k.jpg` | texture | Dario Barresi (processing), Charlotte Baglioni (photography) | CC0 1.0 | https://polyhaven.com/a/asphalt_03 |
-| `mishwar-assets/textures/asphalt_03_roughness_2k.jpg` | texture | Dario Barresi (processing), Charlotte Baglioni (photography) | CC0 1.0 | https://polyhaven.com/a/asphalt_03 |
-| `mishwar-assets/textures/asphalt_03_ao_2k.jpg` | texture | Dario Barresi (processing), Charlotte Baglioni (photography) | CC0 1.0 | https://polyhaven.com/a/asphalt_03 |
-| `mishwar-assets/textures/concrete_tiles_02_albedo_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
-| `mishwar-assets/textures/concrete_tiles_02_normal_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
-| `mishwar-assets/textures/concrete_tiles_02_roughness_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
-| `mishwar-assets/textures/concrete_tiles_02_ao_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
-| `mishwar-assets/textures/concrete_pavement_03_albedo_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
-| `mishwar-assets/textures/concrete_pavement_03_normal_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
-| `mishwar-assets/textures/concrete_pavement_03_roughness_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
-| `mishwar-assets/textures/concrete_pavement_03_ao_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
-| `mishwar-assets/textures/concrete_block_wall_albedo_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
-| `mishwar-assets/textures/concrete_block_wall_normal_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
-| `mishwar-assets/textures/concrete_block_wall_roughness_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
-| `mishwar-assets/textures/concrete_block_wall_ao_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
+| `mishwar-assets/textures/asphalt_03_albedo_1k.jpg` | texture | Dario Barresi (processing), Charlotte Baglioni (photography) | CC0 1.0 | https://polyhaven.com/a/asphalt_03 |
+| `mishwar-assets/textures/asphalt_03_ao_1k.jpg` | texture | Dario Barresi (processing), Charlotte Baglioni (photography) | CC0 1.0 | https://polyhaven.com/a/asphalt_03 |
+| `mishwar-assets/textures/asphalt_03_normal_1k.jpg` | texture | Dario Barresi (processing), Charlotte Baglioni (photography) | CC0 1.0 | https://polyhaven.com/a/asphalt_03 |
+| `mishwar-assets/textures/asphalt_03_roughness_1k.jpg` | texture | Dario Barresi (processing), Charlotte Baglioni (photography) | CC0 1.0 | https://polyhaven.com/a/asphalt_03 |
 | `mishwar-assets/textures/beige_wall_002_albedo_2k.jpg` | texture | Dimitrios Savva (Photography), Rico Cilliers (Processing) | CC0 1.0 | https://polyhaven.com/a/beige_wall_002 |
+| `mishwar-assets/textures/beige_wall_002_ao_2k.jpg` | texture | Dimitrios Savva (Photography), Rico Cilliers (Processing) | CC0 1.0 | https://polyhaven.com/a/beige_wall_002 |
 | `mishwar-assets/textures/beige_wall_002_normal_2k.jpg` | texture | Dimitrios Savva (Photography), Rico Cilliers (Processing) | CC0 1.0 | https://polyhaven.com/a/beige_wall_002 |
 | `mishwar-assets/textures/beige_wall_002_roughness_2k.jpg` | texture | Dimitrios Savva (Photography), Rico Cilliers (Processing) | CC0 1.0 | https://polyhaven.com/a/beige_wall_002 |
-| `mishwar-assets/textures/beige_wall_002_ao_2k.jpg` | texture | Dimitrios Savva (Photography), Rico Cilliers (Processing) | CC0 1.0 | https://polyhaven.com/a/beige_wall_002 |
-| `mishwar-assets/textures/painted_plaster_wall_albedo_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall |
-| `mishwar-assets/textures/painted_plaster_wall_normal_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall |
-| `mishwar-assets/textures/painted_plaster_wall_roughness_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall |
-| `mishwar-assets/textures/painted_plaster_wall_ao_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall |
-| `mishwar-assets/textures/peeling_painted_wall_albedo_2k.jpg` | texture | Dimitrios Savva (All) | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall |
-| `mishwar-assets/textures/peeling_painted_wall_normal_2k.jpg` | texture | Dimitrios Savva (All) | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall |
-| `mishwar-assets/textures/peeling_painted_wall_roughness_2k.jpg` | texture | Dimitrios Savva (All) | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall |
-| `mishwar-assets/textures/peeling_painted_wall_ao_2k.jpg` | texture | Dimitrios Savva (All) | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall |
+| `mishwar-assets/textures/blue_painted_planks_albedo_1k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
+| `mishwar-assets/textures/blue_painted_planks_ao_1k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
+| `mishwar-assets/textures/blue_painted_planks_normal_1k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
+| `mishwar-assets/textures/blue_painted_planks_roughness_1k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
 | `mishwar-assets/textures/blue_plaster_weathered_albedo_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/blue_plaster_weathered |
+| `mishwar-assets/textures/blue_plaster_weathered_ao_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/blue_plaster_weathered |
 | `mishwar-assets/textures/blue_plaster_weathered_normal_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/blue_plaster_weathered |
 | `mishwar-assets/textures/blue_plaster_weathered_roughness_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/blue_plaster_weathered |
-| `mishwar-assets/textures/blue_plaster_weathered_ao_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/blue_plaster_weathered |
-| `mishwar-assets/textures/painted_brick_albedo_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
-| `mishwar-assets/textures/painted_brick_normal_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
-| `mishwar-assets/textures/painted_brick_roughness_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
-| `mishwar-assets/textures/painted_brick_ao_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
 | `mishwar-assets/textures/brick_4_albedo_2k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/brick_4 |
+| `mishwar-assets/textures/brick_4_ao_2k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/brick_4 |
 | `mishwar-assets/textures/brick_4_normal_2k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/brick_4 |
 | `mishwar-assets/textures/brick_4_roughness_2k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/brick_4 |
-| `mishwar-assets/textures/brick_4_ao_2k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/brick_4 |
-| `mishwar-assets/textures/rectangular_facade_tiles_albedo_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/rectangular_facade_tiles |
-| `mishwar-assets/textures/rectangular_facade_tiles_normal_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/rectangular_facade_tiles |
-| `mishwar-assets/textures/rectangular_facade_tiles_roughness_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/rectangular_facade_tiles |
-| `mishwar-assets/textures/rectangular_facade_tiles_ao_2k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/rectangular_facade_tiles |
-| `mishwar-assets/textures/blue_painted_planks_albedo_2k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
-| `mishwar-assets/textures/blue_painted_planks_normal_2k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
-| `mishwar-assets/textures/blue_painted_planks_roughness_2k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
-| `mishwar-assets/textures/blue_painted_planks_ao_2k.jpg` | texture | Rob Tuytel (All) | CC0 1.0 | https://polyhaven.com/a/blue_painted_planks |
-| `mishwar-assets/textures/painted_metal_shutter_albedo_2k.jpg` | texture | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
-| `mishwar-assets/textures/painted_metal_shutter_normal_2k.jpg` | texture | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
-| `mishwar-assets/textures/painted_metal_shutter_roughness_2k.jpg` | texture | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
-| `mishwar-assets/textures/painted_metal_shutter_ao_2k.jpg` | texture | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
+| `mishwar-assets/textures/concrete_block_wall_albedo_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
+| `mishwar-assets/textures/concrete_block_wall_ao_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
+| `mishwar-assets/textures/concrete_block_wall_normal_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
+| `mishwar-assets/textures/concrete_block_wall_roughness_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_block_wall |
+| `mishwar-assets/textures/concrete_pavement_03_albedo_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
+| `mishwar-assets/textures/concrete_pavement_03_ao_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
+| `mishwar-assets/textures/concrete_pavement_03_normal_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
+| `mishwar-assets/textures/concrete_pavement_03_roughness_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_pavement_03 |
+| `mishwar-assets/textures/concrete_tiles_02_albedo_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
+| `mishwar-assets/textures/concrete_tiles_02_ao_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
+| `mishwar-assets/textures/concrete_tiles_02_normal_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
+| `mishwar-assets/textures/concrete_tiles_02_roughness_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/concrete_tiles_02 |
+| `mishwar-assets/textures/painted_brick_albedo_1k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
+| `mishwar-assets/textures/painted_brick_ao_1k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
+| `mishwar-assets/textures/painted_brick_normal_1k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
+| `mishwar-assets/textures/painted_brick_roughness_1k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_brick |
+| `mishwar-assets/textures/painted_metal_shutter_albedo_1k.jpg` | texture | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
+| `mishwar-assets/textures/painted_metal_shutter_ao_1k.jpg` | texture | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
+| `mishwar-assets/textures/painted_metal_shutter_normal_1k.jpg` | texture | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
+| `mishwar-assets/textures/painted_metal_shutter_roughness_1k.jpg` | texture | Dario Barresi (Baking), Rico Cilliers (Processing ), Charlotte Baglioni (Photography) | CC0 1.0 | https://polyhaven.com/a/painted_metal_shutter |
+| `mishwar-assets/textures/painted_plaster_wall_albedo_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall |
+| `mishwar-assets/textures/painted_plaster_wall_ao_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall |
+| `mishwar-assets/textures/painted_plaster_wall_normal_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall |
+| `mishwar-assets/textures/painted_plaster_wall_roughness_2k.jpg` | texture | Amal Kumar (All) | CC0 1.0 | https://polyhaven.com/a/painted_plaster_wall |
+| `mishwar-assets/textures/peeling_painted_wall_albedo_2k.jpg` | texture | Dimitrios Savva (All) | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall |
+| `mishwar-assets/textures/peeling_painted_wall_ao_2k.jpg` | texture | Dimitrios Savva (All) | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall |
+| `mishwar-assets/textures/peeling_painted_wall_normal_2k.jpg` | texture | Dimitrios Savva (All) | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall |
+| `mishwar-assets/textures/peeling_painted_wall_roughness_2k.jpg` | texture | Dimitrios Savva (All) | CC0 1.0 | https://polyhaven.com/a/peeling_painted_wall |
+| `mishwar-assets/textures/rectangular_facade_tiles_albedo_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/rectangular_facade_tiles |
+| `mishwar-assets/textures/rectangular_facade_tiles_ao_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/rectangular_facade_tiles |
+| `mishwar-assets/textures/rectangular_facade_tiles_normal_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/rectangular_facade_tiles |
+| `mishwar-assets/textures/rectangular_facade_tiles_roughness_1k.jpg` | texture | Charlotte Baglioni (All) | CC0 1.0 | https://polyhaven.com/a/rectangular_facade_tiles |
 | `mishwar-assets/hdri/kloofendal_43d_clear_puresky_2k.hdr` | hdri | Greg Zaal (All) | CC0 1.0 | https://polyhaven.com/a/kloofendal_43d_clear_puresky |
 | `mishwar-assets/hdri/kloofendal_overcast_puresky_2k.hdr` | hdri | Greg Zaal (All) | CC0 1.0 | https://polyhaven.com/a/kloofendal_overcast_puresky |
 | `mishwar-assets/hdri/kloppenheim_06_puresky_2k.hdr` | hdri | Greg Zaal (Original), Jarod Guest (Sky edits) | CC0 1.0 | https://polyhaven.com/a/kloppenheim_06_puresky |
