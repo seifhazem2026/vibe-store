@@ -3,7 +3,7 @@
   "unit": "meter",
   "up_axis": "Y",
   "forward_axis": "-Z",
-  "notes": "Models are re-origined: footprint centred on X/Z, lowest point at y=0, scaled to real-world size. Longest horizontal axis is Z. Paths are relative to mishwar-assets/models/. This folder is self-contained: models/vehicles, models/people, CREDITS.md, manifest.json.",
+  "notes": "Paths are relative to mishwar-assets/models/. Every model is re-origined: Y up, footprint centred on X/Z, lowest point at y=0, scaled to real-world size, longest horizontal axis on Z. Materials are core metallic-roughness (no spec-gloss extension), textures embedded and <=1024 px (people <=256 px).",
   "models": [
     {
       "file": "vehicles/microbus.glb",
@@ -23,7 +23,7 @@
         "license": "CC-BY-4.0",
         "url": "https://sketchfab.com/3d-models/1990-toyota-hiace-h100-1764351001194f66b85c495dd8ce2d71"
       },
-      "note": "Hiace-style passenger van, the Egyptian microbus shape"
+      "note": "Hiace-style passenger van — the Egyptian microbus shape"
     },
     {
       "file": "vehicles/tuk_tuk.glb",
@@ -31,19 +31,19 @@
       "subtype": "tuk_tuk",
       "label_ar": "توك توك",
       "dims_m": {
-        "width_x": 1.16,
-        "height_y": 1.58,
-        "length_z": 3.0
+        "width_x": 1.5,
+        "height_y": 1.8,
+        "length_z": 2.7
       },
-      "triangles": 3723,
-      "bytes": 196296,
+      "triangles": 4798,
+      "bytes": 397372,
       "source": {
-        "name": "Tuk Tuk Auto Rikshaw Lowpoly",
-        "author": "maanzart",
+        "name": "Low Poly Autorickshaw aka TukTuk",
+        "author": "Nirmal.Justin",
         "license": "CC-BY-4.0",
-        "url": "https://sketchfab.com/3d-models/tuk-tuk-auto-rikshaw-lowpoly-2124df89548644278c6d4d1b1b0ad92a"
+        "url": "https://sketchfab.com/3d-models/low-poly-autorickshaw-aka-tuktuk-c7c87455ad014b3f9fc8c9fb2d164a61"
       },
-      "note": "three-wheeler auto rickshaw, untextured (flat materials) so it can be recoloured"
+      "note": "textured auto rickshaw; paint it in Alexandria tuk-tuk colours"
     },
     {
       "file": "vehicles/tricycle.glb",
@@ -51,19 +51,19 @@
       "subtype": "tricycle",
       "label_ar": "تروسيكل",
       "dims_m": {
-        "width_x": 1.88,
-        "height_y": 1.92,
-        "length_z": 2.4
+        "width_x": 1.39,
+        "height_y": 2.65,
+        "length_z": 2.5
       },
-      "triangles": 2651,
-      "bytes": 429372,
+      "triangles": 5974,
+      "bytes": 1051548,
       "source": {
-        "name": "Philippine Tricycle",
-        "author": "nexus",
+        "name": "Tricycle",
+        "author": "denoises",
         "license": "CC-BY-4.0",
-        "url": "https://sketchfab.com/3d-models/philippine-tricycle-c33c5c7484a041c68678b3c4d423fd6e"
+        "url": "https://sketchfab.com/3d-models/tricycle-9fb7acbf49c74eccb393f06156165bb6"
       },
-      "note": "motorcycle + sidecar cab; closest free three-wheeler found, not a cargo-bed trike"
+      "note": "three-wheeled cargo trike with box body; 5,974 tris (above the 5,000 target, kept because it is the only clean-licensed cargo trike found)"
     },
     {
       "file": "vehicles/pickup.glb",
@@ -123,7 +123,7 @@
         "license": "CC0-1.0",
         "url": "https://poly.pizza/m/x43lOScTpN"
       },
-      "note": "sedan taxi with roof sign; body material can be tinted white"
+      "note": "sedan taxi with roof sign; tint the body white"
     },
     {
       "file": "vehicles/sedan_old.glb",
@@ -203,7 +203,7 @@
         "license": "CC-BY-4.0",
         "url": "https://poly.pizza/m/64ayx6pW3O"
       },
-      "note": "tanker truck for water/gas deliveries"
+      "note": "tanker truck"
     },
     {
       "file": "vehicles/garbage_truck.glb",
@@ -251,18 +251,19 @@
       "subtype": "man",
       "label_ar": "راجل",
       "dims_m": {
-        "width_x": 1.12,
-        "height_y": 1.75,
+        "width_x": 0.52,
+        "height_y": 1.76,
         "length_z": 0.22
       },
       "triangles": 2544,
-      "bytes": 928992,
+      "bytes": 928972,
       "source": {
         "name": "Low-poly Man",
         "author": "Razvan Savescu",
         "license": "CC-BY-4.0",
         "url": "https://sketchfab.com/3d-models/7b93db2d46d847f191cf5e841b322856"
-      }
+      },
+      "note": "rigged, arms down"
     },
     {
       "file": "people/woman.glb",
@@ -270,18 +271,19 @@
       "subtype": "woman",
       "label_ar": "ست",
       "dims_m": {
-        "width_x": 0.78,
-        "height_y": 1.65,
-        "length_z": 0.2
+        "width_x": 0.39,
+        "height_y": 1.66,
+        "length_z": 0.34
       },
       "triangles": 2564,
-      "bytes": 1000484,
+      "bytes": 1000148,
       "source": {
         "name": "Low-poly Woman",
         "author": "Razvan Savescu",
         "license": "CC-BY-4.0",
         "url": "https://sketchfab.com/3d-models/752778128b9a4b578586dbce40c0366f"
-      }
+      },
+      "note": "spec-gloss materials converted to metallic-roughness"
     },
     {
       "file": "people/young_man.glb",
@@ -289,94 +291,39 @@
       "subtype": "young_man",
       "label_ar": "شاب",
       "dims_m": {
-        "width_x": 1.46,
+        "width_x": 0.61,
         "height_y": 1.78,
-        "length_z": 0.24
+        "length_z": 0.28
       },
       "triangles": 2706,
-      "bytes": 358120,
+      "bytes": 358092,
       "source": {
         "name": "Low-poly Man Casual Clothes 2",
         "author": "Razvan Savescu",
         "license": "CC-BY-4.0",
         "url": "https://sketchfab.com/3d-models/4a834adf1e33405c979e94555e7955c6"
-      }
+      },
+      "note": "rigged, arms down"
     },
     {
       "file": "people/woman_casual.glb",
       "type": "person",
       "subtype": "woman_casual",
-      "label_ar": "ست (لبس كاجوال)",
+      "label_ar": "ست (كاجوال)",
       "dims_m": {
-        "width_x": 1.36,
-        "height_y": 1.62,
+        "width_x": 0.51,
+        "height_y": 1.63,
         "length_z": 0.25
       },
       "triangles": 2704,
-      "bytes": 357020,
+      "bytes": 357000,
       "source": {
         "name": "Low-poly Woman Casual 3",
         "author": "Razvan Savescu",
         "license": "CC-BY-4.0",
         "url": "https://sketchfab.com/3d-models/b71bf9a6065c4836b291258f1d8587b9"
-      }
-    },
-    {
-      "file": "people/old_man.glb",
-      "type": "person",
-      "subtype": "old_man",
-      "label_ar": "عجوز",
-      "dims_m": {
-        "width_x": 1.3,
-        "height_y": 1.68,
-        "length_z": 0.33
       },
-      "triangles": 768,
-      "bytes": 68244,
-      "source": {
-        "name": "Grandpa",
-        "author": "scaranto",
-        "license": "CC0-1.0",
-        "url": "https://poly.pizza/m/mED3MPaQ6i"
-      }
-    },
-    {
-      "file": "people/boy.glb",
-      "type": "person",
-      "subtype": "boy",
-      "label_ar": "طفل",
-      "dims_m": {
-        "width_x": 0.69,
-        "height_y": 1.3,
-        "length_z": 0.33
-      },
-      "triangles": 1236,
-      "bytes": 106828,
-      "source": {
-        "name": "Low Poly Little Boy",
-        "author": "micaelsampaio",
-        "license": "CC-BY-4.0",
-        "url": "https://sketchfab.com/3d-models/d984291f35244621abdbbd7527d44b33"
-      }
-    },
-    {
-      "file": "people/girl.glb",
-      "type": "person",
-      "subtype": "girl",
-      "label_ar": "طفلة",
-      "dims_m": {
-        "width_x": 0.31,
-        "height_y": 1.2,
-        "length_z": 0.19
-      },
-      "triangles": 2046,
-      "bytes": 261904,
-      "source": {
-        "name": "Low-poly Girl",
-        "author": "Razvan Savescu",
-        "license": "CC-BY-4.0",
-        "url": "https://sketchfab.com/3d-models/3e79fef9da5f4db7b6a46f3e0ff89328"
-      }
+      "note": "rigged, arms down"
     }
   ]
 }
