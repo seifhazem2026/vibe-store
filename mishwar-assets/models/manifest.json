@@ -3,7 +3,7 @@
   "unit": "meter",
   "up_axis": "Y",
   "forward_axis": "-Z",
-  "notes": "Paths are relative to mishwar-assets/models/. Every model is re-origined: Y up, footprint centred on X/Z, lowest point at y=0, scaled to real-world size, longest horizontal axis on Z. Materials are core metallic-roughness (no spec-gloss extension), textures embedded and <=1024 px (people <=256 px).",
+  "notes": "Paths are relative to mishwar-assets/models/. Every model is re-origined: Y up, footprint centred on X/Z, lowest point at y=0, scaled to real-world size, longest horizontal axis on Z. Materials are core metallic-roughness (no spec-gloss extension), textures embedded and <=1024 px (people head textures up to 2048 px (JPEG), contrast boosted for distance readability).",
   "models": [
     {
       "file": "vehicles/microbus.glb",
@@ -256,14 +256,15 @@
         "length_z": 0.41
       },
       "triangles": 3480,
-      "bytes": 1662628,
+      "bytes": 2216000,
       "source": {
         "name": "Bearded man - Low poly animated",
         "author": "Agor_2012",
         "license": "CC-BY-4.0",
         "url": "https://sketchfab.com/3d-models/bearded-man-low-poly-animated-5718a53d18a142f686b1d9f02a637773"
       },
-      "note": "modelled face (eyes, nose, mouth), hands down; animation clips stripped"
+      "note": "modelled face (eyes, nose, mouth), hands down; animation clips stripped",
+      "texture_px_max": 4096
     },
     {
       "file": "people/young_man.glb",
@@ -276,14 +277,15 @@
         "length_z": 0.38
       },
       "triangles": 3296,
-      "bytes": 1109048,
+      "bytes": 1357668,
       "source": {
         "name": "Low poly ordinary man in shirt and pants",
         "author": "Agor_2012",
         "license": "CC-BY-4.0",
         "url": "https://sketchfab.com/3d-models/low-poly-ordinary-man-in-shirt-and-pants-f658b9e1bb324f2ab1e9f00d7d6b4065"
       },
-      "note": "modelled face, hands down; animation clips stripped"
+      "note": "modelled face, hands down; animation clips stripped",
+      "texture_px_max": 4096
     },
     {
       "file": "people/woman.glb",
@@ -296,14 +298,15 @@
         "length_z": 0.31
       },
       "triangles": 6498,
-      "bytes": 1078320,
+      "bytes": 1067608,
       "source": {
         "name": "Casual NPC Woman",
         "author": "Stas_SayHallo (Stan)",
         "license": "CC-BY-4.0",
         "url": "https://sketchfab.com/3d-models/casual-npc-woman-free-low-poly-3d-model-48902da4e3f8494b80e349a3cb819385"
       },
-      "note": "modelled face with glasses, hands down"
+      "note": "modelled face with glasses, hands down",
+      "texture_px_max": 256
     },
     {
       "file": "people/woman_casual.glb",
@@ -316,14 +319,15 @@
         "length_z": 0.28
       },
       "triangles": 2469,
-      "bytes": 686440,
+      "bytes": 1042804,
       "source": {
         "name": "Girl with clothes. Worker set",
         "author": "cattleya",
         "license": "CC-BY-4.0",
         "url": "https://sketchfab.com/3d-models/girl-with-clothes-worker-set-4cf10e2dde6d4b12b6dccd25a4cf3b77"
       },
-      "note": "modelled face; arms slightly away from the body rather than fully down"
+      "note": "modelled face; arms slightly away from the body rather than fully down",
+      "texture_px_max": 1024
     }
   ]
 }
