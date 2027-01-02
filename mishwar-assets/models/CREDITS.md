@@ -23,10 +23,10 @@
 
 | الملف | النوع | اسم الموديل | المؤلف | الترخيص | المصدر |
 |---|---|---|---|---|---|
-| `man.glb` | راجل | Low-poly Man | Razvan Savescu | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) | https://sketchfab.com/3d-models/7b93db2d46d847f191cf5e841b322856 |
-| `woman.glb` | ست | Low-poly Woman | Razvan Savescu | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) | https://sketchfab.com/3d-models/752778128b9a4b578586dbce40c0366f |
-| `young_man.glb` | شاب | Low-poly Man Casual Clothes 2 | Razvan Savescu | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) | https://sketchfab.com/3d-models/4a834adf1e33405c979e94555e7955c6 |
-| `woman_casual.glb` | ست (كاجوال) | Low-poly Woman Casual 3 | Razvan Savescu | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) | https://sketchfab.com/3d-models/b71bf9a6065c4836b291258f1d8587b9 |
+| `man.glb` | راجل | Bearded man - Low poly animated | Agor_2012 | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) | https://sketchfab.com/3d-models/bearded-man-low-poly-animated-5718a53d18a142f686b1d9f02a637773 |
+| `young_man.glb` | شاب | Low poly ordinary man in shirt and pants | Agor_2012 | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) | https://sketchfab.com/3d-models/low-poly-ordinary-man-in-shirt-and-pants-f658b9e1bb324f2ab1e9f00d7d6b4065 |
+| `woman.glb` | ست | Casual NPC Woman | Stas_SayHallo (Stan) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) | https://sketchfab.com/3d-models/casual-npc-woman-free-low-poly-3d-model-48902da4e3f8494b80e349a3cb819385 |
+| `woman_casual.glb` | بنت | Girl with clothes. Worker set | cattleya | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) | https://sketchfab.com/3d-models/girl-with-clothes-worker-set-4cf10e2dde6d4b12b6dccd25a4cf3b77 |
 
 ## نص جاهز لشاشة الـCredits
 
@@ -40,10 +40,10 @@
   Truck Tank by KolosStudios
   Garbage Truck by Lung_ong
   Motorcycle by Poly by Google
-  Low-poly Man by Razvan Savescu
-  Low-poly Woman by Razvan Savescu
-  Low-poly Man Casual Clothes 2 by Razvan Savescu
-  Low-poly Woman Casual 3 by Razvan Savescu
+  Bearded man - Low poly animated by Agor_2012
+  Low poly ordinary man in shirt and pants by Agor_2012
+  Casual NPC Woman by Stas_SayHallo (Stan)
+  Girl with clothes. Worker set by cattleya
 3D models (CC0 1.0):
   Taxi by Quaternius
   Car by Quaternius

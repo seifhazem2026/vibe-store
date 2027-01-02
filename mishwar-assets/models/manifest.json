@@ -251,39 +251,19 @@
       "subtype": "man",
       "label_ar": "راجل",
       "dims_m": {
-        "width_x": 0.52,
-        "height_y": 1.76,
-        "length_z": 0.22
+        "width_x": 0.65,
+        "height_y": 1.78,
+        "length_z": 0.41
       },
-      "triangles": 2544,
-      "bytes": 928972,
+      "triangles": 3480,
+      "bytes": 1662628,
       "source": {
-        "name": "Low-poly Man",
-        "author": "Razvan Savescu",
+        "name": "Bearded man - Low poly animated",
+        "author": "Agor_2012",
         "license": "CC-BY-4.0",
-        "url": "https://sketchfab.com/3d-models/7b93db2d46d847f191cf5e841b322856"
+        "url": "https://sketchfab.com/3d-models/bearded-man-low-poly-animated-5718a53d18a142f686b1d9f02a637773"
       },
-      "note": "rigged, arms down"
-    },
-    {
-      "file": "people/woman.glb",
-      "type": "person",
-      "subtype": "woman",
-      "label_ar": "ست",
-      "dims_m": {
-        "width_x": 0.39,
-        "height_y": 1.66,
-        "length_z": 0.34
-      },
-      "triangles": 2564,
-      "bytes": 1000148,
-      "source": {
-        "name": "Low-poly Woman",
-        "author": "Razvan Savescu",
-        "license": "CC-BY-4.0",
-        "url": "https://sketchfab.com/3d-models/752778128b9a4b578586dbce40c0366f"
-      },
-      "note": "spec-gloss materials converted to metallic-roughness"
+      "note": "modelled face (eyes, nose, mouth), hands down; animation clips stripped"
     },
     {
       "file": "people/young_man.glb",
@@ -291,39 +271,59 @@
       "subtype": "young_man",
       "label_ar": "شاب",
       "dims_m": {
-        "width_x": 0.61,
-        "height_y": 1.78,
-        "length_z": 0.28
+        "width_x": 0.64,
+        "height_y": 1.76,
+        "length_z": 0.38
       },
-      "triangles": 2706,
-      "bytes": 358092,
+      "triangles": 3296,
+      "bytes": 1109048,
       "source": {
-        "name": "Low-poly Man Casual Clothes 2",
-        "author": "Razvan Savescu",
+        "name": "Low poly ordinary man in shirt and pants",
+        "author": "Agor_2012",
         "license": "CC-BY-4.0",
-        "url": "https://sketchfab.com/3d-models/4a834adf1e33405c979e94555e7955c6"
+        "url": "https://sketchfab.com/3d-models/low-poly-ordinary-man-in-shirt-and-pants-f658b9e1bb324f2ab1e9f00d7d6b4065"
       },
-      "note": "rigged, arms down"
+      "note": "modelled face, hands down; animation clips stripped"
+    },
+    {
+      "file": "people/woman.glb",
+      "type": "person",
+      "subtype": "woman",
+      "label_ar": "ست",
+      "dims_m": {
+        "width_x": 0.66,
+        "height_y": 1.68,
+        "length_z": 0.31
+      },
+      "triangles": 6498,
+      "bytes": 1078320,
+      "source": {
+        "name": "Casual NPC Woman",
+        "author": "Stas_SayHallo (Stan)",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/casual-npc-woman-free-low-poly-3d-model-48902da4e3f8494b80e349a3cb819385"
+      },
+      "note": "modelled face with glasses, hands down"
     },
     {
       "file": "people/woman_casual.glb",
       "type": "person",
       "subtype": "woman_casual",
-      "label_ar": "ست (كاجوال)",
+      "label_ar": "بنت",
       "dims_m": {
-        "width_x": 0.51,
-        "height_y": 1.63,
-        "length_z": 0.25
+        "width_x": 1.27,
+        "height_y": 1.62,
+        "length_z": 0.28
       },
-      "triangles": 2704,
-      "bytes": 357000,
+      "triangles": 2469,
+      "bytes": 686440,
       "source": {
-        "name": "Low-poly Woman Casual 3",
-        "author": "Razvan Savescu",
+        "name": "Girl with clothes. Worker set",
+        "author": "cattleya",
         "license": "CC-BY-4.0",
-        "url": "https://sketchfab.com/3d-models/b71bf9a6065c4836b291258f1d8587b9"
+        "url": "https://sketchfab.com/3d-models/girl-with-clothes-worker-set-4cf10e2dde6d4b12b6dccd25a4cf3b77"
       },
-      "note": "rigged, arms down"
+      "note": "modelled face; arms slightly away from the body rather than fully down"
     }
   ]
 }
