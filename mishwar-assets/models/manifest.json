@@ -1,0 +1,382 @@
+{
+  "generated": "2027-01-02",
+  "unit": "meter",
+  "up_axis": "Y",
+  "forward_axis": "-Z",
+  "notes": "Models are re-origined: footprint centred on X/Z, lowest point at y=0, scaled to real-world size. Longest horizontal axis is Z. Paths are relative to mishwar-assets/models/. This folder is self-contained: models/vehicles, models/people, CREDITS.md, manifest.json.",
+  "models": [
+    {
+      "file": "vehicles/microbus.glb",
+      "type": "vehicle",
+      "subtype": "microbus",
+      "label_ar": "ميكروباص",
+      "dims_m": {
+        "width_x": 1.82,
+        "height_y": 1.82,
+        "length_z": 4.7
+      },
+      "triangles": 2223,
+      "bytes": 436820,
+      "source": {
+        "name": "1990 Toyota Hiace (H100)",
+        "author": "ImperialBlue3D",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/1990-toyota-hiace-h100-1764351001194f66b85c495dd8ce2d71"
+      },
+      "note": "Hiace-style passenger van, the Egyptian microbus shape"
+    },
+    {
+      "file": "vehicles/tuk_tuk.glb",
+      "type": "vehicle",
+      "subtype": "tuk_tuk",
+      "label_ar": "توك توك",
+      "dims_m": {
+        "width_x": 1.16,
+        "height_y": 1.58,
+        "length_z": 3.0
+      },
+      "triangles": 3723,
+      "bytes": 196296,
+      "source": {
+        "name": "Tuk Tuk Auto Rikshaw Lowpoly",
+        "author": "maanzart",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/tuk-tuk-auto-rikshaw-lowpoly-2124df89548644278c6d4d1b1b0ad92a"
+      },
+      "note": "three-wheeler auto rickshaw, untextured (flat materials) so it can be recoloured"
+    },
+    {
+      "file": "vehicles/tricycle.glb",
+      "type": "vehicle",
+      "subtype": "tricycle",
+      "label_ar": "تروسيكل",
+      "dims_m": {
+        "width_x": 1.88,
+        "height_y": 1.92,
+        "length_z": 2.4
+      },
+      "triangles": 2651,
+      "bytes": 429372,
+      "source": {
+        "name": "Philippine Tricycle",
+        "author": "nexus",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/philippine-tricycle-c33c5c7484a041c68678b3c4d423fd6e"
+      },
+      "note": "motorcycle + sidecar cab; closest free three-wheeler found, not a cargo-bed trike"
+    },
+    {
+      "file": "vehicles/pickup.glb",
+      "type": "vehicle",
+      "subtype": "pickup",
+      "label_ar": "عربية نقل صغيرة",
+      "dims_m": {
+        "width_x": 2.06,
+        "height_y": 1.84,
+        "length_z": 5.0
+      },
+      "triangles": 1908,
+      "bytes": 130588,
+      "source": {
+        "name": "Toyota Hilux 97",
+        "author": "Muhammad Reyhan",
+        "license": "CC-BY-4.0",
+        "url": "https://poly.pizza/m/8-0nFArehjd"
+      },
+      "note": "classic Hilux pickup"
+    },
+    {
+      "file": "vehicles/lorry.glb",
+      "type": "vehicle",
+      "subtype": "lorry",
+      "label_ar": "لوري",
+      "dims_m": {
+        "width_x": 1.63,
+        "height_y": 2.36,
+        "length_z": 6.5
+      },
+      "triangles": 4287,
+      "bytes": 313304,
+      "source": {
+        "name": "Cargo Truck",
+        "author": "J-Toastie",
+        "license": "CC-BY-4.0",
+        "url": "https://poly.pizza/m/Fy3WI3uXNQ"
+      },
+      "note": "box-body cargo lorry"
+    },
+    {
+      "file": "vehicles/taxi_white.glb",
+      "type": "vehicle",
+      "subtype": "taxi_white",
+      "label_ar": "تاكسي أبيض",
+      "dims_m": {
+        "width_x": 1.93,
+        "height_y": 1.4,
+        "length_z": 4.5
+      },
+      "triangles": 3278,
+      "bytes": 181296,
+      "source": {
+        "name": "Taxi",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "url": "https://poly.pizza/m/x43lOScTpN"
+      },
+      "note": "sedan taxi with roof sign; body material can be tinted white"
+    },
+    {
+      "file": "vehicles/sedan_old.glb",
+      "type": "vehicle",
+      "subtype": "sedan_old",
+      "label_ar": "سيدان قديم",
+      "dims_m": {
+        "width_x": 1.93,
+        "height_y": 1.25,
+        "length_z": 4.5
+      },
+      "triangles": 2954,
+      "bytes": 164952,
+      "source": {
+        "name": "Car",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "url": "https://poly.pizza/m/Cz6yDaUcM9"
+      },
+      "note": "plain old sedan"
+    },
+    {
+      "file": "vehicles/hatchback.glb",
+      "type": "vehicle",
+      "subtype": "hatchback",
+      "label_ar": "هاتشباك",
+      "dims_m": {
+        "width_x": 1.77,
+        "height_y": 1.56,
+        "length_z": 3.4
+      },
+      "triangles": 1194,
+      "bytes": 81552,
+      "source": {
+        "name": "Car Hatchback",
+        "author": "Kay Lousberg",
+        "license": "CC0-1.0",
+        "url": "https://poly.pizza/m/BG0KAhmGDt"
+      },
+      "note": "small hatchback"
+    },
+    {
+      "file": "vehicles/police.glb",
+      "type": "vehicle",
+      "subtype": "police",
+      "label_ar": "عربية شرطة",
+      "dims_m": {
+        "width_x": 2.1,
+        "height_y": 1.46,
+        "length_z": 4.4
+      },
+      "triangles": 3232,
+      "bytes": 180712,
+      "source": {
+        "name": "Police Car",
+        "author": "Quaternius",
+        "license": "CC0-1.0",
+        "url": "https://poly.pizza/m/BwwnUrWGmV"
+      },
+      "note": "police cruiser with light bar"
+    },
+    {
+      "file": "vehicles/tanker.glb",
+      "type": "vehicle",
+      "subtype": "tanker",
+      "label_ar": "عربية نقل مياه/غاز",
+      "dims_m": {
+        "width_x": 2.51,
+        "height_y": 2.7,
+        "length_z": 6.2
+      },
+      "triangles": 780,
+      "bytes": 46688,
+      "source": {
+        "name": "Truck Tank",
+        "author": "KolosStudios",
+        "license": "CC-BY-4.0",
+        "url": "https://poly.pizza/m/64ayx6pW3O"
+      },
+      "note": "tanker truck for water/gas deliveries"
+    },
+    {
+      "file": "vehicles/garbage_truck.glb",
+      "type": "vehicle",
+      "subtype": "garbage_truck",
+      "label_ar": "عربية جمع قمامة",
+      "dims_m": {
+        "width_x": 2.51,
+        "height_y": 3.31,
+        "length_z": 7.0
+      },
+      "triangles": 2260,
+      "bytes": 421520,
+      "source": {
+        "name": "Garbage Truck",
+        "author": "Lung_ong",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/garbage-truck-5d505fdbcc594cb3b3f1b30be8240ad7"
+      },
+      "note": "rear-loading refuse truck"
+    },
+    {
+      "file": "vehicles/motorcycle.glb",
+      "type": "vehicle",
+      "subtype": "motorcycle",
+      "label_ar": "موتوسيكل",
+      "dims_m": {
+        "width_x": 0.97,
+        "height_y": 1.33,
+        "length_z": 2.05
+      },
+      "triangles": 3294,
+      "bytes": 709656,
+      "source": {
+        "name": "Motorcycle",
+        "author": "Poly by Google",
+        "license": "CC-BY-4.0",
+        "url": "https://poly.pizza/m/5_MTCnqfUTr"
+      },
+      "note": "street motorcycle"
+    },
+    {
+      "file": "people/man.glb",
+      "type": "person",
+      "subtype": "man",
+      "label_ar": "راجل",
+      "dims_m": {
+        "width_x": 1.12,
+        "height_y": 1.75,
+        "length_z": 0.22
+      },
+      "triangles": 2544,
+      "bytes": 928992,
+      "source": {
+        "name": "Low-poly Man",
+        "author": "Razvan Savescu",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/7b93db2d46d847f191cf5e841b322856"
+      }
+    },
+    {
+      "file": "people/woman.glb",
+      "type": "person",
+      "subtype": "woman",
+      "label_ar": "ست",
+      "dims_m": {
+        "width_x": 0.78,
+        "height_y": 1.65,
+        "length_z": 0.2
+      },
+      "triangles": 2564,
+      "bytes": 1000484,
+      "source": {
+        "name": "Low-poly Woman",
+        "author": "Razvan Savescu",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/752778128b9a4b578586dbce40c0366f"
+      }
+    },
+    {
+      "file": "people/young_man.glb",
+      "type": "person",
+      "subtype": "young_man",
+      "label_ar": "شاب",
+      "dims_m": {
+        "width_x": 1.46,
+        "height_y": 1.78,
+        "length_z": 0.24
+      },
+      "triangles": 2706,
+      "bytes": 358120,
+      "source": {
+        "name": "Low-poly Man Casual Clothes 2",
+        "author": "Razvan Savescu",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/4a834adf1e33405c979e94555e7955c6"
+      }
+    },
+    {
+      "file": "people/woman_casual.glb",
+      "type": "person",
+      "subtype": "woman_casual",
+      "label_ar": "ست (لبس كاجوال)",
+      "dims_m": {
+        "width_x": 1.36,
+        "height_y": 1.62,
+        "length_z": 0.25
+      },
+      "triangles": 2704,
+      "bytes": 357020,
+      "source": {
+        "name": "Low-poly Woman Casual 3",
+        "author": "Razvan Savescu",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/b71bf9a6065c4836b291258f1d8587b9"
+      }
+    },
+    {
+      "file": "people/old_man.glb",
+      "type": "person",
+      "subtype": "old_man",
+      "label_ar": "عجوز",
+      "dims_m": {
+        "width_x": 1.3,
+        "height_y": 1.68,
+        "length_z": 0.33
+      },
+      "triangles": 768,
+      "bytes": 68244,
+      "source": {
+        "name": "Grandpa",
+        "author": "scaranto",
+        "license": "CC0-1.0",
+        "url": "https://poly.pizza/m/mED3MPaQ6i"
+      }
+    },
+    {
+      "file": "people/boy.glb",
+      "type": "person",
+      "subtype": "boy",
+      "label_ar": "طفل",
+      "dims_m": {
+        "width_x": 0.69,
+        "height_y": 1.3,
+        "length_z": 0.33
+      },
+      "triangles": 1236,
+      "bytes": 106828,
+      "source": {
+        "name": "Low Poly Little Boy",
+        "author": "micaelsampaio",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/d984291f35244621abdbbd7527d44b33"
+      }
+    },
+    {
+      "file": "people/girl.glb",
+      "type": "person",
+      "subtype": "girl",
+      "label_ar": "طفلة",
+      "dims_m": {
+        "width_x": 0.31,
+        "height_y": 1.2,
+        "length_z": 0.19
+      },
+      "triangles": 2046,
+      "bytes": 261904,
+      "source": {
+        "name": "Low-poly Girl",
+        "author": "Razvan Savescu",
+        "license": "CC-BY-4.0",
+        "url": "https://sketchfab.com/3d-models/3e79fef9da5f4db7b6a46f3e0ff89328"
+      }
+    }
+  ]
+}
