@@ -293,20 +293,20 @@
       "subtype": "woman",
       "label_ar": "ست",
       "dims_m": {
-        "width_x": 0.66,
-        "height_y": 1.68,
-        "length_z": 0.31
+        "width_x": 0.51,
+        "height_y": 1.66,
+        "length_z": 0.42
       },
-      "triangles": 6498,
-      "bytes": 1067608,
+      "triangles": 6589,
+      "bytes": 521976,
       "source": {
-        "name": "Casual NPC Woman",
-        "author": "Stas_SayHallo (Stan)",
+        "name": "Sophia Animated 003 - Animated 3D Woman",
+        "author": "Renderpeople",
         "license": "CC-BY-4.0",
-        "url": "https://sketchfab.com/3d-models/casual-npc-woman-free-low-poly-3d-model-48902da4e3f8494b80e349a3cb819385"
+        "url": "https://sketchfab.com/3d-models/sophia-animated-003-animated-3d-woman-dc448c3be0e74f96a55fb475a13433cf"
       },
-      "note": "modelled face with glasses, hands down",
-      "texture_px_max": 256
+      "note": "photoscanned realistic woman, real face texture; decimated from 16,475 to 6,589 tris; source marked NoAI (no AI-training use) - game use fine under CC-BY",
+      "texture_px_max": 1024
     },
     {
       "file": "people/woman_casual.glb",
